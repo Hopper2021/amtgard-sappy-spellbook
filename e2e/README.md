@@ -37,7 +37,7 @@ Plug in one phone with USB debugging on. The script builds the app as a test bui
 - `invariants-martial.spec.ts`: random presses on martial choices.
 - `archetype-consistency.spec.ts`: for every caster archetype, the greyed-out spells, the spells removed from a list and the refusal message have to agree.
 - `bugs-points.spec.ts`: the shortest known steps for the point bugs.
-- `e2e/device/device.spec.ts` (phone only): cold start, lists surviving an app restart, the system back button, the header buttons against the status bar (with real screen taps), and screenshots of the main screens.
+- `e2e/device/device.spec.ts` (phone only): cold start, lists surviving an app restart, the system back button, the header buttons against the status bar (with real screen taps), and screenshots of the main screens. The device run builds the web part with `IS_APK` set to true, the way the Play Store release is built, and puts `src/appConstants.js` back afterwards.
 
 ## Logged bugs
 

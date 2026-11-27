@@ -173,6 +173,18 @@ test.describe('system back button', () => {
   }
 })
 
+// The Play Store release is the same code with IS_APK set to true, and the
+// device run builds it that way. The app build names its first menu entry
+// "Patch Notes" and has no Google Play link. The website build says
+// "Download App" and links to Google Play.
+test('the test build is made the way the Play Store app is', async ({ page }) => {
+  await seedAndOpen(page, [], '/patchNotes')
+  await page.locator('nav .dropdown-toggle, nav .custom-dropdown-toggle').first().click()
+  const firstEntry = page.locator('nav .dropdown-menu.show .dropdown-item').first()
+  await expect(firstEntry, 'the installed test build was made as the website: run pixel-run.js without --skip-build').toHaveText('Patch Notes')
+  await expect(page.locator('a[href*="play.google.com"]')).toHaveCount(0)
+})
+
 test('the test build is the one under test', async ({ androidDevice }) => {
   const info = await shell(androidDevice!, `dumpsys package ${pkg}`)
   expect(info).toContain(`Package [${pkg}]`)
