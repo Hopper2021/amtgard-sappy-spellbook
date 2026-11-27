@@ -155,7 +155,9 @@ function findJavaHome() {
     }
     if (await run('Build the web app', 'npm run build', { env: buildEnv })) stop('The web build failed.')
     if (await run('Copy the web app into the Android project', 'npx cap sync android', { env: buildEnv })) stop('cap sync failed.')
-    const gradle = isWindows ? 'gradlew.bat' : './gradlew'
+    // Named with its folder: cmd.exe does not look in the current folder when
+    // NoDefaultCurrentDirectoryInExePath is set.
+    const gradle = isWindows ? '.\\gradlew.bat' : './gradlew'
     if (await run('Build the test APK', `${gradle} assembleDebug -Pe2eSuffix=${SUFFIX} --console=plain`, { cwd: path.join(repo, 'android'), env: buildEnv }))
       stop('The Gradle build failed. The lines above the failure say why (a missing SDK platform and a JDK older than 17 are the usual causes).')
     if (!fs.existsSync(APK)) stop(`Gradle finished but ${APK} is missing.`)
