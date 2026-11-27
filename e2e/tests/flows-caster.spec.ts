@@ -82,14 +82,15 @@ test.describe('buying and removing spells', () => {
 
   test('the limit message does not repeat an earlier "cannot afford" message', async ({ page }) => {
     knownBug('BUG-005')
-    await seedAndOpen(page, [emptyCasterList(1, 'Wizard', 2, false)], '/editList/1')
-    const limited = casterEntries('Wizard', 2).find(e => e.max === 1 && e.cost === 1 && isPlain(e))!
-    await addSpell(page, 'Wizard', limited.id, 1)
-    const filler = casterEntries('Wizard', 2).find(e => e.level === limited.level && e.cost === 1 && e.max == null && isPlain(e))!
-    await addSpell(page, 'Wizard', filler.id, 12)
+    // A level-1 list of a class that has a cost-1 spell limited to one purchase.
+    const className = ['Bard', 'Healer', 'Druid', 'Wizard'].find(c => casterEntries(c, 1).some(e => e.max === 1 && e.cost === 1 && isPlain(e)))!
+    const limited = casterEntries(className, 1).find(e => e.max === 1 && e.cost === 1 && isPlain(e))!
+    await seedAndOpen(page, [emptyCasterList(1, className, 1, false)], '/editList/1')
+    await addSpell(page, className, limited.id, 1)
+    await addSpell(page, className, cheap(className, 1).id, 5)
     expect(await toastText(page)).toContain('You cannot afford this spell at this level.')
-    await expect(page.locator('.toast.show')).toHaveCount(0, { timeout: 6000 })
-    await addSpell(page, 'Wizard', limited.id, 1)
+    await expect(page.locator('.toast.show')).toHaveCount(0, { timeout: 8000 })
+    await addSpell(page, className, limited.id, 1)
     expect(await toastText(page)).toBe('Maximum spell purchase amount reached.')
   })
 

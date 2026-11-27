@@ -1,6 +1,6 @@
 Kept (34): Banish, Equipment: Shield, Small, Equipment: Weapon, Short, Heal, Release, Entangle, Equipment: Weapon, Hinged, Greater Release, Hold Person, Innate, Sever Spirit, Shove, Summon Dead, Astral Intervention, Equipment: Shield, Medium, Extension, Iceball, Mend, Raise Dead, Resurrect, Dispel Magic, Greater Heal, Swift, Teleport, Abeyance, Ambulant, Greater Resurrect, Steal Life Essence, Undead Minion, Mass Healing, Necromancer, Persistent, Phoenix Tears, Stun
 
-Level 1 (2) available: 13
+Level 1 (0) available: 0
   Banish x1 | cost 1
   Blessing Against Wounds | cost 1 | restricted
   Equipment: Shield, Small x1 | cost 2
@@ -9,7 +9,7 @@ Level 1 (2) available: 13
   Harden | cost 1 | restricted
   Heal x1 | cost 1
   Release x1 | cost 1
-Level 2 (1) available: 11
+Level 2 (0) available: 0
   Adaptive Blessing | cost 1 | restricted
   Entangle x1 | cost 1
   Equipment: Weapon, Hinged x1 | cost 3
@@ -19,7 +19,7 @@ Level 2 (1) available: 11
   Sever Spirit x1 | cost 1
   Shove x1 | cost 1
   Summon Dead x1 | cost 1
-Level 3 (2) available: 10
+Level 3 (0) available: 0
   Adaptive Protection | cost 1 | restricted
   Astral Intervention x1 | cost 1
   Equipment: Shield, Medium x1 | cost 2
@@ -29,7 +29,7 @@ Level 3 (2) available: 10
   Mend x1 | cost 1
   Raise Dead x1 | cost 1
   Resurrect x1 | cost 1
-Level 4 (4) available: 8
+Level 4 (0) available: 0
   Blessing Against Harm | cost 1 | restricted
   Circle of Protection | cost 1 | restricted
   Dispel Magic x1 | cost 1
@@ -38,7 +38,7 @@ Level 4 (4) available: 8
   Protection from Projectiles | cost 1 | restricted
   Swift x1 | cost 1
   Teleport x1 | cost 1
-Level 5 (2) available: 4
+Level 5 (0) available: 0
   Abeyance x1 | cost 1
   Ambulant x1 | cost 1
   Blessed Aura | cost 1 | restricted
@@ -46,7 +46,7 @@ Level 5 (2) available: 4
   Greater Resurrect x1 | cost 1
   Steal Life Essence x1 | cost 1
   Undead Minion x1 | cost 2
-Level 6 (2) available: 2
+Level 6 (0) available: 0
   Ancestral Armor | cost 1 | restricted
   Mass Healing x1 | cost 1
   Necromancer x1 | cost 1

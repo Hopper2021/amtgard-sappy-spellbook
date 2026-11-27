@@ -9,6 +9,10 @@ Class: Assassin
 Armor: No armor due to Spy
 Shields: None
 Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Spell chosen: Poison Arrow 1/Arrow Unlimited ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )
 Level 1
 Trickery ( T ) ( Trait )
 Assassinate Unlimited (ex) (Ambulant) (50') ( Verbal )( Death )

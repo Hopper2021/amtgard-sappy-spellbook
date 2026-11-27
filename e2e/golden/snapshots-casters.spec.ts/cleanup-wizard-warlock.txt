@@ -1,6 +1,6 @@
 Kept (29): Equipment: Weapon, Short, Force Bolt, Heat Weapon, Entangle, Innate, Suppression Bolt, Dragged Below, Extension, Iceball, Lightning Bolt, Ravage, Destroy Armor, Fireball, Swift, Vampirism, Wounding, Ambulant, Contagion, Equipment: Weapon, Long, Phase Bolt, Pyrotechnics, Steal Life Essence, Void Touched, Ward Self, Finger of Death, Persistent, Protection from Magic, Sphere of Annihilation, Warlock
 
-Level 1 (4) available: 20
+Level 1 (1) available: 3
   Banish | cost 1 | restricted
   Equipment: Weapon, Short x1 | cost 2
   Experienced | cost 2
@@ -9,7 +9,7 @@ Level 1 (4) available: 20
   Heat Weapon x1 | cost 1
   Mend | cost 1 | restricted
   Shove | cost 1 | restricted
-Level 2 (5) available: 16
+Level 2 (2) available: 2
   Astral Intervention | cost 1 | restricted
   Break Concentration | cost 1 | restricted
   Entangle x1 | cost 1
@@ -18,7 +18,7 @@ Level 2 (5) available: 16
   Release | cost 1 | restricted
   Suppression Bolt x1 | cost 1
   Teleport | cost 1 | restricted
-Level 3 (5) available: 11
+Level 3 (0) available: 0
   Dispel Magic | cost 1 | restricted
   Dragged Below x1 | cost 1
   Extension x1 | cost 1
@@ -29,7 +29,7 @@ Level 3 (5) available: 11
   Ravage x1 | cost 1
   Shatter Weapon | cost 1 | restricted
   Throw | cost 1 | restricted
-Level 4 (4) available: 6
+Level 4 (0) available: 0
   Destroy Armor x1 | cost 1
   Dimensional Rift | cost 1 | restricted
   Fireball x1 | cost 1
@@ -39,7 +39,7 @@ Level 4 (4) available: 6
   Swift x1 | cost 1
   Vampirism x1 | cost 1
   Wounding x1 | cost 1
-Level 5 (0) available: 2
+Level 5 (0) available: 0
   Ambulant x1 | cost 1
   Contagion x1 | cost 1
   Equipment: Weapon, Long x1 | cost 4
@@ -48,7 +48,7 @@ Level 5 (0) available: 2
   Steal Life Essence x1 | cost 1
   Void Touched x1 | cost 1
   Ward Self x1 | cost 1
-Level 6 (2) available: 2
+Level 6 (0) available: 0
   Battlemage | cost 2
   Elemental Barrage | cost 1 | restricted
   Evoker | cost 2

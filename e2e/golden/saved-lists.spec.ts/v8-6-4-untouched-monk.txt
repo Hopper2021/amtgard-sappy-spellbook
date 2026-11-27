@@ -9,6 +9,9 @@ Class: Monk
 Armor: 1pt
 Shields: None
 Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
 Level 1
 Enlightened Soul ( T ) ( Trait )
 Missile Block ( T ) ( Trait )

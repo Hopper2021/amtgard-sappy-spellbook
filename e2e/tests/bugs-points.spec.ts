@@ -80,7 +80,7 @@ test.describe('archetypes that change prices', () => {
   const isEnchantment = (e: TableEntry) => spellById(e.id).type === 'Enchantment' && e.cost > 0
   const isEquipment = (e: TableEntry) => spellName(e.id).startsWith('Equipment:') && e.cost > 0
 
-  test('Druid: an Enchantment bought before Ranger is charged at the Ranger price or handed back', async ({ page }) => {
+  test('Druid: an Enchantment bought before Ranger is charged at the Ranger price', async ({ page }) => {
     knownBug('BUG-010')
     const enchantment = first('Druid', isEnchantment)
     const result = await play(page, 'Druid', 6, [...add(enchantment), { do: 'add', id: casterSpellId('Druid', 'Ranger') }])
@@ -94,14 +94,14 @@ test.describe('archetypes that change prices', () => {
     expect(formatViolations(result.violations)).toEqual([])
   })
 
-  test('Druid: Equipment bought before Ranger is handed back, and is free under Ranger', async ({ page }) => {
+  test('Druid: Equipment is free under Ranger and paid for again when Ranger goes', async ({ page }) => {
     const equipment = first('Druid', isEquipment)
     const ranger = casterSpellId('Druid', 'Ranger')
     const result = await play(page, 'Druid', 6, [...add(equipment), { do: 'add', id: ranger }, ...add(equipment), { do: 'remove', id: ranger }], true)
     expect(formatViolations(result.violations)).toEqual([])
   })
 
-  test('Bard: Equipment bought before Dervish is handed back, and costs double under Dervish', async ({ page }) => {
+  test('Bard: Equipment costs double under Dervish and the normal price again when Dervish goes', async ({ page }) => {
     const equipment = first('Bard', isEquipment)
     const dervish = casterSpellId('Bard', 'Dervish')
     const result = await play(page, 'Bard', 6, [...add(equipment), { do: 'add', id: dervish }, ...add(equipment), { do: 'remove', id: dervish }], true)

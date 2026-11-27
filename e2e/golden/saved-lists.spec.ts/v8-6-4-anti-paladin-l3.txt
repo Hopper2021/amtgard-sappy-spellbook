@@ -9,6 +9,8 @@ Class: Anti-Paladin
 Armor: 4pts
 Shields: Large
 Weapons: All Melee, Javelins
+Look the part:
+-
 Level 1
 Immune to Command ( T ) ( Trait )
 Immune to Flame ( T ) ( Trait )

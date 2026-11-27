@@ -30,6 +30,8 @@ The whole suite takes about 20 minutes on two CPU cores. The random sequences ar
 - `invariants-martial.spec.ts`: random presses on martial choices.
 - `archetype-consistency.spec.ts`: for every caster archetype, the greyed-out spells, the spells removed from a list and the refusal message have to agree.
 - `bugs-points.spec.ts`: the shortest known steps for the point bugs.
+- `points-repair.spec.ts`: lists saved with wrong point totals are put right, a list that holds more than it can pay for is flagged, and archetypes that change prices reprice what the list holds.
+- `src/points.test.js` (Jest): the point calculation on its own.
 
 ## Logged bugs
 

@@ -9,6 +9,8 @@ Class: Scout
 Armor: 3pts
 Shields: Small
 Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
 Level 1
 Tracking 2/Life Charge x3 (ex) (Ambulant) (20') ( Verbal )( Sorcery )
 "Tracking" x3

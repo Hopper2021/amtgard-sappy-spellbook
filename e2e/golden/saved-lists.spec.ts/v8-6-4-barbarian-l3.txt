@@ -9,6 +9,8 @@ Class: Barbarian
 Armor: 3pts
 Shields: Medium
 Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
 Level 1
 Berserk ( T ) ( Trait )
 Immune to Command ( T ) ( Trait )

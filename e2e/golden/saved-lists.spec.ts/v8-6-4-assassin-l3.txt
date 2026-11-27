@@ -9,6 +9,8 @@ Class: Assassin
 Armor: 2pts
 Shields: None
 Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
 Level 1
 Trickery ( T ) ( Trait )
 Assassinate Unlimited (ex) (Ambulant) (50') ( Verbal )( Death )

@@ -9,6 +9,8 @@ Class: Archer
 Armor: 2pts
 Shields: None
 Weapons: Daggers, Short, Bow
+Look the part:
+-
 Level 1
 Reload 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Sorcery )
 "I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload." x3

@@ -9,6 +9,9 @@ Class: Anti-Paladin
 Armor: 4pts
 Shields: Large
 Weapons: No Javelins or Great Weapons due to Corruptor
+Look the part:
+Terror 1/Life Charge x10 (m) (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
 Level 1
 Immune to Command ( T ) ( Trait )
 Immune to Flame ( T ) ( Trait )

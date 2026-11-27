@@ -1,0 +1,134 @@
+Fixed: failed with a logged bug before, passes now (105)
+  bugs-points.spec.ts > Bard: point refunds > a list emptied after mixed adds and removes is back to its starting points  [BUG-001]
+  bugs-points.spec.ts > Bard: point refunds > after a removal the list can still buy everything it has points for  [BUG-001]
+  bugs-points.spec.ts > Bard: point refunds > after removals a level cannot hold more of its own spells than it has points  [BUG-001]
+  bugs-points.spec.ts > Bard: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have  [BUG-001]
+  bugs-points.spec.ts > Druid: point refunds > a list emptied after mixed adds and removes is back to its starting points  [BUG-001]
+  bugs-points.spec.ts > Druid: point refunds > after a removal the list can still buy everything it has points for  [BUG-001]
+  bugs-points.spec.ts > Druid: point refunds > after removals a level cannot hold more of its own spells than it has points  [BUG-001]
+  bugs-points.spec.ts > Druid: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have  [BUG-001]
+  bugs-points.spec.ts > Healer: point refunds > a list emptied after mixed adds and removes is back to its starting points  [BUG-001]
+  bugs-points.spec.ts > Healer: point refunds > after a removal the list can still buy everything it has points for  [BUG-001]
+  bugs-points.spec.ts > Healer: point refunds > after removals a level cannot hold more of its own spells than it has points  [BUG-001]
+  bugs-points.spec.ts > Healer: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have  [BUG-001]
+  bugs-points.spec.ts > Wizard: point refunds > a list emptied after mixed adds and removes is back to its starting points  [BUG-001]
+  bugs-points.spec.ts > Wizard: point refunds > after a removal the list can still buy everything it has points for  [BUG-001]
+  bugs-points.spec.ts > Wizard: point refunds > after removals a level cannot hold more of its own spells than it has points  [BUG-001]
+  bugs-points.spec.ts > Wizard: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have  [BUG-001]
+  bugs-points.spec.ts > archetypes that change prices > Healer: Heal and Priest in either order keep points and prices in step  [BUG-007]
+  flows-app.spec.ts > navigation > a link to a list that does not exist (/legacyListDetails/99) does not blank the app  [BUG-008]
+  flows-app.spec.ts > navigation > a link to a list that does not exist (/listDetails/99) does not blank the app  [BUG-008]
+  flows-app.spec.ts > navigation > a link to a list that does not exist (/modifyList/99) does not blank the app  [BUG-008]
+  flows-caster.spec.ts > archetypes on the edit screen > Heal bought before Priest is refunded when Priest is taken  [BUG-007]
+  flows-caster.spec.ts > archetypes on the edit screen > removing Priest charges for a Heal that was taken for free  [BUG-007]
+  flows-caster.spec.ts > buying and removing spells > pressing the mode that is already active keeps that mode  [BUG-006]
+  flows-caster.spec.ts > buying and removing spells > the limit message does not repeat an earlier "cannot afford" message  [BUG-005]
+  flows-lists.spec.ts > modify and delete a list > turning Look The Part off for a caster takes the extra point back  [BUG-004]
+  flows-lists.spec.ts > modify and delete a list > turning Look The Part on for a caster adds the extra point at the top level  [BUG-004]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 2, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 2, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, seed 1  [BUG-001, BUG-010]
+  invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, seed 2  [BUG-001, BUG-010]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 2, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 2, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 2, Look The Part, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 2, seed 2  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 4, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 6, Look The Part, seed 1  [BUG-001]
+  invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 6, Look The Part, seed 2  [BUG-001]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Anti-Paladin L3 (id 10) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Anti-Paladin L6 LTP (id 9) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Archer L3 (id 12) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Archer L6 LTP (id 11) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Assassin L3 (id 14) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Assassin L6 LTP (id 13) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Barbarian L3 (id 16) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Barbarian L6 LTP (id 15) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Monk L3 (id 18) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Monk L6 LTP (id 17) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Paladin L3 (id 20) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Paladin L6 LTP (id 19) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Scout L3 (id 22) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Scout L6 LTP (id 21) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Untouched Monk (id 26) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Warrior L3 (id 24) keeps its Look The Part abilities  [BUG-009]
+  saved-lists.spec.ts > lists saved as V8.6.4 > Warrior L6 LTP (id 23) keeps its Look The Part abilities  [BUG-009]
+
+Broke (0)
+
+Changed in another way (0)
+
+Added tests (15)
+  bugs-points.spec.ts > archetypes that change prices > Bard: Equipment costs double under Dervish and the normal price again when Dervish goes
+  bugs-points.spec.ts > archetypes that change prices > Druid: Equipment is free under Ranger and paid for again when Ranger goes
+  bugs-points.spec.ts > archetypes that change prices > Druid: an Enchantment bought before Ranger is charged at the Ranger price
+  points-repair.spec.ts > a list that holds more than it can pay for > cannot buy more until it is legal again, and removing a spell clears the warning
+  points-repair.spec.ts > a list that holds more than it can pay for > is flagged in the editor and nothing is removed
+  points-repair.spec.ts > archetypes that change prices reprice what the list holds > Equipment bought before Ranger stays on the list and becomes free
+  points-repair.spec.ts > archetypes that change prices reprice what the list holds > Heal is free under Priest and is charged again when Priest goes
+  points-repair.spec.ts > archetypes that change prices reprice what the list holds > Ranger cannot be dropped while the list relies on its free Equipment, and the message names it
+  points-repair.spec.ts > archetypes that change prices reprice what the list holds > Ranger is refused when the list cannot pay the doubled Enchantments, and the message names them
+  points-repair.spec.ts > archetypes that change prices reprice what the list holds > an Enchantment bought before Ranger stays and is charged double
+  points-repair.spec.ts > archetypes that change prices reprice what the list holds > the modify screen recalculates points when the level stays and Look The Part changes
+  points-repair.spec.ts > lists saved with wrong point totals > a martial list that lost its Look The Part abilities gets them back, with nothing chosen
+  points-repair.spec.ts > lists saved with wrong point totals > an empty list that lost a point gets it back when the app starts
+  points-repair.spec.ts > lists saved with wrong point totals > points left on the wrong level are moved to the right one
+  points-repair.spec.ts > lists saved with wrong point totals > the repair changes points only, never the spells
+
+Removed tests (3)
+  bugs-points.spec.ts > archetypes that change prices > Bard: Equipment bought before Dervish is handed back, and costs double under Dervish
+  bugs-points.spec.ts > archetypes that change prices > Druid: Equipment bought before Ranger is handed back, and is free under Ranger
+  bugs-points.spec.ts > archetypes that change prices > Druid: an Enchantment bought before Ranger is charged at the Ranger price or handed back
+
+Same result in both runs: 332 of 440

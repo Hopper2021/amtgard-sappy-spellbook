@@ -1,6 +1,6 @@
 Kept (41): Barkskin, Entangle, Equipment: Weapon, Short, Imbue Armor, Mend, Corrosive Mist, Equipment: Shield, Small, Force Bolt, Gift of Earth, Heal, Innate, Poison, Release, Stoneform, Attuned, Bear Strength, Extension, Gift of Fire, Greater Mend, Regeneration, Stoneskin, Flame Blade, Gift of Water, Golem, Iceball, Lycanthropy, Swift, Teleport, Ambulant, Essence Graft, Gift of Air, Heart of the Swarm, Ironskin, Poison Glands, Resurrect, Troll Blood, Imbue Weapon, Naturalize Magic, Snaring Vines, Summoner, Word of Mending
 
-Level 1 (1) available: 13
+Level 1 (0) available: 0
   Barkskin x1 | cost 1
   Entangle x1 | cost 1
   Equipment: Weapon, Short x1 | cost 2
@@ -8,7 +8,7 @@ Level 1 (1) available: 13
   Heat Weapon | cost 1 | restricted
   Imbue Armor x1 | cost 1
   Mend x1 | cost 1
-Level 2 (0) available: 12
+Level 2 (0) available: 0
   Corrosive Mist x1 | cost 1
   Equipment: Shield, Small x1 | cost 4
   Force Bolt x1 | cost 1
@@ -18,7 +18,7 @@ Level 2 (0) available: 12
   Poison x1 | cost 1
   Release x1 | cost 1
   Stoneform x1 | cost 1
-Level 3 (2) available: 12
+Level 3 (0) available: 0
   Attuned x1 | cost 1
   Bear Strength x1 | cost 1
   Dispel Magic | cost 1 | restricted
@@ -28,7 +28,7 @@ Level 3 (2) available: 12
   Icy Blast | cost 1 | restricted
   Regeneration x1 | cost 1
   Stoneskin x1 | cost 1
-Level 4 (4) available: 10
+Level 4 (0) available: 0
   Equipment: Weapon, Long | cost 4 | restricted
   Flame Blade x1 | cost 2
   Gift of Water x1 | cost 1
@@ -37,7 +37,7 @@ Level 4 (4) available: 10
   Lycanthropy x1 | cost 1
   Swift x1 | cost 1
   Teleport x1 | cost 1
-Level 5 (5) available: 6
+Level 5 (0) available: 0
   Ambulant x1 | cost 1
   Equipment: Weapon, Great | cost 5 | restricted
   Essence Graft x1 | cost 1
@@ -47,7 +47,7 @@ Level 5 (5) available: 6
   Poison Glands x1 | cost 1
   Resurrect x1 | cost 2
   Troll Blood x1 | cost 1
-Level 6 (1) available: 1
+Level 6 (0) available: 0
   Avatar of Nature | cost 1
   Call Lightning | cost 1 | restricted
   Imbue Weapon x1 | cost 1

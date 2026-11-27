@@ -9,6 +9,9 @@ Class: Barbarian
 Armor: None due to Berserker
 Shields: Medium
 Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
 Level 1
 Berserk ( T ) ( Trait )
 Immune to Command ( T ) ( Trait )

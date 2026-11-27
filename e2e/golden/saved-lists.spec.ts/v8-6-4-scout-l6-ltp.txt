@@ -9,6 +9,9 @@ Class: Scout
 Armor: 3pts
 Shields: None due to Hunter
 Weapons: May wield Great Weapons and Javelins due to Hunter
+Look the part:
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
 Level 1
 Tracking 2/Life Charge x3 (ex) (Ambulant) (20') ( Verbal )( Sorcery )
 "Tracking" x3

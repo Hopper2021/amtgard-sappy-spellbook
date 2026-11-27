@@ -8,15 +8,15 @@ import { test, TestInfo } from '@playwright/test'
 //
 // Set E2E_STRICT=1 to run these tests as ordinary tests and see the failures.
 export const KNOWN_BUGS: Record<string, { title: string; fixedIn?: string }> = {
-  'BUG-001': { title: 'Removing a spell can refund its points to the wrong level or drop them' },
+  'BUG-001': { title: 'Removing a spell can refund its points to the wrong level or drop them', fixedIn: 'phase 1' },
   'BUG-003': { title: 'Android back gesture leaves the app instead of going back one screen' },
-  'BUG-004': { title: 'Changing Look The Part on the modify screen does not change a caster list\'s points' },
-  'BUG-005': { title: 'Toast keeps showing "You cannot afford this spell" after it first appears, alongside later messages' },
-  'BUG-007': { title: 'Priest and Heal: Heal bought before Priest keeps its point spent, and Heal taken free stays free after Priest is removed' },
-  'BUG-008': { title: 'A link to a list that no longer exists leaves a blank white screen' },
-  'BUG-010': { title: 'Ranger: an Enchantment bought before Ranger stays at the old price while the list shows it at double' },
-  'BUG-009': { title: 'Opening a V8.6.4 martial list drops its Look The Part choices' },
-  'BUG-006': { title: 'Pressing the Add or Remove button that is already active switches to the other mode' },
+  'BUG-004': { title: 'Changing Look The Part on the modify screen does not change a caster list\'s points', fixedIn: 'phase 1' },
+  'BUG-005': { title: 'Toast keeps showing "You cannot afford this spell" after it first appears, alongside later messages', fixedIn: 'phase 1' },
+  'BUG-007': { title: 'Priest and Heal: Heal bought before Priest keeps its point spent, and Heal taken free stays free after Priest is removed', fixedIn: 'phase 1' },
+  'BUG-008': { title: 'A link to a list that no longer exists leaves a blank white screen', fixedIn: 'phase 1' },
+  'BUG-010': { title: 'Ranger: an Enchantment bought before Ranger stays at the old price while the list shows it at double', fixedIn: 'phase 1' },
+  'BUG-009': { title: 'Opening a V8.6.4 martial list drops its Look The Part choices', fixedIn: 'phase 1' },
+  'BUG-006': { title: 'Pressing the Add or Remove button that is already active switches to the other mode', fixedIn: 'phase 1' },
 }
 
 /** Archetype checks in archetype-consistency.spec.ts that fail today, by `${archetype}:${check}`. */

@@ -9,6 +9,8 @@ Class: Warrior
 Armor: 6pts
 Shields: Large
 Weapons: All Melee, Javelins
+Look the part:
+-
 Level 1
 Harden 1/Life (ex) (Self) ( Enchantment )( Protection )
 "I enchant thee with Harden" x3

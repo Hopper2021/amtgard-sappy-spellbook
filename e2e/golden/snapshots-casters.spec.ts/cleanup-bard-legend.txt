@@ -1,6 +1,6 @@
 Kept (39): Confidence, Equipment: Weapon, Short, Insult, Release, Shove, Song of Determination, Empower, Equipment: Armor, 1 Point, Greater Release, Innate, Mend, Song of Battle, Song of Visit, Awe, Battlefield Triage, Break Concentration, Extension, Equipment: Shield, Small, Song of Freedom, Amplification, Equipment: Weapon, Long, Restoration, Sleight of Mind, Song of Deflection, Song of Power, Suppress Aura, Terror, Agoraphobia, Ambulant, Discordia, Equipment: Shield, Medium, Heart of the Swarm, Lost, Song of Survival, Equipment: Armor, 1 Point, Legend, Silver Tongue, Song of Interference, Stun
 
-Level 1 (0) available: 1
+Level 1 (0) available: 0
   Confidence x1 | cost 1
   Equipment: Weapon, Short x1 | cost 2
   Experienced | cost 2
@@ -8,7 +8,7 @@ Level 1 (0) available: 1
   Release x1 | cost 1
   Shove x1 | cost 1
   Song of Determination x1 | cost 1
-Level 2 (0) available: 1
+Level 2 (0) available: 0
   Empower x1 | cost 1
   Equipment: Armor, 1 Point x1 | cost 3
   Greater Release x1 | cost 1
@@ -16,14 +16,14 @@ Level 2 (0) available: 1
   Mend x1 | cost 1
   Song of Battle x1 | cost 1
   Song of Visit x1 | cost 1
-Level 3 (0) available: 1
+Level 3 (0) available: 0
   Awe x1 | cost 1
   Battlefield Triage x1 | cost 1
   Break Concentration x1 | cost 1
   Extension x1 | cost 1
   Equipment: Shield, Small x1 | cost 2
   Song of Freedom x1 | cost 1
-Level 4 (1) available: 1
+Level 4 (0) available: 0
   Amplification x1 | cost 1
   Equipment: Weapon, Long x1 | cost 3
   Restoration x1 | cost 1

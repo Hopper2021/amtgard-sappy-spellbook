@@ -2,7 +2,9 @@
 
 Each bug has tests that fail because of it. Those tests call `knownBug('BUG-nnn')`, or are listed in `expected-failures.json` when they are random sequences, so the suite stays green until the fix lands. When a bug is fixed, set `fixedIn` for it in `helpers/known-bugs.ts`. From then on its tests have to pass.
 
-All of these were found on commit `46f4789` (V8.7, the build on swiftgard.com and Play release 17). To see the failures themselves, run the suite with `E2E_STRICT=1`.
+All of these were found on commit `46f4789` (V8.7, the build on swiftgard.com and Play release 17). `reports/baseline` holds the result of every test on that commit.
+
+Status: BUG-001 and BUG-004 to BUG-010 are fixed on branch `fix/phase-1-points`. BUG-003 is open and waits for the Android work.
 
 ## BUG-001: removing a spell can refund its points to the wrong level or drop them
 
@@ -17,7 +19,9 @@ The cause is in `src/components/EditSpells.tsx`. The app stores the remaining po
 
 In the random sequences, 34 of 48 with plain spells only and 28 of 40 with archetypes and Experienced break at least one point rule.
 
-Tests: `bugs-points.spec.ts` (16 tests, the four forms for each caster class) and the 62 sequences in `expected-failures.json`.
+Fixed: remaining points are no longer stored and adjusted. `src/points.js` works them out from the spells a list holds every time (each level pays for its own spells first and carries what it cannot pay up to the next level), and `src/casterRules.ts` supplies the prices with archetypes applied. Lists saved with wrong totals are put right when the app starts (`src/savedLists.ts`). A list that holds more than it can pay for is not changed: the editor says how many points it is over and refuses purchases until the player removes something.
+
+Tests: `bugs-points.spec.ts` (16 tests, the four forms for each caster class), the 62 random sequences that failed on the baseline, `points-repair.spec.ts`, and `src/points.test.js`.
 
 ## BUG-003: the Android back gesture leaves the app
 
@@ -27,11 +31,15 @@ Swiping back from any screen hides the app instead of going back one screen. `@c
 
 Long press a caster list, choose Modify, tick Look The Part and press Update. The list is saved with Look The Part on, but its top level still has 5 points instead of 6. Unticking it leaves 6. `ModifySpellList.tsx` only flips the flag. The create screen does it correctly.
 
+Fixed: the modify screen works a caster's points out again when it saves (`ModifySpellList.tsx`).
+
 Tests: two in `flows-lists.spec.ts`.
 
 ## BUG-005: the "cannot afford" message never goes away
 
 After the first "You cannot afford this spell at this level." message, every later message on the edit screen repeats it, for example "You cannot afford this spell at this level. Maximum spell purchase amount reached." `cannotAffordSpell` in `EditSpells.tsx` is set to true and never set back. The Experienced message does the same.
+
+Fixed: the editor shows one message at a time.
 
 Tests: one in `flows-caster.spec.ts`.
 
@@ -39,11 +47,15 @@ Tests: one in `flows-caster.spec.ts`.
 
 On the caster edit screen, pressing Add while in Add mode switches to Remove mode, and the same the other way round. Both buttons toggle instead of selecting their own mode.
 
+Fixed: each button selects its own mode.
+
 Tests: one in `flows-caster.spec.ts`.
 
 ## BUG-007: Priest and Heal do not keep points and prices in step
 
 Priest makes Heal cost 0. If Heal is bought first (1 point) and Priest is taken afterwards, the edit screen shows Heal at cost 0 but the point stays spent. If Priest is taken first, Heal is bought for 0, and Priest is then removed, the list keeps Heal for free while the screen shows it at cost 1. In `addSpellToList` the refund of Heal is computed and then overwritten by the stale list, and removing Priest does nothing about Heal.
+
+Fixed by the same change as BUG-001. Heal stays on the list and is free while Priest is held, and costs its point again when Priest goes. If the list cannot pay for that, Priest cannot be removed until something else is.
 
 Tests: two in `flows-caster.spec.ts`, one in `bugs-points.spec.ts`.
 
@@ -51,11 +63,15 @@ Tests: two in `flows-caster.spec.ts`, one in `bugs-points.spec.ts`.
 
 Opening `#/listDetails/<id>`, `#/modifyList/<id>` or `#/legacyListDetails/<id>` for an id that is not saved crashes the page ("Cannot read properties of undefined"). This can happen from a bookmark or from the back button after deleting a list. `#/editList/<id>` and `#/editMartialList/<id>` do not crash.
 
+Fixed: a list screen opened for a list that is not saved goes to the home screen (`App.js`).
+
 Tests: three in `flows-app.spec.ts`.
 
 ## BUG-009: opening a V8.6.4 martial list drops its Look The Part abilities
 
 `updateOldVersionedSpellList` in `Home.tsx` rewrites a V8.6.4 list as V8.7 and leaves out `lookThePartSpells`. For a martial list with Look The Part, the "Look the part" section disappears from the details page, and the choice cannot be made again.
+
+Fixed: the abilities are kept when a V8.6.4 list is opened (`Home.tsx`). A list that already lost them gets the class's Look The Part abilities back when the app starts, with nothing chosen (`savedLists.ts`).
 
 Tests: 17 in `saved-lists.spec.ts`, one per martial list in the V8.6.4 fixture.
 
@@ -63,7 +79,9 @@ Tests: 17 in `saved-lists.spec.ts`, one per martial list in the V8.6.4 fixture.
 
 Ranger doubles Enchantment costs for a Druid. Buy an Enchantment for 1 point, then take Ranger. The edit screen shows the Enchantment at cost 2, but only 1 point is spent. Taking Ranger removes and refunds Equipment (which becomes free), but does nothing about Enchantments already held.
 
-Tests: one in `bugs-points.spec.ts`. Two random sequences in `expected-failures.json` also touch it.
+Fixed by the same change as BUG-001. Spells stay on the list when an archetype changes prices and are charged at the new price. If the list cannot pay, the archetype is refused with a message that names the spells whose cost it raises.
+
+Tests: one in `bugs-points.spec.ts`, four in `points-repair.spec.ts`. Two of the random sequences that failed on the baseline also touched it.
 
 ## Checked and found consistent
 

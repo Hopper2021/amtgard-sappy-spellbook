@@ -9,6 +9,9 @@ Class: Paladin
 Armor: 4pts
 Shields: Large
 Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m) (20') ( Verbal )( Command )
+"I command thee awed" x3
 Level 1
 Immune to Command ( T ) ( Trait )
 Immune to Death ( T ) ( Trait )

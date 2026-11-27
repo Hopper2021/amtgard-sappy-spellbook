@@ -9,6 +9,8 @@ Class: Monk
 Armor: 1pt
 Shields: None
 Weapons: All Melee, Heavy Thrown
+Look the part:
+-
 Level 1
 Enlightened Soul ( T ) ( Trait )
 Missile Block ( T ) ( Trait )

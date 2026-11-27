@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { EditView, readEdit, savedList, seedAndOpen, settle } from './app'
+import { EditView, readEdit, savedList, seedAndOpen, settle, toastText } from './app'
 import { canonicalRemaining, emptyCasterList, rng, SavedList, startingPoints } from './model'
 import { casterEntries, EXPERIENCED_ID, spellById, spellName, TableEntry } from './rules'
 
@@ -177,6 +177,7 @@ export class CasterRun {
           await closeModalIfOpen(this.page)
         }
       }
+      const toast = await toastText(this.page)
       const after = await this.check(describeAction(action) + note)
       const bought = held(after.saved, action.id) > held(before.saved, action.id)
       // Was a refusal or an acceptance right? Judged by the model on the state before the click.
@@ -186,7 +187,10 @@ export class CasterRun {
         wanted[entry.level - 1] += shown.cost ?? entry.cost
         const affordable = canonicalRemaining(this.start, wanted).feasible
         const consistentBefore = canonicalRemaining(this.start, demandBefore).feasible
-        if (consistentBefore && affordable && !bought) this.report('refused-affordable-spell', `${spellName(action.id)} (level ${entry.level}, cost ${shown.cost}) was refused with points ${JSON.stringify(before.saved.levels.map((l: any) => l.points))} and spells costing ${JSON.stringify(demandBefore)} per level`)
+        // An archetype that raises prices can be refused although its own cost is affordable.
+        // The app says so in its message, and that refusal is correct.
+        const repriceRefusal = spellById(action.id).type === 'Archetype' && toast.includes('raises the cost of')
+        if (consistentBefore && affordable && !bought && !repriceRefusal) this.report('refused-affordable-spell', `${spellName(action.id)} (level ${entry.level}, cost ${shown.cost}) was refused with points ${JSON.stringify(before.saved.levels.map((l: any) => l.points))} and spells costing ${JSON.stringify(demandBefore)} per level`)
         if (!affordable && bought) this.report('accepted-unaffordable-spell', `${spellName(action.id)} (level ${entry.level}, cost ${shown.cost}) was accepted with spells already costing ${JSON.stringify(demandBefore)} per level`)
       }
     } else {
