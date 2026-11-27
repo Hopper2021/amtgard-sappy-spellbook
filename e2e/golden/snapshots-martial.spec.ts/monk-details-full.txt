@@ -1,0 +1,41 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 1
+Enlightened Soul ( T ) ( Trait )
+Missile Block ( T ) ( Trait )
+Level 2
+Banish 1/Life Charge x5 (ex) (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant) (Self) ( Verbal )( Protection )
+"Sanctuary"
+Level 4
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 5
+Resurrect 1/Refresh Charge x5 (m) (Other) ( Verbal )( Spirit )
+"Sword Cut, spear stab, mace smash, arrow jab,
+Let the white light of healing descend on thee.
+Let the white light of healing stop thy spilling blood.
+Let the white light of healing mend thy bones.
+Let the white light of healing close thy wounds.
+Let the white light of healing restore thy vigor.
+The white light of healing hath resurrected thee."
+Level 6
+Innate 1/Life (ex) ( Meta-Magic )( Neutral )
+"Innate"
+Optional, Pick one in edit mode
+Medium
+Mystic

@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Mend",
+  "id": 98,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": null
+  },
+  "range": "Touch",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ },
+ {
+  "name": "Sleight of Mind",
+  "id": 136,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": null
+  },
+  "range": "Self",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

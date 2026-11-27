@@ -1,0 +1,56 @@
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities [restricted]
+Level 4 Abilities
+  Greater Resurrect
+Level 5 Abilities
+  Awe
+Level 6 Abilities
+  Protection from Magic [restricted]
+  Optional, Pick one:
+    (x) Guardian
+  Imbue Shield
+  Martyr
+    ( ) Inquisitor
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m) (20') ( Verbal )( Command )
+"I command thee awed" x3
+Level 1
+Immune to Command ( T ) ( Trait )
+Immune to Death ( T ) ( Trait )
+Level 2
+Greater Heal 1/Life Charge x3 (m) (Touch) ( Verbal )( Spirit )
+"By the grace of the divine thou art healed" x5
+Level 3
+-
+Level 4
+Greater Resurrect 1/Life (m) (Other) ( Verbal )( Spirit )
+"By the grace of the divine thou art resurrected" x5
+Level 5
+Awe 1/Life (m) (20') ( Verbal )( Command )
+"I command thee awed" x3
+Level 6
+-
+Archetype chosen: Guardian ( Archetype )( Neutral )
+Imbue Shield 1/Life (Touch) (m) ( Enchantment )( Protection )
+"This Shield shall neither bend nor break" x3
+( White strip )
+Martyr 2/Life Charge x3 (Other) (ex) ( Verbal )( Spirit )
+"Thy burdens are mine to bear."

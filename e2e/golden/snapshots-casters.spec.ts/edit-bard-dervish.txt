@@ -1,0 +1,49 @@
+Level 1 (5) available: 28
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 4
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 23
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 6
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 18
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 4
+  Song of Freedom | cost 1
+Level 4 (5) available: 13
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 6
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+Level 5 (5) available: 8
+  Agoraphobia | cost 1
+  Ambulant | cost 1
+  Discordia | cost 1
+  Equipment: Shield, Medium | cost 6
+  Heart of the Swarm | cost 1
+  Lost | cost 1
+  Song of Survival | cost 1
+Level 6 (3) available: 3
+  Combat Caster | cost 2
+  Dervish x1 | cost 2
+  Equipment: Armor, 1 Point | cost 4
+  Legend | cost 1
+  Silver Tongue | cost 1
+  Song of Interference | cost 1
+  Stun | cost 1

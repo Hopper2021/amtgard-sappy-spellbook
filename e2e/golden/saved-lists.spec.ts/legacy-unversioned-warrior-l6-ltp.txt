@@ -1,0 +1,36 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Level 1
+-
+Level 2
+Scavenge (Self) ( Verbal )( Sorcery )
+"Scavenge"
+Level 3
+-
+Level 4
+Insult (20') ( Verbal )( Command )
+"I command thy attention" x3
+Level 5
+Shake It Off (Self) ( Verbal )( Spirit )
+"I shall overcome"
+Level 6
+Ancestral Armor (Self) ( Enchantment )( Protection )
+"May this armor protect thee from all forms of harm"
+( White strip )
+Archetype chosen: Juggernaut ( Archetype )( Neutral )
+Greater Harden (Self) (ex) ( Enchantment )( Protection )
+"I enchant thee with Greater Harden" x3
+( White strip )
+Phoenix Tears (Self) (ex) (Swift) ( Enchantment )( Spirit )
+"May the tears of the phoenix wash over thee"
+( Two white strips )
+Imbue Armor ( T ) ( Trait )

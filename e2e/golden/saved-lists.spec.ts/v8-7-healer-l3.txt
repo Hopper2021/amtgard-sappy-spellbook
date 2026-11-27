@@ -1,0 +1,36 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Healer
+All points spent!
+**** Spells ****
+Level 1
+2x Banish 2/Life (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+1x Equipment: Weapon, Short ( Neutral )
+1x Heal Unlimited (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+1x Blessing Against Wounds 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee against wounds" x3
+( White strip )
+1x Equipment: Shield, Small ( Neutral )
+Level 2
+1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
+"The strength of earth is mine to evoke" x3
+( Brown Magic Ball )
+1x Hold Person 1/Life Charge x3 (20') ( Verbal )( Command )
+"I command thee to stop" x3
+1x Shove 1/Life (20') ( Verbal )( Sorcery )
+"My power shoves thee" x3
+Level 3
+1x Astral Intervention 1/Life Charge x3 (20') ( Verbal )( Command )
+"I command thee to retreat into the aether" x3
+1x Greater Harden 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with Greater Harden" x3
+( White strip )
+1x Raise Dead 1/Life (Touch) ( Verbal )( Death )
+"Rise and fight again" x5

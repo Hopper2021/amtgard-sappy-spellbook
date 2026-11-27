@@ -1,0 +1,60 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Druid
+Points Remaining...
+L3: 3,L4: 3,L5: 2,L6: 2,
+**** Spells ****
+Level 1
+2x Barkskin 4/Refresh Charge x10 (Self) ( Enchantment )( Protection )
+"I enchant thee with barkskin" x3
+( White strip )
+1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
+"The strength of earth is mine to evoke" x3
+( Brown Magic Ball )
+1x Equipment: Weapon, Short ( Neutral )
+1x Imbue Armor 2/Life (Self) ( Enchantment )( Protection )
+"I enchant thee with Imbued Armor" x3
+( White strip )
+Level 2
+1x Force Bolt 2/Balls Unlimited ( Magic Ball )( Sorcery )
+"Forcebolt" x3
+( Blue Magic Ball )
+1x Innate 1/Refresh ( Meta-Magic )( Neutral )
+"Innate"
+1x Stoneform 1/Refresh Charge x3 (Self) ( Verbal )( Protection )
+"I take the form of stone"
+Level 3
+1x Greater Mend 1/Refresh (Touch) ( Verbal )( Sorcery )
+"Return this <object name> to its former glory" x5
+1x Stoneskin 2/Refresh (Self) ( Enchantment )( Protection )
+"May nature protect thee from all forms of attack" x3
+( White strip )
+Level 4
+1x Gift of Water 2/Refresh (Self) ( Enchantment )( Sorcery )
+"I grant thee a gift of the water" x3
+( White strip and yellow strip )
+1x Lycanthropy 2/Refresh (Self) ( Enchantment )( Death )
+"I enchant thee with Lycanthopy" x3
+( White strip and red strip )
+Level 5
+1x Ambulant 1/Life ( Meta-Magic )( Neutral )
+"Ambulant"
+1x Gift of Air 2/Refresh (Other) ( Enchantment )( Protection )
+"I grant thee a gift of the air" x3
+( White strip )
+1x Poison Glands 2/Refresh (Other) ( Enchantment )( Death )
+"Thou shalt secrete poison from thy venemous glands" x3
+( Red strip )
+Level 6
+1x Avatar of Nature ( Archetype )( Neutral )
+1x Naturalize Magic 2/Refresh (Self) ( Enchantment )( Sorcery )
+"I shall restore the balance" x3
+( Three red strips )
+1x Summoner ( Archetype )( Neutral )

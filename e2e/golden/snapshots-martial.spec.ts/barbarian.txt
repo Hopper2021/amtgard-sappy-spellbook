@@ -1,0 +1,431 @@
+=== Barbarian, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+
+=== Barbarian, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+
+=== Barbarian, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+
+=== Barbarian, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+
+=== Barbarian, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+
+=== Barbarian, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+
+=== Barbarian, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+
+=== Barbarian, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+
+=== Barbarian, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+Level 5 Abilities
+  Brutal Strike
+
+=== Barbarian, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+Level 5 Abilities
+  Brutal Strike
+
+=== Barbarian, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+-
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant)
+Level 6
+Blood and Thunder Unlimited (ex)
+Optional, Pick one in edit mode
+Raider
+Berserker
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+Level 5 Abilities
+  Brutal Strike
+Level 6 Abilities
+  Blood and Thunder
+  Optional, Pick one:
+    ( ) Raider
+    ( ) Berserker
+
+=== Barbarian, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 1
+Berserk ( T )
+Immune to Command ( T )
+Immune to Subdual ( T )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 3
+Adrenaline Unlimited (ex)
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant)
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant)
+Level 6
+Blood and Thunder Unlimited (ex)
+Optional, Pick one in edit mode
+Raider
+Berserker
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+Level 5 Abilities
+  Brutal Strike
+Level 6 Abilities
+  Blood and Thunder
+  Optional, Pick one:
+    ( ) Raider
+    ( ) Berserker

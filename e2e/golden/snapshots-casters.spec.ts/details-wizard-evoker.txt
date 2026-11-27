@@ -1,0 +1,124 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Wizard
+All points spent!
+**** Spells ****
+Level 1
+1x Banish 1/Life (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+1x Equipment: Weapon, Short ( Neutral )
+1x Force Barrier 1/Life (Self) ( Verbal )( Sorcery )
+"I shall not be harmed"
+1x Force Bolt 3/Balls Unlimited ( Magic Ball )( Sorcery )
+"Forcebolt" x3
+( Blue Magic Ball )
+1x Heat Weapon 1/Life (20') ( Verbal )( Flame )
+"I call upon flame to heat that [type of weapon]" x3
+1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+1x Shove 1/Life Charge x3 (20') ( Verbal )( Sorcery )
+"My power shoves thee" x3
+Level 2
+1x Astral Intervention 1/Life (20') ( Verbal )( Command )
+"I command thee to retreat into the aether" x3
+1x Break Concentration 1/Life (20') ( Verbal )( Command )
+"I command thee suppressed"
+1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
+"The strength of earth is mine to evoke" x3
+( Brown Magic Ball )
+1x Innate 1/Refresh ( Meta-Magic )( Neutral )
+"Innate"
+1x Planar Grounding 1/Refresh (20') ( Verbal )( Sorcery )
+"My power closes the aether to you" x3
+1x Release 1/Life (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+1x Suppression Bolt 1/Ball Unlimited ( Magic Ball )( Subdual )
+"The strength of suppression is mine to evoke" x3
+( Purple Magic Ball )
+1x Teleport 1/Life (Touch) ( Verbal )( Sorcery )
+"I travel through the aether" x5
+Level 3
+1x Dispel Magic 1/Refresh Charge x3 (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+1x Dragged Below 1/Refresh (20') ( Verbal )( Death )
+"Death comes for thee from below" x3
+1x Extension 1/Life ( Meta-Magic )( Neutral )
+"Extension"
+1x Greater Mend 1/Refresh (Touch) ( Verbal )( Sorcery )
+"Return this <object name> to its former glory" x5
+1x Hold Person 1/Life (20') ( Verbal )( Command )
+"I command thee to stop" x3
+1x Iceball 1/Ball Unlimited ( Magic Ball )( Subdual )
+"The strength of ice is mine to evoke" x3
+( White Magic Ball )
+1x Lightning Bolt 1/Ball Unlimited ( Magic Ball )( Flame )
+"The flame of storms is mine to evoke" x3
+( Yellow Magic Ball )
+1x Ravage 2/Life (20') ( Verbal )( Death )
+"Death shall make thee fragile" x3
+1x Shatter Weapon 1/Refresh (20') ( Verbal )( Sorcery )
+"My power destroys thy [type of weapon]" x3
+1x Throw 1/Refresh (20') ( Verbal )( Sorcery )
+"My power throws thee" x3
+Level 4
+1x Destroy Armor 2/Refresh (20') ( Verbal )( Death )
+"Death destroys thy [hit location] armor" x3
+1x Dimensional Rift 1/Refresh (20') ( Verbal )( Sorcery )
+"The power of the aether consumes thee" x3
+1x Fireball 1/Ball Unlimited ( Magic Ball )( Flame )
+"The flame of fire is mine to evoke" x3
+( Red Magic Ball )
+1x Icy Blast 1/Refresh (20') ( Verbal )( Sorcery )
+"My power makes thee frozen" x3
+1x Shatter 1/Refresh (20') ( Verbal )( Sorcery )
+"My power shatters thy body" x3
+1x Suppress Aura 1/Refresh (50') ( Verbal )( Command )
+"I command thee powerless" x3
+1x Swift 1/Life ( Meta-Magic )( Neutral )
+"Swift"
+1x Vampirism 1/Refresh (Other) ( Enchantment )( Death )
+"Thy hunger can never be sated" x3
+( Yellow strip and white strip )
+1x Wounding 1/Refresh Charge x3 (20') ( Verbal )( Death )
+"Death strikes off thy [left/right] [arm/leg]" x3
+Level 5
+1x Ambulant 1/Life ( Meta-Magic )( Neutral )
+"Ambulant"
+1x Contagion 1/Refresh (Other) ( Enchantment )( Death )
+"May thou bear this plague to all" x3
+( Red strip )
+1x Equipment: Weapon, Long ( Neutral )
+1x Phase Bolt 1/Ball Unlimited ( Magic Ball )( Sorcery )
+"The power of sorcery is mine to evoke" x3
+( Gray Magic Ball )
+1x Pyrotechnics 1/Refresh (50') ( Verbal )( Flame )
+"I call upon the element of flame to destroy thy belongings" x3
+1x Steal Life Essence 1/Life (Touch) ( Verbal )( Death )
+"Steal life"
+1x Void Touched 1/Refresh (Other) ( Enchantment )( Sorcery )
+"Embrace the old ones and surrender thyself" x3
+( Red strip and white strip )
+1x Ward Self 1/Refresh (Self) ( Enchantment )( Protection )
+"The power of magic defends me" x3
+( White strip )
+Level 6
+1x Elemental Barrage 1/Refresh Charge x10 (Self) ( Verbal )( Sorcery )
+"I am filled with the power of magic"
+1x Evoker ( Archetype )( Neutral )
+1x Finger of Death 1/Refresh (20') ( Verbal )( Death )
+"I call upon death to smite thee" x3
+1x Persistent 1/Refresh ( Meta-Magic )( Neutral )
+"Persistent"
+1x Protection from Magic 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with protection from magic" x3
+( White strip )
+1x Sphere of Annihilation 1/Ball Unlimited ( Magic Ball )( Sorcery )
+"The power of void is mine to evoke" x3
+( Black Magic Ball )
+1x Word of Mending 1/Refresh (Touch) ( Verbal )( Sorcery )
+"Spedoinkle"

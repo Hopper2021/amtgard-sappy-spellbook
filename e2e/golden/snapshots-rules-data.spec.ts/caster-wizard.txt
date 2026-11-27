@@ -1,0 +1,58 @@
+Level 1
+  Banish (#13) | cost 1 | max - | 1/Life
+  Equipment: Weapon, Short (#52) | cost 2 | max 1 | -
+  Experienced (#56) | cost 2 | max 2 | -
+  Force Barrier (#66) | cost 1 | max - | 1/Life
+  Force Bolt (#61) | cost 1 | max 8 | 3/Balls Unlimited
+  Heat Weapon (#78) | cost 1 | max - | 1/Life
+  Mend (#98) | cost 1 | max - | 1/Life
+  Shove (#134) | cost 1 | max - | 1/Life Charge x3
+Level 2
+  Astral Intervention (#12) | cost 1 | max - | 1/Life
+  Break Concentration (#31) | cost 1 | max - | 1/Life
+  Entangle (#48) | cost 1 | max 3 | 2/Balls Unlimited
+  Innate (#86) | cost 1 | max - | 1/Refresh
+  Planar Grounding (#110) | cost 1 | max - | 1/Refresh
+  Release (#124) | cost 1 | max - | 1/Life
+  Suppression Bolt (#158) | cost 1 | max 3 | 1/Ball Unlimited
+  Teleport (#160) | cost 1 | max 2 | 1/Life
+Level 3
+  Dispel Magic (#43) | cost 1 | max - | 1/Refresh Charge x3
+  Dragged Below (#44) | cost 1 | max - | 1/Refresh
+  Extension (#58) | cost 1 | max 2 | 1/Life
+  Greater Mend (#71) | cost 1 | max - | 1/Refresh
+  Hold Person (#79) | cost 1 | max - | 1/Life
+  Iceball (#82) | cost 1 | max 3 | 1/Ball Unlimited
+  Lightning Bolt (#92) | cost 1 | max 4 | 1/Ball Unlimited
+  Ravage (#122) | cost 1 | max - | 2/Life
+  Shatter Weapon (#138) | cost 1 | max - | 1/Refresh
+  Throw (#162) | cost 1 | max - | 1/Refresh
+Level 4
+  Destroy Armor (#41) | cost 1 | max - | 2/Refresh
+  Dimensional Rift (#38) | cost 1 | max - | 1/Refresh
+  Fireball (#60) | cost 1 | max 4 | 1/Ball Unlimited
+  Icy Blast (#83) | cost 1 | max - | 1/Refresh
+  Shatter (#133) | cost 1 | max - | 1/Refresh
+  Suppress Aura (#156) | cost 1 | max - | 1/Refresh
+  Swift (#159) | cost 1 | max 2 | 1/Life
+  Vampirism (#168) | cost 1 | max - | 1/Refresh
+  Wounding (#174) | cost 1 | max - | 1/Refresh Charge x3
+Level 5
+  Ambulant (#6) | cost 1 | max 2 | 1/Life
+  Contagion (#34) | cost 1 | max - | 1/Refresh
+  Equipment: Weapon, Long (#175) | cost 4 | max 1 | -
+  Phase Bolt (#107) | cost 1 | max 4 | 1/Ball Unlimited
+  Pyrotechnics (#115) | cost 1 | max 2 | 1/Refresh
+  Steal Life Essence (#151) | cost 1 | max 2 | 1/Life
+  Void Touched (#169) | cost 1 | max 2 | 1/Refresh
+  Ward Self (#170) | cost 1 | max 2 | 1/Refresh
+Level 6
+  Battlemage (#18) | cost 2 | max 1 | -
+  Elemental Barrage (#45) | cost 1 | max 2 | 1/Refresh
+  Evoker (#54) | cost 2 | max 1 | -
+  Finger of Death (#59) | cost 1 | max - | 1/Refresh
+  Persistent (#105) | cost 2 | max - | 1/Refresh
+  Protection from Magic (#118) | cost 1 | max - | 1/Refresh
+  Sphere of Annihilation (#149) | cost 2 | max 1 | 1/Ball Unlimited
+  Warlock (#172) | cost 2 | max 1 | -
+  Word of Mending (#173) | cost 1 | max - | 1/Refresh

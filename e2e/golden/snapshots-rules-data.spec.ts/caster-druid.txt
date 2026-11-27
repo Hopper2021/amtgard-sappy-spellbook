@@ -1,0 +1,56 @@
+Level 1
+  Barkskin (#14) | cost 1 | max 2 | 1/Refresh Charge x10
+  Entangle (#48) | cost 1 | max 2 | 2/Balls Unlimited
+  Equipment: Weapon, Short (#52) | cost 2 | max 2 | -
+  Experienced (#56) | cost 2 | max 2 | -
+  Heat Weapon (#78) | cost 1 | max - | 1/Life Charge x3
+  Imbue Armor (#84) | cost 1 | max - | 1/Life
+  Mend (#98) | cost 1 | max - | 1/Life
+Level 2
+  Corrosive Mist (#35) | cost 1 | max 1 | 1/Refresh
+  Equipment: Shield, Small (#51) | cost 4 | max 1 | -
+  Force Bolt (#61) | cost 1 | max 2 | 2/Balls Unlimited
+  Gift of Earth (#63) | cost 1 | max 2 | 1/Refresh
+  Heal (#75) | cost 1 | max - | 1/Life
+  Innate (#86) | cost 1 | max 4 | 1/Refresh
+  Poison (#111) | cost 1 | max - | 1/Life
+  Release (#124) | cost 1 | max - | 1/Life
+  Stoneform (#152) | cost 1 | max - | 1/Refresh Charge x3
+Level 3
+  Attuned (#17) | cost 1 | max 2 | 1/Refresh
+  Bear Strength (#179) | cost 1 | max - | 1/Refresh
+  Dispel Magic (#43) | cost 1 | max - | 1/Refresh
+  Extension (#58) | cost 1 | max 2 | 1/Life
+  Gift of Fire (#64) | cost 1 | max 2 | 1/Refresh
+  Greater Mend (#71) | cost 1 | max - | 1/Refresh
+  Icy Blast (#83) | cost 1 | max 2 | 1/Life
+  Regeneration (#123) | cost 1 | max - | 1/Refresh
+  Stoneskin (#153) | cost 1 | max 2 | 1/Refresh
+Level 4
+  Equipment: Weapon, Long (#175) | cost 4 | max 1 | -
+  Flame Blade (#65) | cost 2 | max 2 | 1/Refresh
+  Gift of Water (#67) | cost 1 | max 2 | 1/Refresh
+  Golem (#68) | cost 1 | max - | 1/Refresh
+  Iceball (#82) | cost 1 | max 2 | 1/Ball Unlimited
+  Lycanthropy (#94) | cost 1 | max 2 | 1/Refresh
+  Swift (#159) | cost 1 | max 2 | 1/Life
+  Teleport (#160) | cost 1 | max 2 | 1/Life
+Level 5
+  Ambulant (#6) | cost 1 | max 2 | 1/Life
+  Equipment: Weapon, Great (#177) | cost 5 | max 1 | -
+  Essence Graft (#53) | cost 1 | max - | 1/Refresh
+  Gift of Air (#62) | cost 1 | max 2 | 1/Refresh
+  Heart of the Swarm (#77) | cost 1 | max 2 | 1/Refresh
+  Ironskin (#89) | cost 1 | max 2 | 1/Refresh
+  Poison Glands (#113) | cost 1 | max 2 | 1/Refresh
+  Resurrect (#127) | cost 2 | max - | 1/Refresh
+  Troll Blood (#165) | cost 1 | max 2 | 1/Refresh
+Level 6
+  Avatar of Nature (#19) | cost 1 | max 1 | -
+  Call Lightning (#24) | cost 1 | max - | 1/Refresh
+  Imbue Weapon (#180) | cost 1 | max - | 1/Refresh
+  Naturalize Magic (#103) | cost 1 | max 2 | 1/Refresh
+  Ranger (#121) | cost 2 | max 1 | -
+  Snaring Vines (#137) | cost 1 | max 1 | 1/Refresh
+  Summoner (#155) | cost 2 | max 1 | -
+  Word of Mending (#173) | cost 1 | max - | 1/Refresh

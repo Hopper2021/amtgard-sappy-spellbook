@@ -1,0 +1,58 @@
+Kept (47): Barkskin, Entangle, Equipment: Weapon, Short, Heat Weapon, Imbue Armor, Mend, Corrosive Mist, Equipment: Shield, Small, Force Bolt, Gift of Earth, Heal, Innate, Poison, Release, Stoneform, Attuned, Bear Strength, Dispel Magic, Extension, Gift of Fire, Greater Mend, Icy Blast, Regeneration, Stoneskin, Equipment: Weapon, Long, Flame Blade, Gift of Water, Golem, Iceball, Lycanthropy, Swift, Teleport, Ambulant, Equipment: Weapon, Great, Essence Graft, Gift of Air, Heart of the Swarm, Ironskin, Poison Glands, Resurrect, Troll Blood, Call Lightning, Imbue Weapon, Naturalize Magic, Ranger, Snaring Vines, Word of Mending
+
+Level 1 (0) available: 0
+  Barkskin x1 | cost 2
+  Entangle x1 | cost 1
+  Equipment: Weapon, Short x1 | cost 0
+  Experienced | cost 2
+  Heat Weapon x1 | cost 1
+  Imbue Armor x1 | cost 2
+  Mend x1 | cost 1
+Level 2 (0) available: 0
+  Corrosive Mist x1 | cost 2
+  Equipment: Shield, Small x1 | cost 0
+  Force Bolt x1 | cost 1
+  Gift of Earth x1 | cost 2
+  Heal x1 | cost 1
+  Innate x1 | cost 1
+  Poison x1 | cost 2
+  Release x1 | cost 1
+  Stoneform x1 | cost 1
+Level 3 (0) available: 0
+  Attuned x1 | cost 2
+  Bear Strength x1 | cost 2
+  Dispel Magic x1 | cost 1
+  Extension x1 | cost 1
+  Gift of Fire x1 | cost 2
+  Greater Mend x1 | cost 1
+  Icy Blast x1 | cost 1
+  Regeneration x1 | cost 2
+  Stoneskin x1 | cost 2
+Level 4 (0) available: 0
+  Equipment: Weapon, Long x1 | cost 0
+  Flame Blade x1 | cost 4
+  Gift of Water x1 | cost 2
+  Golem x1 | cost 2
+  Iceball x1 | cost 1
+  Lycanthropy x1 | cost 2
+  Swift x1 | cost 1
+  Teleport x1 | cost 1
+Level 5 (0) available: 0
+  Ambulant x1 | cost 1
+  Equipment: Weapon, Great x1 | cost 0
+  Essence Graft x1 | cost 2
+  Gift of Air x1 | cost 2
+  Heart of the Swarm x1 | cost 2
+  Ironskin x1 | cost 2
+  Poison Glands x1 | cost 2
+  Resurrect x1 | cost 2
+  Troll Blood x1 | cost 2
+Level 6 (0) available: 0
+  Avatar of Nature | cost 1
+  Call Lightning x1 | cost 1
+  Imbue Weapon x1 | cost 2
+  Naturalize Magic x1 | cost 2
+  Ranger x1 | cost 2
+  Snaring Vines x1 | cost 2
+  Summoner | cost 2
+  Word of Mending x1 | cost 1

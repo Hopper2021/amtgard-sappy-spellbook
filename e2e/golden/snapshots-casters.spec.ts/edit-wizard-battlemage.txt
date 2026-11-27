@@ -1,0 +1,58 @@
+Level 1 (5) available: 28
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1 | restricted
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 23
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1 | restricted
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1 | restricted
+  Teleport | cost 1
+Level 3 (5) available: 18
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1 | restricted
+  Lightning Bolt | cost 1 | restricted
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (5) available: 13
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1 | restricted
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1 | restricted
+  Wounding | cost 1
+Level 5 (5) available: 8
+  Ambulant | cost 1
+  Contagion | cost 1 | restricted
+  Equipment: Weapon, Long | cost 4
+  Phase Bolt | cost 1 | restricted
+  Pyrotechnics | cost 1
+  Steal Life Essence | cost 1
+  Void Touched | cost 1 | restricted
+  Ward Self | cost 1 | restricted
+Level 6 (3) available: 3
+  Battlemage x1 | cost 2
+  Elemental Barrage | cost 1
+  Evoker | cost 2
+  Finger of Death | cost 1
+  Persistent | cost 2
+  Protection from Magic | cost 1 | restricted
+  Sphere of Annihilation | cost 2 | restricted
+  Warlock | cost 2
+  Word of Mending | cost 1

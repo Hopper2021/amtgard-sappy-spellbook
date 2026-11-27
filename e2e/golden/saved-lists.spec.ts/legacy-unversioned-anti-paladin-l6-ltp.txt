@@ -1,0 +1,33 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: No Javelins or Great Weapons due to Corruptor
+Level 1
+Immune to Command ( Trait )
+Immune to Flame ( Trait )
+Level 2
+Poison (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+Steal Life Essence (Touch) ( Verbal )( Death )
+"Steal life"
+Level 4
+Brutal Strike (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 5
+Terror (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 6
+-
+Archetype chosen: Corruptor ( Archetype )( Neutral )
+Void Touched (Self) (m) ( Enchantment )( Sorcery )
+"Embrace the old ones and surrender thyself" x3
+( Red strip and white strip )

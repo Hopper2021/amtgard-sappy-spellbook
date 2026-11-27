@@ -1,0 +1,425 @@
+=== Wizard, level 1, Look The Part off
+Level 1 (5) available: 5
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+
+=== Wizard, level 1, Look The Part on
+Level 1 (6) available: 6
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+
+=== Wizard, level 2, Look The Part off
+Level 1 (5) available: 10
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 5
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+
+=== Wizard, level 2, Look The Part on
+Level 1 (5) available: 11
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (6) available: 6
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+
+=== Wizard, level 3, Look The Part off
+Level 1 (5) available: 15
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 10
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 5
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+
+=== Wizard, level 3, Look The Part on
+Level 1 (5) available: 16
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 11
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (6) available: 6
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+
+=== Wizard, level 4, Look The Part off
+Level 1 (5) available: 20
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 15
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 10
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (5) available: 5
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+
+=== Wizard, level 4, Look The Part on
+Level 1 (5) available: 21
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 16
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 11
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (6) available: 6
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+
+=== Wizard, level 5, Look The Part off
+Level 1 (5) available: 25
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 20
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 15
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (5) available: 10
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+Level 5 (5) available: 5
+  Ambulant | cost 1
+  Contagion | cost 1
+  Equipment: Weapon, Long | cost 4
+  Phase Bolt | cost 1
+  Pyrotechnics | cost 1
+  Steal Life Essence | cost 1
+  Void Touched | cost 1
+  Ward Self | cost 1
+
+=== Wizard, level 5, Look The Part on
+Level 1 (5) available: 26
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 21
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 16
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (5) available: 11
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+Level 5 (6) available: 6
+  Ambulant | cost 1
+  Contagion | cost 1
+  Equipment: Weapon, Long | cost 4
+  Phase Bolt | cost 1
+  Pyrotechnics | cost 1
+  Steal Life Essence | cost 1
+  Void Touched | cost 1
+  Ward Self | cost 1
+
+=== Wizard, level 6, Look The Part off
+Level 1 (5) available: 30
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 25
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 20
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (5) available: 15
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+Level 5 (5) available: 10
+  Ambulant | cost 1
+  Contagion | cost 1
+  Equipment: Weapon, Long | cost 4
+  Phase Bolt | cost 1
+  Pyrotechnics | cost 1
+  Steal Life Essence | cost 1
+  Void Touched | cost 1
+  Ward Self | cost 1
+Level 6 (5) available: 5
+  Battlemage | cost 2
+  Elemental Barrage | cost 1
+  Evoker | cost 2
+  Finger of Death | cost 1
+  Persistent | cost 2
+  Protection from Magic | cost 1
+  Sphere of Annihilation | cost 2
+  Warlock | cost 2
+  Word of Mending | cost 1
+
+=== Wizard, level 6, Look The Part on
+Level 1 (5) available: 31
+  Banish | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1
+  Shove | cost 1
+Level 2 (5) available: 26
+  Astral Intervention | cost 1
+  Break Concentration | cost 1
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1
+  Release | cost 1
+  Suppression Bolt | cost 1
+  Teleport | cost 1
+Level 3 (5) available: 21
+  Dispel Magic | cost 1
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1
+  Hold Person | cost 1
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1
+  Throw | cost 1
+Level 4 (5) available: 16
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1
+  Fireball | cost 1
+  Icy Blast | cost 1
+  Shatter | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+Level 5 (5) available: 11
+  Ambulant | cost 1
+  Contagion | cost 1
+  Equipment: Weapon, Long | cost 4
+  Phase Bolt | cost 1
+  Pyrotechnics | cost 1
+  Steal Life Essence | cost 1
+  Void Touched | cost 1
+  Ward Self | cost 1
+Level 6 (6) available: 6
+  Battlemage | cost 2
+  Elemental Barrage | cost 1
+  Evoker | cost 2
+  Finger of Death | cost 1
+  Persistent | cost 2
+  Protection from Magic | cost 1
+  Sphere of Annihilation | cost 2
+  Warlock | cost 2
+  Word of Mending | cost 1

@@ -1,0 +1,136 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Druid
+All points spent!
+**** Spells ****
+Level 1
+1x Barkskin 1/Refresh Charge x10 (Other) ( Enchantment )( Protection )
+"I enchant thee with barkskin" x3
+( White strip )
+1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
+"The strength of earth is mine to evoke" x3
+( Brown Magic Ball )
+1x Equipment: Weapon, Short ( Neutral )
+1x Heat Weapon 1/Life Charge x3 (20') ( Verbal )( Flame )
+"I call upon flame to heat that [type of weapon]" x3
+1x Imbue Armor 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee with Imbued Armor" x3
+( White strip )
+1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+Level 2
+1x Corrosive Mist 1/Refresh (Touch) ( Enchantment )( Death )
+"The mists of corrosion surround thee" x3
+( Three red strips )
+1x Equipment: Shield, Small ( Neutral )
+1x Force Bolt 2/Balls Unlimited ( Magic Ball )( Sorcery )
+"Forcebolt" x3
+( Blue Magic Ball )
+1x Gift of Earth 1/Refresh (Other) ( Enchantment )( Protection )
+"I grant thee a gift of the earth" x3
+( White strip )
+1x Heal 1/Life (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+1x Innate 1/Refresh ( Meta-Magic )( Neutral )
+"Innate"
+1x Poison 1/Life (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+1x Release 1/Life (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+1x Stoneform 1/Refresh Charge x3 (Self) ( Verbal )( Protection )
+"I take the form of stone"
+Level 3
+1x Attuned 1/Refresh ( Enchantment )( Sorcery )
+"I enchant thee with attune" x3
+( Yellow strip )
+1x Bear Strength 1/Refresh (Other) ( Enchantment )( Sorcery )
+"I enchant thee with the strength of the bear" x3
+( Red strip )
+1x Dispel Magic 1/Refresh (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+1x Extension 1/Life ( Meta-Magic )( Neutral )
+"Extension"
+1x Gift of Fire 1/Refresh (Other) ( Enchantment )( Flame )
+"I grant thee a gift of the fire" x3
+1x Greater Mend 1/Refresh (Touch) ( Verbal )( Sorcery )
+"Return this <object name> to its former glory" x5
+1x Icy Blast 1/Life (20') ( Verbal )( Sorcery )
+"My power makes thee frozen" x3
+1x Regeneration 1/Refresh (Other) ( Enchantment )( Spirit )
+"I grant thee the power of regeneration" x3
+( Yellow strip )
+1x Stoneskin 1/Refresh (Other) ( Enchantment )( Protection )
+"May nature protect thee from all forms of attack" x3
+( White strip )
+Level 4
+1x Equipment: Weapon, Long ( Neutral )
+1x Flame Blade 1/Refresh (Other) ( Enchantment )( Flame )
+"The element of fire shall infuse your weapons" x3
+( Red strip and white strip )
+1x Gift of Water 1/Refresh (Other) ( Enchantment )( Sorcery )
+"I grant thee a gift of the water" x3
+( White strip and yellow strip )
+1x Golem 1/Refresh (Other) ( Enchantment )( Sorcery )
+"From earth and clay I form thee" x3
+( White strip and yellow strip )
+1x Iceball 1/Ball Unlimited ( Magic Ball )( Subdual )
+"The strength of ice is mine to evoke" x3
+( White Magic Ball )
+1x Lycanthropy 1/Refresh (Other) ( Enchantment )( Death )
+"I enchant thee with Lycanthopy" x3
+( White strip and red strip )
+1x Swift 1/Life ( Meta-Magic )( Neutral )
+"Swift"
+1x Teleport 1/Life (Touch) ( Verbal )( Sorcery )
+"I travel through the aether" x5
+Level 5
+1x Ambulant 1/Life ( Meta-Magic )( Neutral )
+"Ambulant"
+1x Equipment: Weapon, Great ( Neutral )
+1x Essence Graft 1/Refresh (Other) ( Enchantment )( Sorcery )
+"I enchant thee with essence graft" x3
+( Yellow strip )
+1x Gift of Air 1/Refresh (Other) ( Enchantment )( Protection )
+"I grant thee a gift of the air" x3
+( White strip )
+1x Heart of the Swarm 1/Refresh (Self) ( Enchantment )( Spirit )
+"Let all those who oppose the hive feel the wrath of the swarm" x3
+( Yellow strip )
+1x Ironskin 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with Ironskin" x3
+( White strip )
+1x Poison Glands 1/Refresh (Other) ( Enchantment )( Death )
+"Thou shalt secrete poison from thy venemous glands" x3
+( Red strip )
+1x Resurrect 1/Refresh (Other) ( Verbal )( Spirit )
+"Sword Cut, spear stab, mace smash, arrow jab,
+Let the white light of healing descend on thee.
+Let the white light of healing stop thy spilling blood.
+Let the white light of healing mend thy bones.
+Let the white light of healing close thy wounds.
+Let the white light of healing restore thy vigor.
+The white light of healing hath resurrected thee."
+1x Troll Blood 1/Refresh (Other) ( Enchantment )( Protection )
+"The blood of the trolls sustains thee" x3
+( Three white strips )
+Level 6
+1x Call Lightning 1/Refresh (20') ( Verbal )( Flame )
+"I call lightning's flame to strike thee" x3
+1x Imbue Weapon 1/Refresh (Other) ( Enchantment )( Death )
+"I enchant thee to slay all foes" x3
+( Red strip )
+1x Naturalize Magic 1/Refresh (Self) ( Enchantment )( Sorcery )
+"I shall restore the balance" x3
+( Three red strips )
+1x Ranger ( Archetype )( Neutral )
+1x Snaring Vines 1/Refresh (Self) ( Enchantment )( Command )
+"The hands of the earth rise to your bidding" x3
+( Three red strips )
+1x Word of Mending 1/Refresh (Touch) ( Verbal )( Sorcery )
+"Spedoinkle"

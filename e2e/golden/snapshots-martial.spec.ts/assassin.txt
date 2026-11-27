@@ -1,0 +1,501 @@
+=== Assassin, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+--- edit
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+
+=== Assassin, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex)
+Poison Arrow 1/Arrow Unlimited
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+
+=== Assassin, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+--- edit
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+
+=== Assassin, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex)
+Poison Arrow 1/Arrow Unlimited
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+
+=== Assassin, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+
+=== Assassin, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex)
+Poison Arrow 1/Arrow Unlimited
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+
+=== Assassin, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+Level 4
+Hold Person 1/Life (m)
+--- edit
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+
+=== Assassin, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex)
+Poison Arrow 1/Arrow Unlimited
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+Level 4
+Hold Person 1/Life (m)
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+
+=== Assassin, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+Level 4
+Hold Person 1/Life (m)
+Level 5
+Teleport 2/Life (ex)
+--- edit
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+Level 5 Abilities
+  Teleport
+
+=== Assassin, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex)
+Poison Arrow 1/Arrow Unlimited
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+Level 4
+Hold Person 1/Life (m)
+Level 5
+Teleport 2/Life (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+Level 5 Abilities
+  Teleport
+
+=== Assassin, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+Level 4
+Hold Person 1/Life (m)
+Level 5
+Teleport 2/Life (ex)
+Level 6
+Coup de Grace 1/Life (m)
+Optional, Pick one in edit mode
+Rogue
+Spy
+--- edit
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+Level 5 Abilities
+  Teleport
+Level 6 Abilities
+  Coup de Grace
+  Optional, Pick one:
+    ( ) Rogue
+    ( ) Spy
+
+=== Assassin, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex)
+Poison Arrow 1/Arrow Unlimited
+Level 1
+Trickery ( T )
+Assassinate Unlimited (ex) (Ambulant)
+Shadow Step 2/Life (ex)
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life (ex) (Ambulant)
+Level 4
+Hold Person 1/Life (m)
+Level 5
+Teleport 2/Life (ex)
+Level 6
+Coup de Grace 1/Life (m)
+Optional, Pick one in edit mode
+Rogue
+Spy
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+Level 5 Abilities
+  Teleport
+Level 6 Abilities
+  Coup de Grace
+  Optional, Pick one:
+    ( ) Rogue
+    ( ) Spy

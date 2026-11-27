@@ -1,0 +1,52 @@
+# End-to-end tests
+
+These tests drive the built app in Chrome with Playwright. They run against the production build in `./build`, so they test what ships.
+
+## Running
+
+```
+npm install
+npm run build
+npm run test:e2e
+```
+
+Chrome has to be installed. To use Playwright's own browser instead, run `npx playwright install chromium` once and set `E2E_CHANNEL=chromium`. The report is written to `e2e/reports/latest` (`results.json` and an HTML report in `html`). `npm run test:e2e:summary` prints a short summary and writes `summary.md` and `outcomes.json` next to it. `npm run test:unit` runs the Jest checks in `src`.
+
+Environment variables:
+
+- `E2E_BASE_URL`: test an app that is already being served, instead of `./build`.
+- `E2E_STRICT=1`: run the tests for logged bugs as ordinary tests, to see their failures.
+- `E2E_REPORT_DIR`: where to write the report.
+- `E2E_RANDOM_STEPS`: steps per random sequence (60 by default).
+
+The whole suite takes about 20 minutes on two CPU cores. The random sequences are most of that.
+
+## What is covered
+
+- `flows-*.spec.ts`: what a player does. Creating, renaming, modifying and deleting lists for all 12 classes, buying and removing spells, the three refusal messages, the long-press pop-up, Experienced, martial choices, tips, patch notes, bug reporting, the back arrow, direct links, and lists saved by old versions.
+- `snapshots-*.spec.ts`: records of what the app shows and of the rules tables. The files are in `e2e/golden`. A snapshot test fails when the output changes, and the change shows as a text diff.
+- `saved-lists.spec.ts`: 78 lists saved by three generations of the app (before versions were tracked, V8.6.4, V8.7), opened in the current build. The lists are in `e2e/fixtures` and were made by `tools/make-fixtures.js` from real builds of those commits.
+- `invariants-caster.spec.ts`: random sequences of adds and removes, checked after every step against the point rules in `helpers/caster-run.ts`. `helpers/model.ts` holds the reference calculation the app is compared with.
+- `invariants-martial.spec.ts`: random presses on martial choices.
+- `archetype-consistency.spec.ts`: for every caster archetype, the greyed-out spells, the spells removed from a list and the refusal message have to agree.
+- `bugs-points.spec.ts`: the shortest known steps for the point bugs.
+
+## Logged bugs
+
+`BUGS.md` describes every bug the suite found. A test that shows a logged bug is expected to fail, and the suite reports it as passing as long as it does. When the bug is fixed, set `fixedIn` in `helpers/known-bugs.ts` and the test has to pass from then on.
+
+## After a change
+
+1. Run the suite. An unexpected failure is something the change broke.
+2. A snapshot test that fails shows a diff. If the new output is what the change intended, run `npx playwright test --update-snapshots` and commit the changed files in `e2e/golden`, so the diff is reviewed with the change.
+3. `node e2e/tools/compare-runs.js e2e/reports/baseline/outcomes.json e2e/reports/latest/outcomes.json` lists every test whose result differs from the baseline run.
+
+## When a random sequence fails
+
+The test's attachments hold the full sequence. To cut it down to the fewest steps that still break one rule:
+
+```
+E2E_MINIMIZE='{"className":"Wizard","maxLevel":2,"plainOnly":true,"seed":15900,"rule":"points-on-wrong-level"}' npx playwright test -c e2e/tools/minimize.config.ts
+```
+
+`seed` is the value `seedFor()` in `invariants-caster.spec.ts` gives for that test. After a strict run, `node e2e/tools/triage.js <results.json>` rewrites `expected-failures.json` and stops if a failure has no logged bug to explain it.

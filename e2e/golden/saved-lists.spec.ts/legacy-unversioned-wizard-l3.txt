@@ -1,0 +1,37 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Wizard
+Points Remaining...
+L3: 2,
+**** Spells ****
+Level 1
+2x Heat Weapon 2/Life (20') ( Verbal )( Flame )
+"I call upon flame to heat that [type of weapon]" x3
+1x Banish 1/Life (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+1x Equipment: Weapon, Short ( Neutral )
+1x Force Barrier 1/Life (Self) ( Verbal )( Sorcery )
+"I shall not be harmed"
+1x Force Bolt 3/Balls Unlimited ( Magic Ball )( Sorcery )
+"Forcebolt" x3
+( Blue Magic Ball )
+Level 2
+1x Astral Intervention 1/Life (20') ( Verbal )( Command )
+"I command thee to retreat into the aether" x3
+1x Innate 1/Refresh ( Meta-Magic )( Neutral )
+"Innate"
+1x Suppression Bolt 1/Ball Unlimited ( Magic Ball )( Subdual )
+"The strength of suppression is mine to evoke" x3
+( Purple Magic Ball )
+Level 3
+1x Dragged Below 1/Refresh (20') ( Verbal )( Death )
+"Death comes for thee from below" x3
+1x Hold Person 1/Life (20') ( Verbal )( Command )
+"I command thee to stop" x3
+1x Ravage 2/Life (20') ( Verbal )( Death )
+"Death shall make thee fragile" x3

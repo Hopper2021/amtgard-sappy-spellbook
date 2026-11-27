@@ -1,0 +1,407 @@
+=== Monk, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+
+=== Monk, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+
+=== Monk, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+
+=== Monk, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+
+=== Monk, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+
+=== Monk, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+
+=== Monk, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+Level 4
+Heal 1/Life (ex)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+Level 4 Abilities
+  Heal
+
+=== Monk, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+Level 4
+Heal 1/Life (ex)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+Level 4 Abilities
+  Heal
+
+=== Monk, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+Level 4
+Heal 1/Life (ex)
+Level 5
+Resurrect 1/Refresh Charge x5 (m)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+Level 4 Abilities
+  Heal
+Level 5 Abilities
+  Resurrect
+
+=== Monk, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+Level 4
+Heal 1/Life (ex)
+Level 5
+Resurrect 1/Refresh Charge x5 (m)
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+Level 4 Abilities
+  Heal
+Level 5 Abilities
+  Resurrect
+
+=== Monk, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+Level 4
+Heal 1/Life (ex)
+Level 5
+Resurrect 1/Refresh Charge x5 (m)
+Level 6
+Innate 1/Life (ex)
+Optional, Pick one in edit mode
+Medium
+Mystic
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+Level 4 Abilities
+  Heal
+Level 5 Abilities
+  Resurrect
+Level 6 Abilities
+  Innate
+  Optional, Pick one:
+    ( ) Medium
+    ( ) Mystic
+
+=== Monk, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Enlightened Soul ( T )
+Missile Block ( T )
+Level 2
+Banish 1/Life Charge x5 (ex)
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant)
+Level 4
+Heal 1/Life (ex)
+Level 5
+Resurrect 1/Refresh Charge x5 (m)
+Level 6
+Innate 1/Life (ex)
+Optional, Pick one in edit mode
+Medium
+Mystic
+--- edit
+Level 1 Abilities
+  Enlightened Soul
+  Missile Block
+Level 2 Abilities
+  Banish
+Level 3 Abilities
+  Sanctuary
+Level 4 Abilities
+  Heal
+Level 5 Abilities
+  Resurrect
+Level 6 Abilities
+  Innate
+  Optional, Pick one:
+    ( ) Medium
+    ( ) Mystic

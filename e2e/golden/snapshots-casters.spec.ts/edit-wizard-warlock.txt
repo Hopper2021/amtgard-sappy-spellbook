@@ -1,0 +1,58 @@
+Level 1 (5) available: 28
+  Banish | cost 1 | restricted
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Force Barrier | cost 1 | restricted
+  Force Bolt | cost 1
+  Heat Weapon | cost 1
+  Mend | cost 1 | restricted
+  Shove | cost 1 | restricted
+Level 2 (5) available: 23
+  Astral Intervention | cost 1 | restricted
+  Break Concentration | cost 1 | restricted
+  Entangle | cost 1
+  Innate | cost 1
+  Planar Grounding | cost 1 | restricted
+  Release | cost 1 | restricted
+  Suppression Bolt | cost 1
+  Teleport | cost 1 | restricted
+Level 3 (5) available: 18
+  Dispel Magic | cost 1 | restricted
+  Dragged Below | cost 1
+  Extension | cost 1
+  Greater Mend | cost 1 | restricted
+  Hold Person | cost 1 | restricted
+  Iceball | cost 1
+  Lightning Bolt | cost 1
+  Ravage | cost 1
+  Shatter Weapon | cost 1 | restricted
+  Throw | cost 1 | restricted
+Level 4 (5) available: 13
+  Destroy Armor | cost 1
+  Dimensional Rift | cost 1 | restricted
+  Fireball | cost 1
+  Icy Blast | cost 1 | restricted
+  Shatter | cost 1 | restricted
+  Suppress Aura | cost 1 | restricted
+  Swift | cost 1
+  Vampirism | cost 1
+  Wounding | cost 1
+Level 5 (5) available: 8
+  Ambulant | cost 1
+  Contagion | cost 1
+  Equipment: Weapon, Long | cost 4
+  Phase Bolt | cost 1
+  Pyrotechnics | cost 1
+  Steal Life Essence | cost 1
+  Void Touched | cost 1
+  Ward Self | cost 1
+Level 6 (3) available: 3
+  Battlemage | cost 2
+  Elemental Barrage | cost 1 | restricted
+  Evoker | cost 2
+  Finger of Death | cost 1
+  Persistent | cost 2
+  Protection from Magic | cost 1
+  Sphere of Annihilation | cost 2
+  Warlock x1 | cost 2
+  Word of Mending | cost 1 | restricted

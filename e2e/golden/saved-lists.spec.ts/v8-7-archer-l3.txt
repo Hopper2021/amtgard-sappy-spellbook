@@ -1,0 +1,32 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Sorcery )
+"I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload." x3
+Spell chosen: Destruction Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Destruction Arrow"
+( Arrow with red head cover labeled 'Destruction' )
+Spell chosen: Poison Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )
+Level 2
+Mend 1/Life Charge x5 (ex) (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+Level 3
+Spell chosen: Destruction Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Destruction Arrow"
+( Arrow with red head cover labeled 'Destruction' )
+Spell chosen: Poison Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )

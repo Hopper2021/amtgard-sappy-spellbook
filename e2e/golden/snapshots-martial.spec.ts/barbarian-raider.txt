@@ -1,0 +1,54 @@
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage [restricted]
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage [restricted]
+Level 5 Abilities
+  Brutal Strike
+Level 6 Abilities
+  Blood and Thunder
+  Optional, Pick one:
+    (x) Raider
+  Bear Strength
+    ( ) Berserker
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: 3pts
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 1
+Berserk ( T ) ( Trait )
+Immune to Command ( T ) ( Trait )
+Immune to Subdual ( T ) ( Trait )
+Level 2
+-
+Level 3
+Adrenaline Unlimited (ex) (Self) ( Verbal )( Spirit )
+Level 4
+-
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 6
+Blood and Thunder Unlimited (ex) (Self) ( Verbal )( Spirit )
+"Blood and Thunder!"
+Archetype chosen: Raider ( Archetype )( Neutral )
+Bear Strength 1/Life (Self) (ex) ( Enchantment )( Sorcery )
+"I enchant thee with the strength of the bear" x3
+( Red strip )

@@ -1,0 +1,36 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Scout
+Armor: 3pts
+Shields: None due to Hunter
+Weapons: May wield Great Weapons and Javalins due to Hunter
+Level 1
+Tracking (20') ( Verbal )( Sorcery )
+"Tracking" x3
+Level 2
+Heal (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+-
+Level 3
+Dispel Magic (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+Shadow Step (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 4
+Spell chosen: Pinning Arrow ( Specialty Arrow )( Sorcery )
+"Pinning Arrow"
+( Arrow with yellow head cover labeled 'Pinning' )
+Level 5
+-
+Level 6
+Adaptive Protection (Other) ( Enchantment )( Protection )
+"I enchant thee with this protection" x3
+( White strip )
+Archetype chosen: Hunter ( Archetype )( Neutral )
+Hold Person (m) ( Verbal )( Command )
+"I command thee to stop" x3

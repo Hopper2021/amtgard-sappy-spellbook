@@ -1,0 +1,22 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Look the part:
+-
+Level 1
+Enlightened Soul ( T ) ( Trait )
+Missile Block ( T ) ( Trait )
+Level 2
+Banish 1/Life Charge x5 (ex) (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant) (Self) ( Verbal )( Protection )
+"Sanctuary"

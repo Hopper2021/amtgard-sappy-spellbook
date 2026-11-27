@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Blessing Against Wounds",
+  "id": 26,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": null
+  },
+  "range": "Touch",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ },
+ {
+  "name": "Sever Spirit",
+  "id": 130,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": "Charge x3"
+  },
+  "range": "20'",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ },
+ {
+  "name": "Swift",
+  "id": 159,
+  "frequency": {
+   "amount": 2,
+   "per": "Life",
+   "charge": null
+  },
+  "range": null,
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

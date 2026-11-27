@@ -1,0 +1,26 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Trickery ( T ) ( Trait )
+Assassinate Unlimited (ex) (Ambulant) (50') ( Verbal )( Death )
+"Assassinate"
+Shadow Step 2/Life (ex) (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 2
+Spell chosen: Poison 1/Life Charge x3 (ex) (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+Blink 2/Life (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I vanish from sight"

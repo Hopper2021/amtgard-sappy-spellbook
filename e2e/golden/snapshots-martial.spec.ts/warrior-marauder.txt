@@ -1,0 +1,55 @@
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+Level 5 Abilities
+  Shake It Off
+Level 6 Abilities
+  Ancestral Armor
+  Optional, Pick one:
+    (x) Marauder
+  Momentum
+    ( ) Juggernaut
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 4pts
+Shields: Not Large Shields due to Marauder
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life Charge x5 (m) (Ambulant) (20') ( Verbal )( Command )
+"I command thy attention" x3
+Level 1
+Harden 1/Life (ex) (Self) ( Enchantment )( Protection )
+"I enchant thee with Harden" x3
+( White strip )
+Level 2
+Scavenge Unlimited (ex) (Self) ( Verbal )( Sorcery )
+"Scavenge"
+Level 3
+True Grit 2/Refresh (ex) (Self) ( Verbal )( Spirit )
+"The wicked flee when I pursue"
+Level 4
+Insult 1/Life Charge x5 (m) (Ambulant) (20') ( Verbal )( Command )
+"I command thy attention" x3
+Level 5
+Shake It Off 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Spirit )
+"I shall overcome"
+Level 6
+Ancestral Armor 3/Refresh (ex) (Swift) (Self) ( Enchantment )( Protection )
+"May this armor protect thee from all forms of harm"
+( White strip )
+Archetype chosen: Marauder ( Archetype )( Neutral )
+Momentum 1/ Unlimited (Self) (Ambulant) (ex) ( Verbal )( Sorcery )
+"Momentum"

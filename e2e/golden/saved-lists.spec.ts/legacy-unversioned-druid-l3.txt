@@ -1,0 +1,42 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Druid
+Points Remaining...
+L3: 1,
+**** Spells ****
+Level 1
+2x Entangle 4/Balls Unlimited ( Magic Ball )( Subdual )
+"The strength of earth is mine to evoke" x3
+( Brown Magic Ball )
+2x Heat Weapon 2/Life Charge x3 (20') ( Verbal )( Flame )
+"I call upon flame to heat that [type of weapon]" x3
+1x Barkskin 1/Refresh Charge x10 (Other) ( Enchantment )( Protection )
+"I enchant thee with barkskin" x3
+( White strip )
+1x Equipment: Weapon, Short ( Neutral )
+1x Imbue Armor 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee with Imbued Armor" x3
+( White strip )
+Level 2
+1x Corrosive Mist 1/Refresh (Touch) ( Enchantment )( Death )
+"The mists of corrosion surround thee" x3
+( Three red strips )
+1x Gift of Earth 1/Refresh (Other) ( Enchantment )( Protection )
+"I grant thee a gift of the earth" x3
+( White strip )
+1x Poison 1/Life (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+1x Attuned 1/Refresh ( Enchantment )( Sorcery )
+"I enchant thee with attune" x3
+( Yellow strip )
+1x Extension 1/Life ( Meta-Magic )( Neutral )
+"Extension"
+1x Icy Blast 1/Life (20') ( Verbal )( Sorcery )
+"My power makes thee frozen" x3

@@ -30,6 +30,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
+    "test:unit": "react-scripts test --watchAll=false",
+    "test:e2e": "playwright test",
+    "test:e2e:summary": "node e2e/tools/summarize.js e2e/reports/latest/results.json e2e/reports/latest latest",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {
@@ -53,5 +56,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
   }
 }

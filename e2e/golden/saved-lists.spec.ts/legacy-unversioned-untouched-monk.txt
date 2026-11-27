@@ -1,0 +1,40 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Level 1
+Enlightened Soul (Other) ( Enchantment )( Protection )
+"A distant magic has no hold upon thy now enlightened soul" x3
+( White strip )
+Missile Block (Self) ( Enchantment )( Protection )
+Level 2
+Banish (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+Level 3
+Sanctuary (Self) ( Verbal )( Protection )
+"Sanctuary"
+Level 4
+Heal (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 5
+Resurrect (Other) ( Verbal )( Spirit )
+"Sword Cut, spear stab, mace smash, arrow jab,
+Let the white light of healing descend on thee.
+Let the white light of healing stop thy spilling blood.
+Let the white light of healing mend thy bones.
+Let the white light of healing close thy wounds.
+Let the white light of healing restore thy vigor.
+The white light of healing hath resurrected thee."
+Level 6
+Innate ( Meta-Magic )( Neutral )
+"Innate"
+Optional, Pick one in edit mode:
+Medium
+Mystic

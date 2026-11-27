@@ -1,0 +1,443 @@
+=== Scout, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Tracking
+
+=== Scout, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Tracking
+
+=== Scout, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+
+=== Scout, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+
+=== Scout, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+
+=== Scout, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+
+=== Scout, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+
+=== Scout, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+
+=== Scout, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+Level 5
+Evolution ( T )
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+Level 5 Abilities
+  Evolution
+
+=== Scout, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+Level 5
+Evolution ( T )
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+Level 5 Abilities
+  Evolution
+
+=== Scout, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+-
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+Level 5
+Evolution ( T )
+Level 6
+Adaptive Protection 1/Life (ex)
+Optional, Pick one in edit mode
+Hunter
+Apex
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+Level 5 Abilities
+  Evolution
+Level 6 Abilities
+  Adaptive Protection
+  Optional, Pick one:
+    ( ) Hunter
+    ( ) Apex
+
+=== Scout, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex)
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant)
+Level 2
+Heal 1/Life (ex)
+Release 1/Life Charge x3 (ex)
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex)
+Shadow Step 1/Life (ex)
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+Level 5
+Evolution ( T )
+Level 6
+Adaptive Protection 1/Life (ex)
+Optional, Pick one in edit mode
+Hunter
+Apex
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+Level 5 Abilities
+  Evolution
+Level 6 Abilities
+  Adaptive Protection
+  Optional, Pick one:
+    ( ) Hunter
+    ( ) Apex

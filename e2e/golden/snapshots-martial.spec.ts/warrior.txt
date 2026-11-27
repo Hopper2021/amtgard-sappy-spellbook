@@ -1,0 +1,383 @@
+=== Warrior, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Harden 1/Life (ex)
+--- edit
+Level 1 Abilities
+  Harden
+
+=== Warrior, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant)
+Level 1
+Harden 1/Life (ex)
+--- edit
+Level 1 Abilities
+  Harden
+
+=== Warrior, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+
+=== Warrior, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant)
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+
+=== Warrior, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+
+=== Warrior, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant)
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+
+=== Warrior, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+Level 4
+Insult 1/Life (m) (Ambulant)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+
+=== Warrior, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant)
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+Level 4
+Insult 1/Life (m) (Ambulant)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+
+=== Warrior, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+Level 4
+Insult 1/Life (m) (Ambulant)
+Level 5
+Shake It Off 1/Refresh Charge x3 (ex)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+Level 5 Abilities
+  Shake It Off
+
+=== Warrior, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant)
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+Level 4
+Insult 1/Life (m) (Ambulant)
+Level 5
+Shake It Off 1/Refresh Charge x3 (ex)
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+Level 5 Abilities
+  Shake It Off
+
+=== Warrior, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+Level 4
+Insult 1/Life (m) (Ambulant)
+Level 5
+Shake It Off 1/Refresh Charge x3 (ex)
+Level 6
+Ancestral Armor 3/Refresh Charge x10 (ex) (Swift)
+Optional, Pick one in edit mode
+Marauder
+Juggernaut
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+Level 5 Abilities
+  Shake It Off
+Level 6 Abilities
+  Ancestral Armor
+  Optional, Pick one:
+    ( ) Marauder
+    ( ) Juggernaut
+
+=== Warrior, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant)
+Level 1
+Harden 1/Life (ex)
+Level 2
+Scavenge Unlimited (ex)
+Level 3
+True Grit 2/Refresh (ex)
+Level 4
+Insult 1/Life (m) (Ambulant)
+Level 5
+Shake It Off 1/Refresh Charge x3 (ex)
+Level 6
+Ancestral Armor 3/Refresh Charge x10 (ex) (Swift)
+Optional, Pick one in edit mode
+Marauder
+Juggernaut
+--- edit
+Level 1 Abilities
+  Harden
+Level 2 Abilities
+  Scavenge
+Level 3 Abilities
+  True Grit
+Level 4 Abilities
+  Insult
+Level 5 Abilities
+  Shake It Off
+Level 6 Abilities
+  Ancestral Armor
+  Optional, Pick one:
+    ( ) Marauder
+    ( ) Juggernaut

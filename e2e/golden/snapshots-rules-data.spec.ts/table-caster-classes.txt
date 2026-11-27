@@ -1,0 +1,6 @@
+[
+ "Bard",
+ "Druid",
+ "Healer",
+ "Wizard"
+]

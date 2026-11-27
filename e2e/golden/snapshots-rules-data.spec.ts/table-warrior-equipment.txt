@@ -1,0 +1,6 @@
+{
+ "lookThePart": "Insult 1/Life (m) (Ambulant)",
+ "armor": "6pts",
+ "shields": "Large",
+ "weapons": "All Melee, Javelins"
+}

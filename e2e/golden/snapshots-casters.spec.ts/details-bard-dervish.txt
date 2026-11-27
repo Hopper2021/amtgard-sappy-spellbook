@@ -1,0 +1,96 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Bard
+All points spent!
+**** Spells ****
+Level 1
+1x Confidence 2/Refresh Charge x5 (Other) ( Verbal )( Sorcery )
+"My power grants thee confidence"
+1x Equipment: Weapon, Short ( Neutral )
+1x Insult 2/Life (20') ( Verbal )( Command )
+"I command thy attention" x3
+1x Release 2/Life (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+1x Shove 2/Life (20') ( Verbal )( Sorcery )
+"My power shoves thee" x3
+1x Song of Determination Unlimited (Self) ( Enchantment )( Protection )
+"I sing of my unwavering determination"
+Level 2
+1x Empower 4/Refresh (Other) ( Verbal )( Sorcery )
+"I empower thee"
+1x Equipment: Armor, 1 Point ( Neutral )
+1x Greater Release 2/Refresh (20') ( Verbal )( Sorcery )
+"From all thine afflictions thou art released" x2
+1x Innate 1/Refresh ( Meta-Magic )( Neutral )
+"Innate"
+1x Mend 2/Life (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+1x Song of Battle Unlimited (Self) ( Enchantment )( Protection )
+"I sing of my legendary prowess"
+1x Song of Visit Unlimited (Self) ( Enchantment )( Protection )
+"I sing to entertain friend and foe" x3
+Level 3
+1x Awe 2/Life (20') ( Verbal )( Command )
+"I command thee awed" x3
+1x Battlefield Triage 1/Refresh (Touch) ( Enchantment )( Spirit )
+"Be a bastion of healing" x3
+1x Break Concentration 2/Life (20') ( Verbal )( Command )
+"I command thee suppressed"
+1x Extension 1/Life ( Meta-Magic )( Neutral )
+"Extension"
+1x Equipment: Shield, Small ( Neutral )
+1x Song of Freedom Unlimited (Self) ( Enchantment )( Protection )
+"I sing of my unquenchable wanderlust"
+Level 4
+1x Amplification 1/Refresh (Touch) ( Enchantment )( Sorcery )
+"My power amplifies thy voice" x3
+( Yellow Strip )
+1x Equipment: Weapon, Long ( Neutral )
+1x Restoration 2/Refresh (Other) ( Verbal )( Sorcery )
+"I restore thee to thy full potency"
+1x Sleight of Mind 1/Refresh (Other) ( Enchantment )( Sorcery )
+"May thy power remain" x3
+( Yellow strip )
+1x Song of Deflection Unlimited (Self) ( Enchantment )( Protection )
+"I sing of my nimble acrobatics"
+1x Song of Power Unlimited (Self) ( Enchantment )( Protection )
+"I sing to inspire my comrades-in-arms"
+1x Suppress Aura 2/Refresh (50') ( Verbal )( Command )
+"I command thee powerless" x3
+1x Swift 1/Life ( Meta-Magic )( Neutral )
+"Swift"
+1x Terror 2/Refresh (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 5
+1x Agoraphobia 2/Refresh (20') ( Verbal )( Command )
+"I command thee to be alone" x3
+1x Ambulant 1/Life ( Meta-Magic )( Neutral )
+"Ambulant"
+1x Discordia 1/Refresh (Self) ( Enchantment )( Command )
+"My discordant melodies shall stymie my foes" x3
+( Five red strips )
+1x Equipment: Shield, Medium ( Neutral )
+1x Heart of the Swarm 1/Refresh (Self) ( Enchantment )( Spirit )
+"Let all those who oppose the hive feel the wrath of the swarm" x3
+( Yellow strip )
+1x Lost 2/Life (20') ( Verbal )( Command )
+"I command thee to be lost" x3
+1x Song of Survival Unlimited (Self) ( Enchantment )( Protection )
+"I sing of my numerous close calls"
+Level 6
+1x Dervish ( Archetype )( Neutral )
+1x Equipment: Armor, 1 Point ( Neutral )
+1x Silver Tongue 1/Refresh (Touch) ( Enchantment )( Sorcery )
+"My power quickens thine" x3
+( Yellow strip )
+Swift 1/Refresh Charge x3 (m) ( Meta-Magic )( Neutral )
+"Swift"
+1x Song of Interference 1/Refresh Charge x5 (Self) ( Enchantment )( Protection )
+"I sing a song of dark magic thwarted"
+1x Stun 2/Refresh (20') ( Verbal )( Sorcery )
+"By the power of white light I stun thee" x3

@@ -1,0 +1,58 @@
+Kept (41): Barkskin, Entangle, Equipment: Weapon, Short, Imbue Armor, Mend, Corrosive Mist, Equipment: Shield, Small, Force Bolt, Gift of Earth, Heal, Innate, Poison, Release, Stoneform, Attuned, Bear Strength, Extension, Gift of Fire, Greater Mend, Regeneration, Stoneskin, Flame Blade, Gift of Water, Golem, Iceball, Lycanthropy, Swift, Teleport, Ambulant, Essence Graft, Gift of Air, Heart of the Swarm, Ironskin, Poison Glands, Resurrect, Troll Blood, Imbue Weapon, Naturalize Magic, Snaring Vines, Summoner, Word of Mending
+
+Level 1 (1) available: 13
+  Barkskin x1 | cost 1
+  Entangle x1 | cost 1
+  Equipment: Weapon, Short x1 | cost 2
+  Experienced | cost 2
+  Heat Weapon | cost 1 | restricted
+  Imbue Armor x1 | cost 1
+  Mend x1 | cost 1
+Level 2 (0) available: 12
+  Corrosive Mist x1 | cost 1
+  Equipment: Shield, Small x1 | cost 4
+  Force Bolt x1 | cost 1
+  Gift of Earth x1 | cost 1
+  Heal x1 | cost 1
+  Innate x1 | cost 1
+  Poison x1 | cost 1
+  Release x1 | cost 1
+  Stoneform x1 | cost 1
+Level 3 (2) available: 12
+  Attuned x1 | cost 1
+  Bear Strength x1 | cost 1
+  Dispel Magic | cost 1 | restricted
+  Extension x1 | cost 1
+  Gift of Fire x1 | cost 1
+  Greater Mend x1 | cost 1
+  Icy Blast | cost 1 | restricted
+  Regeneration x1 | cost 1
+  Stoneskin x1 | cost 1
+Level 4 (4) available: 10
+  Equipment: Weapon, Long | cost 4 | restricted
+  Flame Blade x1 | cost 2
+  Gift of Water x1 | cost 1
+  Golem x1 | cost 1
+  Iceball x1 | cost 1
+  Lycanthropy x1 | cost 1
+  Swift x1 | cost 1
+  Teleport x1 | cost 1
+Level 5 (5) available: 6
+  Ambulant x1 | cost 1
+  Equipment: Weapon, Great | cost 5 | restricted
+  Essence Graft x1 | cost 1
+  Gift of Air x1 | cost 1
+  Heart of the Swarm x1 | cost 1
+  Ironskin x1 | cost 1
+  Poison Glands x1 | cost 1
+  Resurrect x1 | cost 2
+  Troll Blood x1 | cost 1
+Level 6 (1) available: 1
+  Avatar of Nature | cost 1
+  Call Lightning | cost 1 | restricted
+  Imbue Weapon x1 | cost 1
+  Naturalize Magic x1 | cost 1
+  Ranger | cost 2
+  Snaring Vines x1 | cost 1
+  Summoner x1 | cost 2
+  Word of Mending x1 | cost 1

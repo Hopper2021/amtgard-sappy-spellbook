@@ -1,0 +1,6 @@
+{
+ "lookThePart": "Awe 1/Life (m)",
+ "armor": "4pts",
+ "shields": "Large",
+ "weapons": "All Melee, Javelins"
+}

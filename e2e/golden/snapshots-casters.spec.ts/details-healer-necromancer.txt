@@ -1,0 +1,133 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Healer
+All points spent!
+**** Spells ****
+Level 1
+1x Banish 1/Life (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+1x Blessing Against Wounds 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee against wounds" x3
+( White strip )
+1x Equipment: Shield, Small ( Neutral )
+1x Equipment: Weapon, Short ( Neutral )
+1x Harden 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with Harden" x3
+( White strip )
+1x Heal Unlimited (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+1x Release 2/Life Charge x3 (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+Level 2
+1x Adaptive Blessing 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee with this blessing" x3
+( White strip )
+1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
+"The strength of earth is mine to evoke" x3
+( Brown Magic Ball )
+1x Equipment: Weapon, Hinged ( Neutral )
+1x Greater Release 1/Refresh (20') ( Verbal )( Sorcery )
+"From all thine afflictions thou art released" x2
+1x Hold Person 1/Life Charge x3 (20') ( Verbal )( Command )
+"I command thee to stop" x3
+1x Innate 1/Life ( Meta-Magic )( Neutral )
+"Innate"
+1x Sever Spirit 1/Life Charge x3 (20') ( Verbal )( Spirit )
+"The spirits lay a curse on thee." x3
+1x Shove 1/Life (20') ( Verbal )( Sorcery )
+"My power shoves thee" x3
+1x Summon Dead 1/Life Charge x3 (50') ( Verbal )( Spirit )
+"I summon thy corpse" x5
+Level 3
+1x Adaptive Protection 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with this protection" x3
+( White strip )
+1x Astral Intervention 1/Life Charge x3 (20') ( Verbal )( Command )
+"I command thee to retreat into the aether" x3
+1x Equipment: Shield, Medium ( Neutral )
+1x Extension 1/Life ( Meta-Magic )( Neutral )
+"Extension"
+1x Greater Harden 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with Greater Harden" x3
+( White strip )
+1x Iceball 1/Ball Unlimited ( Magic Ball )( Subdual )
+"The strength of ice is mine to evoke" x3
+( White Magic Ball )
+1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+1x Raise Dead 1/Life Charge x3 (Touch) ( Verbal )( Death )
+"Rise and fight again" x5
+1x Resurrect 1/Refresh Charge x5 (Other) ( Verbal )( Spirit )
+"Sword Cut, spear stab, mace smash, arrow jab,
+Let the white light of healing descend on thee.
+Let the white light of healing stop thy spilling blood.
+Let the white light of healing mend thy bones.
+Let the white light of healing close thy wounds.
+Let the white light of healing restore thy vigor.
+The white light of healing hath resurrected thee."
+Level 4
+1x Blessing Against Harm 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee against all harm" x3
+( White strip )
+1x Circle of Protection 1/Refresh Charge x10 (Touch) ( Verbal )( Protection )
+"Circle of Protection" x3
+1x Dispel Magic 1/Refresh (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+1x Greater Heal 1/Life (Touch) ( Verbal )( Spirit )
+"By the grace of the divine thou art healed" x5
+1x Imbue Shield 2/Refresh (Other) ( Enchantment )( Protection )
+"This Shield shall neither bend nor break" x3
+( White strip )
+1x Protection from Projectiles 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with Protection from Projectiles" x3
+( White strip )
+1x Swift 1/Life ( Meta-Magic )( Neutral )
+"Swift"
+1x Teleport 1/Life (Touch) ( Verbal )( Sorcery )
+"I travel through the aether" x5
+Level 5
+1x Abeyance 1/Ball Unlimited ( Magic Ball )( Subdual )
+"The strength of aether is mine to evoke" x3
+( Green Magic Ball )
+1x Ambulant 1/Refresh ( Meta-Magic )( Neutral )
+"Ambulant"
+1x Blessed Aura 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thy person, arms, and armor" x3
+( White strip )
+1x Enlightened Soul 1/Refresh (Other) ( Enchantment )( Protection )
+"A distant magic has no hold upon thy now enlightened soul" x3
+( White strip )
+1x Greater Resurrect 1/Refresh (Other) ( Verbal )( Spirit )
+"By the grace of the divine thou art resurrected" x5
+1x Steal Life Essence 1/Life Charge x3 (Touch) ( Verbal )( Death )
+"Steal life"
+1x Undead Minion 1/Refresh Charge x3 (Other) ( Enchantment )( Death )
+"By the power of my will, arise my minion!" x5
+( Yellow strip )
+Level 6
+1x Ancestral Armor 1/Refresh (Other) ( Enchantment )( Protection )
+"May this armor protect thee from all forms of harm.
+May the flames of the fire not burn thee.
+May the bolts from the heavens not strike thee.
+May the arrows of your enemies not pierce thee.
+May this armor protect thee from all forms of harm."
+( White strip )
+1x Mass Healing 1/Refresh (Self) ( Enchantment )( Spirit )
+"Let the powers of healing flow through me" x3
+( Five yellow strips )
+1x Necromancer ( Archetype )( Neutral )
+1x Persistent 1/Life ( Meta-Magic )( Neutral )
+"Persistent"
+1x Phoenix Tears 1/Refresh (Other) ( Enchantment )( Spirit )
+"May the tears of the phoenix wash over thee" x3
+( Two white strips )
+1x Protection from Magic 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with protection from magic" x3
+( White strip )
+1x Stun 1/Refresh (20') ( Verbal )( Sorcery )
+"By the power of white light I stun thee" x3

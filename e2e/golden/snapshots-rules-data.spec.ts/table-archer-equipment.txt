@@ -1,0 +1,6 @@
+{
+ "lookThePart": "Pick One:\n    Destruction Arrow\n    Poison Arrow\n    Pinning Arrow,\n    1 Arrow / Unlimited (ex)",
+ "armor": "2pts",
+ "shields": "None",
+ "weapons": "Daggers, Short, Bow"
+}

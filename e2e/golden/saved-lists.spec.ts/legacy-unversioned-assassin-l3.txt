@@ -1,0 +1,24 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Assassin
+Armor: 2pts
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Level 1
+Trickery (Self) ( Enchantment )( Sorcery )
+Assassinate (50') ( Verbal )( Death )
+"Assassinate"
+Shadow Step (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 2
+Spell chosen: Poison (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+Blink (Self) ( Verbal )( Sorcery )
+"I vanish from sight"

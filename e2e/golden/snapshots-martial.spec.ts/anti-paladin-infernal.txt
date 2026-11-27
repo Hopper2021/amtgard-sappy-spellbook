@@ -1,0 +1,56 @@
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence [restricted]
+Level 4 Abilities
+  Brutal Strike
+Level 5 Abilities
+  Terror
+Level 6 Abilities
+  Flame Blade
+  Optional, Pick one:
+    (x) Infernal
+  Fireball
+    ( ) Corruptor
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: May not wield shields due to Infernal
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m) (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 1
+Immune to Command ( T ) ( Trait )
+Immune to Flame ( T ) ( Trait )
+Level 2
+Poison 1/Life Charge x3 (ex) (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+-
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 5
+Terror 1/Life (m) (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 6
+Flame Blade 2/Refresh Charge x5 (ex) (Self) ( Enchantment )( Flame )
+"The element of fire shall infuse your weapons" x3
+( Red strip and white strip )
+Archetype chosen: Infernal ( Archetype )( Neutral )
+Fireball 2/Balls Unlimited (m) ( Magic Ball )( Flame )
+"The flame of fire is mine to evoke" x3
+( Red Magic Ball )

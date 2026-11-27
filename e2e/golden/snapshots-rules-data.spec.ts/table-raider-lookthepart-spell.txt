@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Brutal Strike",
+  "id": 32,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": "Charge x3"
+  },
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": true,
+  "restricted": false,
+  "chosen": null
+ }
+]

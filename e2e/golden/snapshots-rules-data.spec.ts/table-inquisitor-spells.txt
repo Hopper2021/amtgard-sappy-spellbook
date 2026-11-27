@@ -1,0 +1,18 @@
+[
+ {
+  "name": "Sacred Blades",
+  "id": 187,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": null
+  },
+  "range": "Self",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

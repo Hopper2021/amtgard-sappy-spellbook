@@ -1,0 +1,60 @@
+Kept (36): Banish, Equipment: Weapon, Short, Force Barrier, Heat Weapon, Mend, Shove, Astral Intervention, Break Concentration, Innate, Planar Grounding, Release, Teleport, Dispel Magic, Dragged Below, Extension, Greater Mend, Hold Person, Ravage, Shatter Weapon, Throw, Destroy Armor, Dimensional Rift, Icy Blast, Shatter, Suppress Aura, Swift, Wounding, Ambulant, Equipment: Weapon, Long, Pyrotechnics, Steal Life Essence, Battlemage, Elemental Barrage, Finger of Death, Persistent, Word of Mending
+
+Level 1 (1) available: 14
+  Banish x1 | cost 1
+  Equipment: Weapon, Short x1 | cost 2
+  Experienced | cost 2
+  Force Barrier x1 | cost 1
+  Force Bolt | cost 1 | restricted
+  Heat Weapon x1 | cost 1
+  Mend x1 | cost 1
+  Shove x1 | cost 1
+Level 2 (2) available: 13
+  Astral Intervention x1 | cost 1
+  Break Concentration x1 | cost 1
+  Entangle | cost 1 | restricted
+  Innate x1 | cost 1
+  Planar Grounding x1 | cost 1
+  Release x1 | cost 1
+  Suppression Bolt | cost 1 | restricted
+  Teleport x1 | cost 1
+Level 3 (2) available: 11
+  Dispel Magic x1 | cost 1
+  Dragged Below x1 | cost 1
+  Extension x1 | cost 1
+  Greater Mend x1 | cost 1
+  Hold Person x1 | cost 1
+  Iceball | cost 1 | restricted
+  Lightning Bolt | cost 1 | restricted
+  Ravage x1 | cost 1
+  Shatter Weapon x1 | cost 1
+  Throw x1 | cost 1
+Level 4 (2) available: 9
+  Destroy Armor x1 | cost 1
+  Dimensional Rift x1 | cost 1
+  Fireball | cost 1 | restricted
+  Icy Blast x1 | cost 1
+  Shatter x1 | cost 1
+  Suppress Aura x1 | cost 1
+  Swift x1 | cost 1
+  Vampirism | cost 1 | restricted
+  Wounding x1 | cost 1
+Level 5 (4) available: 7
+  Ambulant x1 | cost 1
+  Contagion | cost 1 | restricted
+  Equipment: Weapon, Long x1 | cost 4
+  Phase Bolt | cost 1 | restricted
+  Pyrotechnics x1 | cost 1
+  Steal Life Essence x1 | cost 1
+  Void Touched | cost 1 | restricted
+  Ward Self | cost 1 | restricted
+Level 6 (3) available: 3
+  Battlemage x1 | cost 2
+  Elemental Barrage x1 | cost 1
+  Evoker | cost 2
+  Finger of Death x1 | cost 1
+  Persistent x1 | cost 2
+  Protection from Magic | cost 1 | restricted
+  Sphere of Annihilation | cost 2 | restricted
+  Warlock | cost 2
+  Word of Mending x1 | cost 1

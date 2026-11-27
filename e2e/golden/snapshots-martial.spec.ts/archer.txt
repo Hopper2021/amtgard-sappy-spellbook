@@ -1,0 +1,593 @@
+=== Archer, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+
+=== Archer, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+Pick one in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+
+=== Archer, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+
+=== Archer, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+Pick one in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+
+=== Archer, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+
+=== Archer, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+Pick one in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+
+=== Archer, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 4
+Suppression Arrow 1/Arrow Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow
+
+=== Archer, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+Pick one in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 4
+Suppression Arrow 1/Arrow Unlimited (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow
+
+=== Archer, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 4
+Suppression Arrow 1/Arrow Unlimited (ex)
+Level 5
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow
+Level 5 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+
+=== Archer, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+Pick one in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 4
+Suppression Arrow 1/Arrow Unlimited (ex)
+Level 5
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+--- edit
+  Look the part, pick one:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow
+Level 5 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+
+=== Archer, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+-
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 4
+Suppression Arrow 1/Arrow Unlimited (ex)
+Level 5
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 6
+Phase Arrow 1/Arrow Unlimited (ex)
+Optional, Pick one in edit mode
+Sniper
+Artificer
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow
+Level 5 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 6 Abilities
+  Phase Arrow
+  Optional, Pick one:
+    ( ) Sniper
+    ( ) Artificer
+
+=== Archer, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Look the part:
+Pick one in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 1
+Reload 1/Refresh Charge x3 (ex)
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 2
+Mend 1/Life Charge x5 (ex)
+Level 3
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 4
+Suppression Arrow 1/Arrow Unlimited (ex)
+Level 5
+Pick two of three in edit mode:
+Destruction Arrow 1/Arrow Unlimited (ex)
+Pinning Arrow 1/Arrow Unlimited (ex)
+Poison Arrow 1/Arrow Unlimited (ex)
+Level 6
+Phase Arrow 1/Arrow Unlimited (ex)
+Optional, Pick one in edit mode
+Sniper
+Artificer
+--- edit
+  Look the part, pick one:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow
+Level 5 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 6 Abilities
+  Phase Arrow
+  Optional, Pick one:
+    ( ) Sniper
+    ( ) Artificer

@@ -1,0 +1,334 @@
+{
+ "lookThePartSpells": [
+  {
+   "name": "Destruction Arrow",
+   "id": 37,
+   "frequency": {
+    "amount": 1,
+    "per": "Arrow",
+    "charge": "Unlimited"
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": false
+  },
+  {
+   "name": "Pinning Arrow",
+   "id": 109,
+   "frequency": {
+    "amount": 1,
+    "per": "Arrow",
+    "charge": "Unlimited"
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": false
+  },
+  {
+   "name": "Poison Arrow",
+   "id": 112,
+   "frequency": {
+    "amount": 1,
+    "per": "Arrow",
+    "charge": "Unlimited"
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": false
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Reload",
+       "id": 125,
+       "frequency": {
+        "amount": 1,
+        "per": "Refresh",
+        "charge": "Charge x3"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ],
+     "pickTwoOfThree": [
+      {
+       "name": "Destruction Arrow",
+       "id": 37,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Pinning Arrow",
+       "id": 109,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Poison Arrow",
+       "id": 112,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Mend",
+       "id": 98,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x5"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "spells": [
+    {
+     "pickTwoOfThree": [
+      {
+       "name": "Destruction Arrow",
+       "id": 37,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Pinning Arrow",
+       "id": 109,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Poison Arrow",
+       "id": 112,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Suppression Arrow",
+       "id": 157,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "spells": [
+    {
+     "pickTwoOfThree": [
+      {
+       "name": "Destruction Arrow",
+       "id": 37,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Pinning Arrow",
+       "id": 109,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Poison Arrow",
+       "id": 112,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Phase Arrow",
+       "id": 106,
+       "frequency": {
+        "amount": 1,
+        "per": "Arrow",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ],
+     "optionalPickOne": [
+      {
+       "name": "Sniper",
+       "id": 139,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Artificer",
+       "id": 10,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

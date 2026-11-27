@@ -1,0 +1,22 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: All Melee, Heavy Thrown
+Level 1
+Enlightened Soul (Other) ( Enchantment )( Protection )
+"A distant magic has no hold upon thy now enlightened soul" x3
+( White strip )
+Missile Block (Self) ( Enchantment )( Protection )
+Level 2
+Banish (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+Level 3
+Sanctuary (Self) ( Verbal )( Protection )
+"Sanctuary"

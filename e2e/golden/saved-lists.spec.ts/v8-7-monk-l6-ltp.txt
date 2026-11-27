@@ -1,0 +1,38 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Monk
+Armor: 1pt
+Shields: None
+Weapons: No Heavy Thrown due to Mystic
+Look the part:
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 1
+Enlightened Soul ( T ) ( Trait )
+Missile Block ( T ) ( Trait )
+Level 2
+Banish 1/Life Charge x5 (ex) (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+Level 3
+Sanctuary 1/Life Charge x5 (ex) (Ambulant) (Self) ( Verbal )( Protection )
+"Sanctuary"
+Level 4
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 5
+-
+Level 6
+Innate 1/Life (ex) ( Meta-Magic )( Neutral )
+"Innate"
+Archetype chosen: Mystic ( Archetype )( Neutral )
+Force Bolt 4/Balls Unlimited (m) ( Magic Ball )( Sorcery )
+"Forcebolt" x3
+( Blue Magic Ball )
+Suppression Bolt 2/Balls Unlimited (m) ( Magic Ball )( Subdual )
+"The strength of suppression is mine to evoke" x3
+( Purple Magic Ball )

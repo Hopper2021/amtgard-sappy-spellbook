@@ -1,0 +1,18 @@
+[
+ {
+  "name": "Fireball",
+  "id": 60,
+  "frequency": {
+   "amount": 2,
+   "per": "Balls",
+   "charge": "Unlimited"
+  },
+  "range": null,
+  "trait": false,
+  "extraordinary": false,
+  "magical": true,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

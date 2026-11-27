@@ -1,0 +1,58 @@
+Kept (39): Banish, Blessing Against Wounds, Equipment: Shield, Small, Equipment: Weapon, Short, Harden, Heal, Release, Adaptive Blessing, Equipment: Weapon, Hinged, Greater Release, Innate, Sever Spirit, Shove, Summon Dead, Adaptive Protection, Equipment: Shield, Medium, Extension, Greater Harden, Mend, Resurrect, Blessing Against Harm, Circle of Protection, Dispel Magic, Greater Heal, Imbue Shield, Protection from Projectiles, Swift, Teleport, Ambulant, Blessed Aura, Enlightened Soul, Greater Resurrect, Ancestral Armor, Mass Healing, Persistent, Phoenix Tears, Protection from Magic, Stun, Warder
+
+Level 1 (0) available: 9
+  Banish x1 | cost 1
+  Blessing Against Wounds x1 | cost 1
+  Equipment: Shield, Small x1 | cost 2
+  Equipment: Weapon, Short x1 | cost 3
+  Experienced | cost 2
+  Harden x1 | cost 1
+  Heal x1 | cost 1
+  Release x1 | cost 1
+Level 2 (2) available: 9
+  Adaptive Blessing x1 | cost 1
+  Entangle | cost 1 | restricted
+  Equipment: Weapon, Hinged x1 | cost 3
+  Greater Release x1 | cost 1
+  Hold Person | cost 1 | restricted
+  Innate x1 | cost 2
+  Sever Spirit x1 | cost 1
+  Shove x1 | cost 1
+  Summon Dead x1 | cost 1
+Level 3 (3) available: 7
+  Adaptive Protection x1 | cost 1
+  Astral Intervention | cost 1 | restricted
+  Equipment: Shield, Medium x1 | cost 2
+  Extension x1 | cost 1
+  Greater Harden x1 | cost 1
+  Iceball | cost 1 | restricted
+  Mend x1 | cost 1
+  Raise Dead | cost 1 | restricted
+  Resurrect x1 | cost 1
+Level 4 (0) available: 4
+  Blessing Against Harm x1 | cost 1
+  Circle of Protection x1 | cost 1
+  Dispel Magic x1 | cost 1
+  Greater Heal x1 | cost 1
+  Imbue Shield x1 | cost 1
+  Protection from Projectiles x1 | cost 1
+  Swift x1 | cost 1
+  Teleport x1 | cost 1
+Level 5 (4) available: 4
+  Abeyance | cost 1 | restricted
+  Ambulant x1 | cost 1
+  Blessed Aura x1 | cost 1
+  Enlightened Soul x1 | cost 1
+  Greater Resurrect x1 | cost 1
+  Steal Life Essence | cost 1 | restricted
+  Undead Minion | cost 2 | restricted
+Level 6 (0) available: 0
+  Ancestral Armor x1 | cost 1
+  Mass Healing x1 | cost 1
+  Necromancer | cost 1
+  Persistent x1 | cost 1
+  Phoenix Tears x1 | cost 1
+  Priest | cost 1
+  Protection from Magic x1 | cost 1
+  Stun x1 | cost 1
+  Warder x1 | cost 2

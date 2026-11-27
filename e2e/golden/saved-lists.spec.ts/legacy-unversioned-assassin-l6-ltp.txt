@@ -1,0 +1,35 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Assassin
+Armor: No armor due to Spy
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Level 1
+Trickery (Self) ( Enchantment )( Sorcery )
+Assassinate (50') ( Verbal )( Death )
+"Assassinate"
+Shadow Step Charge x3 (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 2
+Spell chosen: Poison Arrow ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )
+Level 3
+Blink Charge x3 (Self) ( Verbal )( Sorcery )
+"I vanish from sight"
+Level 4
+Hold Person (20') ( Verbal )( Command )
+"I command thee to stop" x3
+Level 5
+Teleport (Touch) ( Verbal )( Sorcery )
+"I travel through the aether" x5
+Level 6
+Coup de Grace (20') ( Verbal )( Death )
+"Death shall come for thee" x3
+Archetype chosen: Spy ( Archetype )( Neutral )
+( )

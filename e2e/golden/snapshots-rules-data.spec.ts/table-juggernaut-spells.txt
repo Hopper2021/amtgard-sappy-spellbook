@@ -1,0 +1,51 @@
+[
+ {
+  "name": "Greater Harden",
+  "id": 69,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": null
+  },
+  "range": "Self",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ },
+ {
+  "name": "Phoenix Tears",
+  "id": 200,
+  "frequency": {
+   "amount": 3,
+   "per": "Refresh",
+   "charge": null
+  },
+  "swift": true,
+  "range": "Self",
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ },
+ {
+  "name": "Imbue Armor",
+  "id": 199,
+  "frequency": {
+   "amount": null,
+   "per": null,
+   "charge": null
+  },
+  "range": null,
+  "trait": true,
+  "extraordinary": false,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

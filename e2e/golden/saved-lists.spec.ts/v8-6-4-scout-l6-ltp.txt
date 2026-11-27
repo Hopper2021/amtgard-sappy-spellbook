@@ -1,0 +1,35 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: None due to Hunter
+Weapons: May wield Great Weapons and Javelins due to Hunter
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant) (20') ( Verbal )( Sorcery )
+"Tracking" x3
+Level 2
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+-
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex) (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+Shadow Step 1/Life (ex) (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 4
+Spell chosen: Pinning Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Pinning Arrow"
+( Arrow with yellow head cover labeled 'Pinning' )
+Level 5
+-
+Level 6
+Adaptive Protection 1/Life (ex) (Self) ( Enchantment )( Protection )
+"I enchant thee with this protection" x3
+( White strip )
+Archetype chosen: Hunter ( Archetype )( Neutral )
+-

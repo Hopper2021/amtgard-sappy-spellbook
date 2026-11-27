@@ -1,0 +1,6 @@
+{
+ "lookThePart": "Terror 1/Life",
+ "armor": "4pts",
+ "shields": "Large",
+ "weapons": "All Melee, Javelins"
+}

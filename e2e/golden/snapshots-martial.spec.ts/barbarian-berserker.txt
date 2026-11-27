@@ -1,0 +1,54 @@
+--- edit
+Level 1 Abilities
+  Berserk
+  Immune to Command
+  Immune to Subdual
+Level 2 Abilities
+  Rage
+Level 3 Abilities
+  Adrenaline
+Level 4 Abilities
+  Rage
+Level 5 Abilities
+  Brutal Strike
+Level 6 Abilities
+  Blood and Thunder [restricted]
+  Optional, Pick one:
+    ( ) Raider
+    (x) Berserker
+  Momentum
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: None due to Berserker
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Look the part:
+Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 1
+Berserk ( T ) ( Trait )
+Immune to Command ( T ) ( Trait )
+Immune to Subdual ( T ) ( Trait )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 3
+Adrenaline Unlimited (ex) (Self) ( Verbal )( Spirit )
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 6
+-
+Archetype chosen: Berserker ( Archetype )( Neutral )
+Momentum 1/ Unlimited (Ambulant) (ex) ( Verbal )( Sorcery )
+"Momentum"

@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Mend",
+  "id": 98,
+  "frequency": {
+   "amount": 1,
+   "per": "Life",
+   "charge": null
+  },
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": null
+ }
+]

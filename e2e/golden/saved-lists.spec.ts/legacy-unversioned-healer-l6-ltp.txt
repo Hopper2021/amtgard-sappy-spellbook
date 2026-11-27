@@ -1,0 +1,64 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Healer
+Points Remaining...
+L4: 2,L5: 3,L6: 3,
+**** Spells ****
+Level 1
+1x Equipment: Shield, Small ( Neutral )
+2x Harden 2/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with Harden" x3
+( White strip )
+1x Banish 1/Life (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+1x Blessing Against Wounds 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee against wounds" x3
+( White strip )
+1x Equipment: Weapon, Short ( Neutral )
+Level 2
+1x Adaptive Blessing 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee with this blessing" x3
+( White strip )
+1x Greater Release 1/Refresh (20') ( Verbal )( Sorcery )
+"From all thine afflictions thou art released" x2
+1x Sever Spirit 1/Life Charge x3 (20') ( Verbal )( Spirit )
+"The spirits lay a curse on thee." x3
+Level 3
+1x Adaptive Protection 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with this protection" x3
+( White strip )
+1x Extension 1/Life ( Meta-Magic )( Neutral )
+"Extension"
+1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+Level 4
+1x Blessing Against Harm 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee against all harm" x3
+( White strip )
+1x Greater Heal 1/Life (Touch) ( Verbal )( Spirit )
+"By the grace of the divine thou art healed" x5
+1x Swift 1/Life ( Meta-Magic )( Neutral )
+"Swift"
+Level 5
+1x Ambulant 1/Refresh ( Meta-Magic )( Neutral )
+"Ambulant"
+1x Greater Resurrect 1/Refresh (Other) ( Verbal )( Spirit )
+"By the grace of the divine thou art resurrected" x5
+Level 6
+1x Ancestral Armor 1/Refresh (Other) ( Enchantment )( Protection )
+"May this armor protect thee from all forms of harm.
+May the flames of the fire not burn thee.
+May the bolts from the heavens not strike thee.
+May the arrows of your enemies not pierce thee.
+May this armor protect thee from all forms of harm."
+( White strip )
+1x Persistent 1/Life ( Meta-Magic )( Neutral )
+"Persistent"
+1x Protection from Magic 1/Refresh (Other) ( Enchantment )( Protection )
+"I enchant thee with protection from magic" x3
+( White strip )

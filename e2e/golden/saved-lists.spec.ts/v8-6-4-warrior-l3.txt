@@ -1,0 +1,21 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Level 1
+Harden 1/Life (ex) (Self) ( Enchantment )( Protection )
+"I enchant thee with Harden" x3
+( White strip )
+Level 2
+Scavenge Unlimited (ex) (Self) ( Verbal )( Sorcery )
+"Scavenge"
+Level 3
+True Grit 2/Refresh (ex) (Self) ( Verbal )( Spirit )
+"The wicked flee when I pursue"

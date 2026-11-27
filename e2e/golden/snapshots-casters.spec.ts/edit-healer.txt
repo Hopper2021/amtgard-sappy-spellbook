@@ -1,0 +1,417 @@
+=== Healer, level 1, Look The Part off
+Level 1 (5) available: 5
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+
+=== Healer, level 1, Look The Part on
+Level 1 (6) available: 6
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+
+=== Healer, level 2, Look The Part off
+Level 1 (5) available: 10
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 5
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+
+=== Healer, level 2, Look The Part on
+Level 1 (5) available: 11
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (6) available: 6
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+
+=== Healer, level 3, Look The Part off
+Level 1 (5) available: 15
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 10
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 5
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+
+=== Healer, level 3, Look The Part on
+Level 1 (5) available: 16
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 11
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (6) available: 6
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+
+=== Healer, level 4, Look The Part off
+Level 1 (5) available: 20
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 15
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 10
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+Level 4 (5) available: 5
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+
+=== Healer, level 4, Look The Part on
+Level 1 (5) available: 21
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 16
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 11
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+Level 4 (6) available: 6
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+
+=== Healer, level 5, Look The Part off
+Level 1 (5) available: 25
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 20
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 15
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+Level 4 (5) available: 10
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+Level 5 (5) available: 5
+  Abeyance | cost 1
+  Ambulant | cost 1
+  Blessed Aura | cost 1
+  Enlightened Soul | cost 1
+  Greater Resurrect | cost 1
+  Steal Life Essence | cost 1
+  Undead Minion | cost 2
+
+=== Healer, level 5, Look The Part on
+Level 1 (5) available: 26
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 21
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 16
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+Level 4 (5) available: 11
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+Level 5 (6) available: 6
+  Abeyance | cost 1
+  Ambulant | cost 1
+  Blessed Aura | cost 1
+  Enlightened Soul | cost 1
+  Greater Resurrect | cost 1
+  Steal Life Essence | cost 1
+  Undead Minion | cost 2
+
+=== Healer, level 6, Look The Part off
+Level 1 (5) available: 30
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 25
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 20
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+Level 4 (5) available: 15
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+Level 5 (5) available: 10
+  Abeyance | cost 1
+  Ambulant | cost 1
+  Blessed Aura | cost 1
+  Enlightened Soul | cost 1
+  Greater Resurrect | cost 1
+  Steal Life Essence | cost 1
+  Undead Minion | cost 2
+Level 6 (5) available: 5
+  Ancestral Armor | cost 1
+  Mass Healing | cost 1
+  Necromancer | cost 1
+  Persistent | cost 1
+  Phoenix Tears | cost 1
+  Priest | cost 1
+  Protection from Magic | cost 1
+  Stun | cost 1
+  Warder | cost 2
+
+=== Healer, level 6, Look The Part on
+Level 1 (5) available: 31
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 26
+  Adaptive Blessing | cost 1
+  Entangle | cost 1
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 21
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1
+  Mend | cost 1
+  Raise Dead | cost 1
+  Resurrect | cost 1
+Level 4 (5) available: 16
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+Level 5 (5) available: 11
+  Abeyance | cost 1
+  Ambulant | cost 1
+  Blessed Aura | cost 1
+  Enlightened Soul | cost 1
+  Greater Resurrect | cost 1
+  Steal Life Essence | cost 1
+  Undead Minion | cost 2
+Level 6 (6) available: 6
+  Ancestral Armor | cost 1
+  Mass Healing | cost 1
+  Necromancer | cost 1
+  Persistent | cost 1
+  Phoenix Tears | cost 1
+  Priest | cost 1
+  Protection from Magic | cost 1
+  Stun | cost 1
+  Warder | cost 2

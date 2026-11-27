@@ -1,0 +1,33 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Level 1
+Immune to Command ( Trait )
+Immune to Death ( Trait )
+Level 2
+Greater Heal (Touch) ( Verbal )( Spirit )
+"By the grace of the divine thou art healed" x5
+Level 3
+Extend Immunities (Other) ( Enchantment )( Protection )
+"May the blessing of my god protect thee" x3
+( White strip )
+Level 4
+-
+Level 5
+-
+Level 6
+Protection from Magic (Other) ( Enchantment )( Protection )
+"I enchant thee with protection from magic" x3
+( White strip )
+Archetype chosen: Inquisitor ( Archetype )( Neutral )
+Sacred Blades (Self) (ex) ( Enchantment )( Sorcery )
+"I sanctify these weapons to smite the wicked" x2
+( White strip and Red strip )

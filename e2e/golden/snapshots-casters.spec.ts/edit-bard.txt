@@ -1,0 +1,363 @@
+=== Bard, level 1, Look The Part off
+Level 1 (5) available: 5
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+
+=== Bard, level 1, Look The Part on
+Level 1 (6) available: 6
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+
+=== Bard, level 2, Look The Part off
+Level 1 (5) available: 10
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 5
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+
+=== Bard, level 2, Look The Part on
+Level 1 (5) available: 11
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (6) available: 6
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+
+=== Bard, level 3, Look The Part off
+Level 1 (5) available: 15
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 10
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 5
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+
+=== Bard, level 3, Look The Part on
+Level 1 (5) available: 16
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 11
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (6) available: 6
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+
+=== Bard, level 4, Look The Part off
+Level 1 (5) available: 20
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 15
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 10
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+Level 4 (5) available: 5
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 3
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+
+=== Bard, level 4, Look The Part on
+Level 1 (5) available: 21
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 16
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 11
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+Level 4 (6) available: 6
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 3
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+
+=== Bard, level 5, Look The Part off
+Level 1 (5) available: 25
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 20
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 15
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+Level 4 (5) available: 10
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 3
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+Level 5 (5) available: 5
+  Agoraphobia | cost 1
+  Ambulant | cost 1
+  Discordia | cost 1
+  Equipment: Shield, Medium | cost 3
+  Heart of the Swarm | cost 1
+  Lost | cost 1
+  Song of Survival | cost 1
+
+=== Bard, level 5, Look The Part on
+Level 1 (5) available: 26
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 21
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 16
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+Level 4 (5) available: 11
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 3
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+Level 5 (6) available: 6
+  Agoraphobia | cost 1
+  Ambulant | cost 1
+  Discordia | cost 1
+  Equipment: Shield, Medium | cost 3
+  Heart of the Swarm | cost 1
+  Lost | cost 1
+  Song of Survival | cost 1
+
+=== Bard, level 6, Look The Part off
+Level 1 (5) available: 30
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 25
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 20
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+Level 4 (5) available: 15
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 3
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+Level 5 (5) available: 10
+  Agoraphobia | cost 1
+  Ambulant | cost 1
+  Discordia | cost 1
+  Equipment: Shield, Medium | cost 3
+  Heart of the Swarm | cost 1
+  Lost | cost 1
+  Song of Survival | cost 1
+Level 6 (5) available: 5
+  Combat Caster | cost 2
+  Dervish | cost 2
+  Equipment: Armor, 1 Point | cost 2
+  Legend | cost 1
+  Silver Tongue | cost 1
+  Song of Interference | cost 1
+  Stun | cost 1
+
+=== Bard, level 6, Look The Part on
+Level 1 (5) available: 31
+  Confidence | cost 1
+  Equipment: Weapon, Short | cost 2
+  Experienced | cost 2
+  Insult | cost 1
+  Release | cost 1
+  Shove | cost 1
+  Song of Determination | cost 1
+Level 2 (5) available: 26
+  Empower | cost 1
+  Equipment: Armor, 1 Point | cost 3
+  Greater Release | cost 1
+  Innate | cost 1
+  Mend | cost 1
+  Song of Battle | cost 1
+  Song of Visit | cost 1
+Level 3 (5) available: 21
+  Awe | cost 1
+  Battlefield Triage | cost 1
+  Break Concentration | cost 1
+  Extension | cost 1
+  Equipment: Shield, Small | cost 2
+  Song of Freedom | cost 1
+Level 4 (5) available: 16
+  Amplification | cost 1
+  Equipment: Weapon, Long | cost 3
+  Restoration | cost 1
+  Sleight of Mind | cost 1
+  Song of Deflection | cost 1
+  Song of Power | cost 1
+  Suppress Aura | cost 1
+  Swift | cost 1
+  Terror | cost 1
+Level 5 (5) available: 11
+  Agoraphobia | cost 1
+  Ambulant | cost 1
+  Discordia | cost 1
+  Equipment: Shield, Medium | cost 3
+  Heart of the Swarm | cost 1
+  Lost | cost 1
+  Song of Survival | cost 1
+Level 6 (6) available: 6
+  Combat Caster | cost 2
+  Dervish | cost 2
+  Equipment: Armor, 1 Point | cost 2
+  Legend | cost 1
+  Silver Tongue | cost 1
+  Song of Interference | cost 1
+  Stun | cost 1

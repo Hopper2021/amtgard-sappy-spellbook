@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Force Bolt",
+  "id": 61,
+  "frequency": {
+   "amount": 4,
+   "per": "Balls",
+   "charge": "Unlimited"
+  },
+  "range": null,
+  "trait": false,
+  "extraordinary": false,
+  "magical": true,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ },
+ {
+  "name": "Suppression Bolt",
+  "id": 158,
+  "frequency": {
+   "amount": 2,
+   "per": "Balls",
+   "charge": "Unlimited"
+  },
+  "range": null,
+  "trait": false,
+  "extraordinary": false,
+  "magical": true,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

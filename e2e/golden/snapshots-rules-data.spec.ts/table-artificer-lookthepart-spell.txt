@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Pinning Arrow",
+  "id": 109,
+  "frequency": {
+   "amount": 1,
+   "per": "Arrow",
+   "charge": "Unlimited"
+  },
+  "trait": false,
+  "extraordinary": true,
+  "magical": false,
+  "ambulant": false,
+  "restricted": false,
+  "chosen": false
+ }
+]

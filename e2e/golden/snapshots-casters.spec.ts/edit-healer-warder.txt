@@ -1,0 +1,56 @@
+Level 1 (5) available: 28
+  Banish | cost 1
+  Blessing Against Wounds | cost 1
+  Equipment: Shield, Small | cost 2
+  Equipment: Weapon, Short | cost 3
+  Experienced | cost 2
+  Harden | cost 1
+  Heal | cost 1
+  Release | cost 1
+Level 2 (5) available: 23
+  Adaptive Blessing | cost 1
+  Entangle | cost 1 | restricted
+  Equipment: Weapon, Hinged | cost 3
+  Greater Release | cost 1
+  Hold Person | cost 1 | restricted
+  Innate | cost 2
+  Sever Spirit | cost 1
+  Shove | cost 1
+  Summon Dead | cost 1
+Level 3 (5) available: 18
+  Adaptive Protection | cost 1
+  Astral Intervention | cost 1 | restricted
+  Equipment: Shield, Medium | cost 2
+  Extension | cost 1
+  Greater Harden | cost 1
+  Iceball | cost 1 | restricted
+  Mend | cost 1
+  Raise Dead | cost 1 | restricted
+  Resurrect | cost 1
+Level 4 (5) available: 13
+  Blessing Against Harm | cost 1
+  Circle of Protection | cost 1
+  Dispel Magic | cost 1
+  Greater Heal | cost 1
+  Imbue Shield | cost 1
+  Protection from Projectiles | cost 1
+  Swift | cost 1
+  Teleport | cost 1
+Level 5 (5) available: 8
+  Abeyance | cost 1 | restricted
+  Ambulant | cost 1
+  Blessed Aura | cost 1
+  Enlightened Soul | cost 1
+  Greater Resurrect | cost 1
+  Steal Life Essence | cost 1 | restricted
+  Undead Minion | cost 2 | restricted
+Level 6 (3) available: 3
+  Ancestral Armor | cost 1
+  Mass Healing | cost 1
+  Necromancer | cost 1
+  Persistent | cost 1
+  Phoenix Tears | cost 1
+  Priest | cost 1
+  Protection from Magic | cost 1
+  Stun | cost 1
+  Warder x1 | cost 2

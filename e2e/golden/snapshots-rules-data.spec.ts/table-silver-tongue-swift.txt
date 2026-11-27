@@ -1,0 +1,15 @@
+[
+ {
+  "name": "Swift",
+  "id": 159,
+  "cost": null,
+  "max": null,
+  "frequency": {
+   "amount": 1,
+   "per": "Refresh",
+   "charge": "Charge x3"
+  },
+  "restricted": false,
+  "magical": true
+ }
+]

@@ -1,0 +1,3963 @@
+[
+ {
+  "id": 1,
+  "name": "Bard L6 LTP",
+  "class": "Bard",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 124,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 1,
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 33,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 3,
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 88,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 134,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 46,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 86,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 147,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 1,
+    "spells": [
+     {
+      "id": 31,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 143,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "points": 2,
+    "spells": [
+     {
+      "id": 126,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 145,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 161,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "points": 3,
+    "spells": [
+     {
+      "id": 42,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 93,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "points": 3,
+    "spells": [
+     {
+      "id": 40,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 135,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Bard L3",
+  "class": "Bard",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 134,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 1,
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 33,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 88,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 124,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 49,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 3
+      },
+      "experienced": 0
+     },
+     {
+      "id": 98,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 2,
+    "spells": [
+     {
+      "id": 20,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 58,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Druid L6 LTP",
+  "class": "Druid",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 14,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 98,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 48,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1,
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 84,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 61,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 86,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 152,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 2,
+    "spells": [
+     {
+      "id": 43,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 71,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 153,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "points": 3,
+    "spells": [
+     {
+      "id": 67,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 94,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "points": 2,
+    "spells": [
+     {
+      "id": 6,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 62,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 113,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "points": 2,
+    "spells": [
+     {
+      "id": 19,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 103,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 155,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 2
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Druid L3",
+  "class": "Druid",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 48,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 78,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 1,
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 14,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1,
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 84,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 35,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 63,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 111,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 1,
+    "spells": [
+     {
+      "id": 17,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 58,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 83,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Healer L6 LTP",
+  "class": "Healer",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 51,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 74,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 1,
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 13,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 26,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 2,
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 2,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 76,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 130,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 0,
+    "spells": [
+     {
+      "id": 3,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 58,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 98,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "points": 2,
+    "spells": [
+     {
+      "id": 25,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 70,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 159,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "points": 3,
+    "spells": [
+     {
+      "id": 6,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 72,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "points": 3,
+    "spells": [
+     {
+      "id": 7,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 105,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 118,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Healer L3",
+  "class": "Healer",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 13,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 1,
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 3
+      },
+      "experienced": 0
+     },
+     {
+      "id": 75,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 26,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 51,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 2
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 48,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 79,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 134,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 0,
+    "spells": [
+     {
+      "id": 12,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 69,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 120,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Wizard L6 LTP",
+  "class": "Wizard",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 134,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 13,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 66,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 78,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 3,
+    "spells": [
+     {
+      "id": 124,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 2,
+    "spells": [
+     {
+      "id": 43,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 71,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 162,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "points": 3,
+    "spells": [
+     {
+      "id": 156,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 174,
+      "purchased": 1,
+      "rolledDown": {
+       "4": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "points": 0,
+    "spells": [
+     {
+      "id": 175,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 4
+      },
+      "experienced": 0
+     },
+     {
+      "id": 151,
+      "purchased": 1,
+      "rolledDown": {
+       "5": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "points": 3,
+    "spells": [
+     {
+      "id": 18,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 59,
+      "purchased": 1,
+      "rolledDown": {
+       "6": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Wizard L3",
+  "class": "Wizard",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "points": 0,
+    "spells": [
+     {
+      "id": 78,
+      "purchased": 2,
+      "rolledDown": {
+       "1": 1,
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 13,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 52,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 2
+      },
+      "experienced": 0
+     },
+     {
+      "id": 66,
+      "purchased": 1,
+      "rolledDown": {
+       "1": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 61,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "points": 0,
+    "spells": [
+     {
+      "id": 12,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 86,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 158,
+      "purchased": 1,
+      "rolledDown": {
+       "2": 1
+      },
+      "experienced": 0
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "points": 2,
+    "spells": [
+     {
+      "id": 44,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 79,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     },
+     {
+      "id": 122,
+      "purchased": 1,
+      "rolledDown": {
+       "3": 1
+      },
+      "experienced": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Anti-Paladin L6 LTP",
+  "class": "Anti-Paladin",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 182,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 183,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 111,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 151,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 32,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x10"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 161,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 65,
+        "frequency": {
+         "amount": 2,
+         "per": "Refresh",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 85,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 36,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Anti-Paladin L3",
+  "class": "Anti-Paladin",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 182,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 183,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 111,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 151,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Archer L6 LTP",
+  "class": "Archer",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 125,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "pickTwoOfThree": [
+       {
+        "id": 37,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 109,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 98,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "pickTwoOfThree": [
+       {
+        "id": 37,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 109,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 157,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "pickTwoOfThree": [
+       {
+        "id": 37,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 109,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 106,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 139,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 10,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Archer L3",
+  "class": "Archer",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 125,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "pickTwoOfThree": [
+       {
+        "id": 37,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       },
+       {
+        "id": 109,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 98,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "pickTwoOfThree": [
+       {
+        "id": 37,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       },
+       {
+        "id": 109,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Assassin L6 LTP",
+  "class": "Assassin",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 164,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 11,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 131,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "pickOne": [
+       {
+        "id": 111,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 2,
+         "per": "Arrows",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 27,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 79,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 160,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 39,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 181,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 150,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Assassin L3",
+  "class": "Assassin",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 164,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 11,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 131,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "pickOne": [
+       {
+        "id": 111,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       },
+       {
+        "id": 112,
+        "frequency": {
+         "amount": 2,
+         "per": "Arrows",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 27,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Barbarian L6 LTP",
+  "class": "Barbarian",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 21,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 182,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 184,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 116,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x10"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 4,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 116,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x10"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 32,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 30,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 117,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 22,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Barbarian L3",
+  "class": "Barbarian",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 21,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 182,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 184,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 116,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x10"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 4,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Monk L6 LTP",
+  "class": "Monk",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 47,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 99,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 13,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 128,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 75,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 127,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 86,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 97,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 102,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Monk L3",
+  "class": "Monk",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 47,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 99,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 13,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 128,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Paladin L6 LTP",
+  "class": "Paladin",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 182,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 185,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 70,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 57,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 72,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 20,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 118,
+        "frequency": {
+         "amount": 2,
+         "per": "Refresh",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 73,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 87,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Paladin L3",
+  "class": "Paladin",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 182,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 185,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 70,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 57,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Scout L6 LTP",
+  "class": "Scout",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 163,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 75,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 124,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 43,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 131,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "pickOne": [
+       {
+        "id": 79,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 109,
+        "frequency": {
+         "amount": 1,
+         "per": "Arrow",
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 55,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 3,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 80,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true,
+        "pickOne": [
+         {
+          "id": 79,
+          "frequency": {
+           "amount": 1,
+           "per": "Life",
+           "charge": "Charge x3"
+          },
+          "trait": false,
+          "extraordinary": false,
+          "magical": true,
+          "ambulant": false,
+          "restricted": false,
+          "chosen": true
+         },
+         {
+          "id": 109,
+          "frequency": {
+           "amount": 2,
+           "per": "Arrows",
+           "charge": "Unlimited"
+          },
+          "trait": false,
+          "extraordinary": true,
+          "magical": false,
+          "ambulant": false,
+          "restricted": false,
+          "chosen": false
+         }
+        ]
+       },
+       {
+        "id": 9,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Scout L3",
+  "class": "Scout",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 163,
+        "frequency": {
+         "amount": 2,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 75,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 124,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 43,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 131,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Warrior L6 LTP",
+  "class": "Warrior",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 74,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 129,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 166,
+        "frequency": {
+         "amount": 2,
+         "per": "Refresh",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": true,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 88,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 132,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 188,
+        "frequency": {
+         "amount": 3,
+         "per": "Refresh",
+         "charge": "Charge x10"
+        },
+        "swift": true,
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 178,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 90,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Warrior L3",
+  "class": "Warrior",
+  "maxLevel": 3,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 74,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 129,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": "Unlimited"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 166,
+        "frequency": {
+         "amount": 2,
+         "per": "Refresh",
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Empty Wizard",
+  "class": "Wizard",
+  "maxLevel": 6,
+  "lookThePart": false,
+  "spells": [
+   {
+    "level": 1,
+    "points": 5,
+    "spells": []
+   },
+   {
+    "level": 2,
+    "points": 5,
+    "spells": []
+   },
+   {
+    "level": 3,
+    "points": 5,
+    "spells": []
+   },
+   {
+    "level": 4,
+    "points": 5,
+    "spells": []
+   },
+   {
+    "level": 5,
+    "points": 5,
+    "spells": []
+   },
+   {
+    "level": 6,
+    "points": 5,
+    "spells": []
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Untouched Monk",
+  "class": "Monk",
+  "maxLevel": 6,
+  "lookThePart": true,
+  "spells": [
+   {
+    "level": 1,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 47,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       },
+       {
+        "id": 99,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": true,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 13,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 128,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": true,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 4,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 75,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x3"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 5,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 127,
+        "frequency": {
+         "amount": 1,
+         "per": "Refresh",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": true,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 6,
+    "spells": [
+     {
+      "base": [
+       {
+        "id": 86,
+        "frequency": {
+         "amount": 1,
+         "per": "Life",
+         "charge": "Charge x5"
+        },
+        "trait": false,
+        "extraordinary": true,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": null
+       }
+      ],
+      "optionalPickOne": [
+       {
+        "id": 97,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       },
+       {
+        "id": 102,
+        "frequency": {
+         "amount": null,
+         "per": null,
+         "charge": null
+        },
+        "trait": false,
+        "extraordinary": false,
+        "magical": false,
+        "ambulant": false,
+        "restricted": false,
+        "chosen": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

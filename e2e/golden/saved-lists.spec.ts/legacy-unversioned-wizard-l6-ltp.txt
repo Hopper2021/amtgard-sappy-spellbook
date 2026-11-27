@@ -1,0 +1,44 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Wizard
+Points Remaining...
+L2: 3,L3: 2,L4: 3,L6: 3,
+**** Spells ****
+Level 1
+1x Equipment: Weapon, Short ( Neutral )
+1x Shove 1/Life Charge x3 (20') ( Verbal )( Sorcery )
+"My power shoves thee" x3
+1x Banish 1/Life (20') ( Verbal )( Spirit )
+"The spirits banish thee from this place" x3
+1x Force Barrier 1/Life (Self) ( Verbal )( Sorcery )
+"I shall not be harmed"
+1x Heat Weapon 1/Life (20') ( Verbal )( Flame )
+"I call upon flame to heat that [type of weapon]" x3
+Level 2
+1x Release 1/Life (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+Level 3
+1x Dispel Magic 1/Refresh Charge x3 (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+1x Greater Mend 1/Refresh (Touch) ( Verbal )( Sorcery )
+"Return this <object name> to its former glory" x5
+1x Throw 1/Refresh (20') ( Verbal )( Sorcery )
+"My power throws thee" x3
+Level 4
+1x Suppress Aura 1/Refresh (50') ( Verbal )( Command )
+"I command thee powerless" x3
+1x Wounding 1/Refresh Charge x3 (20') ( Verbal )( Death )
+"Death strikes off thy [left/right] [arm/leg]" x3
+Level 5
+1x Equipment: Weapon, Long ( Neutral )
+1x Steal Life Essence 1/Life (Touch) ( Verbal )( Death )
+"Steal life"
+Level 6
+1x Battlemage ( Archetype )( Neutral )
+1x Finger of Death 1/Refresh (20') ( Verbal )( Death )
+"I call upon death to smite thee" x3

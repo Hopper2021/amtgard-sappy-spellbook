@@ -1,0 +1,257 @@
+{
+ "lookThePartSpells": [
+  {
+   "name": "Poison",
+   "id": 111,
+   "frequency": {
+    "amount": 1,
+    "per": "Life",
+    "charge": "Charge x3"
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": false
+  },
+  {
+   "name": "Poison Arrow",
+   "id": 201,
+   "frequency": {
+    "amount": 1,
+    "per": "Arrow",
+    "charge": "Unlimited"
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": false
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Trickery",
+       "id": 191,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Assassinate",
+       "id": 11,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": true,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Shadow Step",
+       "id": 131,
+       "frequency": {
+        "amount": 2,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "spells": [
+    {
+     "pickOne": [
+      {
+       "name": "Poison",
+       "id": 111,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x3"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Poison Arrow",
+       "id": 112,
+       "frequency": {
+        "amount": 2,
+        "per": "Arrows",
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Blink",
+       "id": 27,
+       "frequency": {
+        "amount": 2,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": true,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Hold Person",
+       "id": 79,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Teleport",
+       "id": 190,
+       "frequency": {
+        "amount": 2,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Coup de Grace",
+       "id": 39,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ],
+     "optionalPickOne": [
+      {
+       "name": "Rogue",
+       "id": 181,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Spy",
+       "id": 150,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

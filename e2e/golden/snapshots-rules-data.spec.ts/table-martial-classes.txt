@@ -1,0 +1,10 @@
+[
+ "Anti-Paladin",
+ "Archer",
+ "Assassin",
+ "Barbarian",
+ "Monk",
+ "Paladin",
+ "Scout",
+ "Warrior"
+]

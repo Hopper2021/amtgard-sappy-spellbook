@@ -1,0 +1,200 @@
+1 | Abeyance | Magic Ball | Subdual | -
+2 | Adaptive Blessing | Enchantment | Protection | Other
+3 | Adaptive Protection | Enchantment | Protection | Other
+4 | Adrenaline | Verbal | Spirit | Self
+5 | Amplification | Enchantment | Sorcery | Touch
+6 | Ambulant | Meta-Magic | Neutral | -
+7 | Ancestral Armor | Enchantment | Protection | Other
+8 | Agoraphobia | Verbal | Command | 20'
+9 | Apex | Archetype | Neutral | -
+10 | Artificer | Archetype | Neutral | -
+11 | Assassinate | Verbal | Death | 50'
+12 | Astral Intervention | Verbal | Command | 20'
+13 | Banish | Verbal | Spirit | 20'
+14 | Barkskin | Enchantment | Protection | Other
+15 | Battlefield Triage | Enchantment | Spirit | Touch
+17 | Attuned | Enchantment | Sorcery | -
+18 | Battlemage | Archetype | Neutral | -
+19 | Avatar of Nature | Archetype | Neutral | -
+20 | Awe | Verbal | Command | 20'
+21 | Berserk | Enchantment | Sorcery | Self
+22 | Berserker | Archetype | Neutral | -
+23 | Blessed Aura | Enchantment | Protection | Other
+24 | Call Lightning | Verbal | Flame | 20'
+25 | Blessing Against Harm | Enchantment | Protection | Other
+26 | Blessing Against Wounds | Enchantment | Protection | Other
+27 | Blink | Verbal | Sorcery | Self
+28 | Circle of Protection | Verbal | Protection | Touch
+29 | Combat Caster | Archetype | Neutral | -
+30 | Blood and Thunder | Verbal | Spirit | Self
+31 | Break Concentration | Verbal | Command | 20'
+32 | Brutal Strike | Verbal | Death | Unlimited
+33 | Confidence | Verbal | Sorcery | Other
+34 | Contagion | Enchantment | Death | Other
+35 | Corrosive Mist | Enchantment | Death | Touch
+36 | Corruptor | Archetype | Neutral | -
+37 | Destruction Arrow | Specialty Arrow | Sorcery | -
+38 | Dimensional Rift | Verbal | Sorcery | 20'
+39 | Coup de Grace | Verbal | Death | 20'
+40 | Dervish | Archetype | Neutral | -
+41 | Destroy Armor | Verbal | Death | 20'
+42 | Discordia | Enchantment | Command | Self
+43 | Dispel Magic | Verbal | Sorcery | 20'
+44 | Dragged Below | Verbal | Death | 20'
+45 | Elemental Barrage | Verbal | Sorcery | Self
+46 | Empower | Verbal | Sorcery | Other
+47 | Enlightened Soul | Enchantment | Protection | Other
+48 | Entangle | Magic Ball | Subdual | -
+49 | Equipment: Armor, 1 Point | Neutral | - | -
+50 | Equipment: Shield, Medium | Neutral | - | -
+51 | Equipment: Shield, Small | Neutral | - | -
+52 | Equipment: Weapon, Short | Neutral | - | -
+53 | Essence Graft | Enchantment | Sorcery | Other
+54 | Evoker | Archetype | Neutral | -
+55 | Evolution | Enchantment | Sorcery | Self
+56 | Experienced | Neutral | Neutral | -
+57 | Extend Immunities | Enchantment | Protection | Other
+58 | Extension | Meta-Magic | Neutral | -
+59 | Finger of Death | Verbal | Death | 20'
+60 | Fireball | Magic Ball | Flame | -
+61 | Force Bolt | Magic Ball | Sorcery | -
+62 | Gift of Air | Enchantment | Protection | Other
+63 | Gift of Earth | Enchantment | Protection | Other
+64 | Gift of Fire | Enchantment | Flame | Other
+65 | Flame Blade | Enchantment | Flame | Other
+66 | Force Barrier | Verbal | Sorcery | Self
+67 | Gift of Water | Enchantment | Sorcery | Other
+68 | Golem | Enchantment | Sorcery | Other
+69 | Greater Harden | Enchantment | Protection | Other
+70 | Greater Heal | Verbal | Spirit | Touch
+71 | Greater Mend | Verbal | Sorcery | Touch
+72 | Greater Resurrect | Verbal | Spirit | Other
+73 | Guardian | Archetype | Neutral | -
+74 | Harden | Enchantment | Protection | Other
+75 | Heal | Verbal | Spirit | Touch
+76 | Greater Release | Verbal | Sorcery | 20'
+77 | Heart of the Swarm | Enchantment | Spirit | Self
+78 | Heat Weapon | Verbal | Flame | 20'
+79 | Hold Person | Verbal | Command | 20'
+80 | Hunter | Archetype | Neutral | -
+81 | Imbue Shield | Enchantment | Protection | Other
+82 | Iceball | Magic Ball | Subdual | -
+83 | Icy Blast | Verbal | Sorcery | 20'
+84 | Imbue Armor | Enchantment | Protection | Other
+85 | Infernal | Archetype | Neutral | -
+86 | Innate | Meta-Magic | Neutral | -
+87 | Inquisitor | Archetype | Neutral | -
+88 | Insult | Verbal | Command | 20'
+89 | Ironskin | Enchantment | Protection | Other
+90 | Juggernaut | Archetype | Neutral | -
+91 | Legend | Archetype | Neutral | -
+92 | Lightning Bolt | Magic Ball | Flame | -
+93 | Lost | Verbal | Command | 20'
+94 | Lycanthropy | Enchantment | Death | Other
+95 | Martyr | Verbal | Spirit | Other
+96 | Mass Healing | Enchantment | Spirit | Self
+97 | Medium | Archetype | Neutral | -
+98 | Mend | Verbal | Sorcery | Touch
+99 | Missile Block | Enchantment | Protection | Self
+100 | Momentum | Verbal | Sorcery | Self
+101 | Mutation | Enchantment | Sorcery | Self
+102 | Mystic | Archetype | Neutral | -
+103 | Naturalize Magic | Enchantment | Sorcery | Self
+104 | Necromancer | Archetype | Neutral | -
+105 | Persistent | Meta-Magic | Neutral | -
+106 | Phase Arrow | Specialty Arrow | Sorcery | -
+107 | Phase Bolt | Magic Ball | Sorcery | -
+108 | Phoenix Tears | Enchantment | Spirit | Other
+109 | Pinning Arrow | Specialty Arrow | Sorcery | -
+110 | Planar Grounding | Verbal | Sorcery | 20'
+111 | Poison | Enchantment | Death | Self
+112 | Poison Arrow | Specialty Arrow | Death | -
+113 | Poison Glands | Enchantment | Death | Other
+114 | Priest | Archetype | Neutral | -
+115 | Pyrotechnics | Verbal | Flame | 50'
+116 | Rage | Verbal | Sorcery | Self
+117 | Raider | Archetype | Neutral | -
+118 | Protection from Magic | Enchantment | Protection | Other
+119 | Protection from Projectiles | Enchantment | Protection | Other
+120 | Raise Dead | Verbal | Death | Touch
+121 | Ranger | Archetype | Neutral | -
+122 | Ravage | Verbal | Death | 20'
+123 | Regeneration | Enchantment | Spirit | Other
+124 | Release | Verbal | Sorcery | Touch
+125 | Reload | Verbal | Sorcery | Self
+126 | Restoration | Verbal | Sorcery | Other
+127 | Resurrect | Verbal | Spirit | Other
+128 | Sanctuary | Verbal | Protection | Self
+129 | Scavenge | Verbal | Sorcery | Self
+130 | Sever Spirit | Verbal | Spirit | 20'
+131 | Shadow Step | Verbal | Sorcery | Self
+132 | Shake It Off | Verbal | Spirit | Self
+133 | Shatter | Verbal | Sorcery | 20'
+134 | Shove | Verbal | Sorcery | 20'
+135 | Silver Tongue | Enchantment | Sorcery | Touch
+136 | Sleight of Mind | Enchantment | Sorcery | Other
+137 | Snaring Vines | Enchantment | Command | Self
+138 | Shatter Weapon | Verbal | Sorcery | 20'
+139 | Sniper | Archetype | Neutral | -
+140 | Song of Battle | Enchantment | Protection | Self
+141 | Song of Deflection | Enchantment | Protection | Self
+142 | Song of Determination | Enchantment | Protection | Self
+143 | Song of Freedom | Enchantment | Protection | Self
+144 | Song of Interference | Enchantment | Protection | Self
+145 | Song of Power | Enchantment | Protection | Self
+146 | Song of Survival | Enchantment | Protection | Self
+147 | Song of Visit | Enchantment | Protection | Self
+148 | Stun | Verbal | Sorcery | 20'
+149 | Sphere of Annihilation | Magic Ball | Sorcery | -
+150 | Spy | Archetype | Neutral | -
+151 | Steal Life Essence | Verbal | Death | Touch
+152 | Stoneform | Verbal | Protection | Self
+153 | Stoneskin | Enchantment | Protection | Other
+154 | Summon Dead | Verbal | Spirit | 50'
+155 | Summoner | Archetype | Neutral | -
+156 | Suppress Aura | Verbal | Command | 50'
+157 | Suppression Arrow | Specialty Arrow | Sorcery | -
+158 | Suppression Bolt | Magic Ball | Subdual | -
+159 | Swift | Meta-Magic | Neutral | -
+160 | Teleport | Verbal | Sorcery | Touch
+161 | Terror | Verbal | Death | 20'
+162 | Throw | Verbal | Sorcery | 20'
+163 | Tracking | Verbal | Sorcery | 20'
+164 | Trickery | Enchantment | Sorcery | Self
+165 | Troll Blood | Enchantment | Protection | Other
+166 | True Grit | Verbal | Spirit | Self
+167 | Undead Minion | Enchantment | Death | Other
+168 | Vampirism | Enchantment | Death | Other
+169 | Void Touched | Enchantment | Sorcery | Other
+170 | Ward Self | Enchantment | Protection | Self
+171 | Warder | Archetype | Neutral | -
+172 | Warlock | Archetype | Neutral | -
+173 | Word of Mending | Verbal | Sorcery | Touch
+174 | Wounding | Verbal | Death | 20'
+175 | Equipment: Weapon, Long | Neutral | - | -
+176 | Equipment: Weapon, Hinged | Neutral | - | -
+177 | Equipment: Weapon, Great | Neutral | - | -
+178 | Marauder | Archetype | Neutral | -
+179 | Bear Strength | Enchantment | Sorcery | Other
+180 | Imbue Weapon | Enchantment | Death | Other
+181 | Rogue | Archetype | Neutral | -
+182 | Immune to Command | Trait | - | -
+183 | Immune to Flame | Trait | - | -
+184 | Immune to Subdual | Trait | - | -
+185 | Immune to Death | Trait | - | -
+186 | Equipment: Armor, 1 Point | Neutral | - | -
+187 | Sacred Blades | Enchantment | Sorcery | Self
+188 | Ancestral Armor | Enchantment | Protection | Self
+189 | Flame Blade | Enchantment | Flame | Self
+190 | Teleport | Verbal | Sorcery | Self
+191 | Trickery | Trait | - | -
+192 | Berserk | Trait | - | -
+193 | Enlightened Soul | Trait | - | -
+194 | Missile Block | Trait | - | -
+195 | Protection from Magic | Enchantment | Protection | Touch
+196 | Evolution | Trait | - | -
+197 | Adaptive Protection | Enchantment | Protection | Self
+198 | Harden | Enchantment | Protection | Self
+199 | Imbue Armor | Trait | - | -
+200 | Phoenix Tears | Enchantment | Spirit | Self
+201 | Poison Arrow | Specialty Arrow | Death | -

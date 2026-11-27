@@ -1,0 +1,65 @@
+--- edit
+  Look the part, pick one:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 1 Abilities
+  Trickery
+  Assassinate
+  Shadow Step
+Level 2 Abilities
+  Pick one of two:
+    ( ) Poison
+    ( ) Poison Arrow
+Level 3 Abilities
+  Blink
+Level 4 Abilities
+  Hold Person
+Level 5 Abilities
+  Teleport
+Level 6 Abilities
+  Coup de Grace
+  Optional, Pick one:
+    ( ) Rogue
+    (x) Spy
+  
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: No armor due to Spy
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Look the part:
+Pick one in edit mode:
+Poison 1/Life Charge x3 (ex) (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+Poison Arrow 1/Arrow Unlimited ( Specialty Arrow )( Death )
+"Poison Arrow"
+Level 1
+Trickery ( T ) ( Trait )
+Assassinate Unlimited (ex) (Ambulant) (50') ( Verbal )( Death )
+"Assassinate"
+Shadow Step 2/Life Charge x3 (ex) (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 2
+Pick one in edit mode:
+Poison
+Poison Arrow
+Level 3
+Blink 2/Life Charge x3 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I vanish from sight"
+Level 4
+Hold Person 1/Life (m) (20') ( Verbal )( Command )
+"I command thee to stop" x3
+Level 5
+Teleport 2/Life (ex) (Self) ( Verbal )( Sorcery )
+"I travel through the aether" x5
+Level 6
+Coup de Grace 1/Life (m) (20') ( Verbal )( Death )
+"Death shall come for thee" x3
+Archetype chosen: Spy ( Archetype )( Neutral )

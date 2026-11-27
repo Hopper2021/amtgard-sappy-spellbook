@@ -1,0 +1,31 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Barbarian
+Armor: None due to Berserker
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Level 1
+Berserk ( T ) ( Trait )
+Immune to Command ( T ) ( Trait )
+Immune to Subdual ( T ) ( Trait )
+Level 2
+Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 3
+Adrenaline Unlimited (ex) (Self) ( Verbal )( Spirit )
+Level 4
+Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 5
+Brutal Strike 1/Life Charge x3 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 6
+-
+Archetype chosen: Berserker ( Archetype )( Neutral )
+Momentum 1/ Unlimited (Ambulant) (ex) ( Verbal )( Sorcery )
+"Momentum"

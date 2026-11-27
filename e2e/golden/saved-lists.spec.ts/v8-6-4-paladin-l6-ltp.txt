@@ -1,0 +1,34 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Level 1
+Immune to Command ( T ) ( Trait )
+Immune to Death ( T ) ( Trait )
+Level 2
+Greater Heal 1/Life Charge x3 (m) (Touch) ( Verbal )( Spirit )
+"By the grace of the divine thou art healed" x5
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex) (Other) ( Enchantment )( Protection )
+"May the blessing of my god protect thee" x3
+( White strip )
+Level 4
+-
+Level 5
+Awe 1/Life (m) (20') ( Verbal )( Command )
+"I command thee awed" x3
+Level 6
+Protection from Magic 2/Refresh (m) (Touch) ( Enchantment )( Protection )
+"I enchant thee with protection from magic" x3
+( White strip )
+Archetype chosen: Inquisitor ( Archetype )( Neutral )
+Sacred Blades 1/Life (Self) (ex) ( Enchantment )( Sorcery )
+"I sanctify these weapons to smite the wicked" x2
+( White strip and Red strip )

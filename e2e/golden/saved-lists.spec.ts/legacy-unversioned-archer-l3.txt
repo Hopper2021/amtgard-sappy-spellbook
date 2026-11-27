@@ -1,0 +1,30 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Archer
+Armor: 2pts
+Shields: None
+Weapons: Daggers, Short, Bow
+Level 1
+Reload (Self) ( Verbal )( Sorcery )
+"I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload." x3
+Destruction Arrow ( Specialty Arrow )( Sorcery )
+"Destruction Arrow"
+( Arrow with red head cover labeled 'Destruction' )
+Poison Arrow ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )
+Level 2
+Mend (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+Level 3
+Destruction Arrow ( Specialty Arrow )( Sorcery )
+"Destruction Arrow"
+( Arrow with red head cover labeled 'Destruction' )
+Poison Arrow ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )

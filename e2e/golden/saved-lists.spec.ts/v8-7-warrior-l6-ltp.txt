@@ -1,0 +1,39 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Insult 1/Life (m) (Ambulant) (20') ( Verbal )( Command )
+"I command thy attention" x3
+Level 1
+Harden 1/Life (ex) (Self) ( Enchantment )( Protection )
+"I enchant thee with Harden" x3
+( White strip )
+Level 2
+Scavenge Unlimited (ex) (Self) ( Verbal )( Sorcery )
+"Scavenge"
+Level 3
+-
+Level 4
+Insult 1/Life (m) (Ambulant) (20') ( Verbal )( Command )
+"I command thy attention" x3
+Level 5
+Shake It Off 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Spirit )
+"I shall overcome"
+Level 6
+-
+Archetype chosen: Juggernaut ( Archetype )( Neutral )
+Greater Harden 1/Life (Self) (ex) ( Enchantment )( Protection )
+"I enchant thee with Greater Harden" x3
+( White strip )
+Phoenix Tears 3/Refresh (Self) (ex) (Swift) ( Enchantment )( Spirit )
+"May the tears of the phoenix wash over thee"
+( Two white strips )
+Imbue Armor 1/ ( T ) ( Trait )

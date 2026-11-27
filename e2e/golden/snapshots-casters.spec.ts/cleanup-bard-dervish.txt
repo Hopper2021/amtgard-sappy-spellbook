@@ -1,0 +1,51 @@
+Kept (40): Confidence, Equipment: Weapon, Short, Insult, Release, Shove, Song of Determination, Empower, Equipment: Armor, 1 Point, Greater Release, Innate, Mend, Song of Battle, Song of Visit, Awe, Battlefield Triage, Break Concentration, Extension, Equipment: Shield, Small, Song of Freedom, Amplification, Equipment: Weapon, Long, Restoration, Sleight of Mind, Song of Deflection, Song of Power, Suppress Aura, Swift, Terror, Agoraphobia, Ambulant, Discordia, Equipment: Shield, Medium, Heart of the Swarm, Lost, Song of Survival, Dervish, Equipment: Armor, 1 Point, Silver Tongue, Song of Interference, Stun
+
+Level 1 (0) available: 0
+  Confidence x1 | cost 1
+  Equipment: Weapon, Short x1 | cost 4
+  Experienced | cost 2
+  Insult x1 | cost 1
+  Release x1 | cost 1
+  Shove x1 | cost 1
+  Song of Determination x1 | cost 1
+Level 2 (0) available: 0
+  Empower x1 | cost 1
+  Equipment: Armor, 1 Point x1 | cost 6
+  Greater Release x1 | cost 1
+  Innate x1 | cost 1
+  Mend x1 | cost 1
+  Song of Battle x1 | cost 1
+  Song of Visit x1 | cost 1
+Level 3 (0) available: 0
+  Awe x1 | cost 1
+  Battlefield Triage x1 | cost 1
+  Break Concentration x1 | cost 1
+  Extension x1 | cost 1
+  Equipment: Shield, Small x1 | cost 4
+  Song of Freedom x1 | cost 1
+Level 4 (0) available: 0
+  Amplification x1 | cost 1
+  Equipment: Weapon, Long x1 | cost 6
+  Restoration x1 | cost 1
+  Sleight of Mind x1 | cost 1
+  Song of Deflection x1 | cost 1
+  Song of Power x1 | cost 1
+  Suppress Aura x1 | cost 1
+  Swift x1 | cost 1
+  Terror x1 | cost 1
+Level 5 (0) available: 0
+  Agoraphobia x1 | cost 1
+  Ambulant x1 | cost 1
+  Discordia x1 | cost 1
+  Equipment: Shield, Medium x1 | cost 6
+  Heart of the Swarm x1 | cost 1
+  Lost x1 | cost 1
+  Song of Survival x1 | cost 1
+Level 6 (0) available: 0
+  Combat Caster | cost 2
+  Dervish x1 | cost 2
+  Equipment: Armor, 1 Point x1 | cost 4
+  Legend | cost 1
+  Silver Tongue x1 | cost 1
+  Song of Interference x1 | cost 1
+  Stun x1 | cost 1

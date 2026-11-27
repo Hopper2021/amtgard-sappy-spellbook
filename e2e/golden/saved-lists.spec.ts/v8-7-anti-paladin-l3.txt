@@ -1,0 +1,23 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T ) ( Trait )
+Immune to Flame ( T ) ( Trait )
+Level 2
+Poison 1/Life Charge x3 (ex) (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+Steal Life Essence 1/Life Charge x5 (m) (Touch) ( Verbal )( Death )
+"Steal life"

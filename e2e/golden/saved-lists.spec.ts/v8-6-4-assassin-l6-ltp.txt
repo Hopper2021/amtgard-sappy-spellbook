@@ -1,0 +1,34 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Assassin
+Armor: No armor due to Spy
+Shields: None
+Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
+Level 1
+Trickery ( T ) ( Trait )
+Assassinate Unlimited (ex) (Ambulant) (50') ( Verbal )( Death )
+"Assassinate"
+Shadow Step 2/Life Charge x3 (ex) (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 2
+Spell chosen: Poison Arrow 2/Arrows Unlimited (ex) ( Specialty Arrow )( Death )
+"Poison Arrow"
+( Arrow with green head cover labeled 'Poison' )
+Level 3
+Blink 2/Life Charge x3 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
+"I vanish from sight"
+Level 4
+Hold Person 1/Life (m) (20') ( Verbal )( Command )
+"I command thee to stop" x3
+Level 5
+Teleport 2/Life (ex) (Self) ( Verbal )( Sorcery )
+"I travel through the aether" x5
+Level 6
+Coup de Grace 1/Life (m) (20') ( Verbal )( Death )
+"Death shall come for thee" x3
+Archetype chosen: Spy ( Archetype )( Neutral )

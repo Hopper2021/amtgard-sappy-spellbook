@@ -1,0 +1,21 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Warrior
+Armor: 6pts
+Shields: Large
+Weapons: All Melee, Javelins
+Level 1
+Harden (Other) ( Enchantment )( Protection )
+"I enchant thee with Harden" x3
+( White strip )
+Level 2
+Scavenge (Self) ( Verbal )( Sorcery )
+"Scavenge"
+Level 3
+True Grit (Self) ( Verbal )( Spirit )
+"The wicked flee when I pursue"

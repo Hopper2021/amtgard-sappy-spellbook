@@ -1,0 +1,212 @@
+{
+ "lookThePartSpells": [
+  {
+   "name": "Awe",
+   "id": 20,
+   "frequency": {
+    "amount": 1,
+    "per": "Life",
+    "charge": null
+   },
+   "trait": false,
+   "extraordinary": false,
+   "magical": true,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": null
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Immune to Command",
+       "id": 182,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Immune to Death",
+       "id": 185,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Greater Heal",
+       "id": 70,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x3"
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Extend Immunities",
+       "id": 57,
+       "frequency": {
+        "amount": 1,
+        "per": "Refresh",
+        "charge": "Charge x5"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Greater Resurrect",
+       "id": 72,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Awe",
+       "id": 20,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Protection from Magic",
+       "id": 195,
+       "frequency": {
+        "amount": 2,
+        "per": "Refresh",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ],
+     "optionalPickOne": [
+      {
+       "name": "Guardian",
+       "id": 73,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Inquisitor",
+       "id": 87,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Barbarian
+Armor: None due to Berserker
+Shields: Medium
+Weapons: All Melee, Javelins, Rocks
+Level 1
+Berserk (Self) ( Enchantment )( Sorcery )
+( Red strip )
+Immune to Command ( Trait )
+Immune to Subdual ( Trait )
+Level 2
+Rage (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 3
+Adrenaline (Self) ( Verbal )( Spirit )
+Level 4
+Rage (Self) ( Verbal )( Sorcery )
+"I am filled with rage!"
+Level 5
+Brutal Strike (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 6
+-
+Archetype chosen: Berserker ( Archetype )( Neutral )
+Momentum (Ambulant) (ex) ( Verbal )( Sorcery )
+"Momentum"

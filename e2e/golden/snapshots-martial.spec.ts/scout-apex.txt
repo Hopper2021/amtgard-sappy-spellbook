@@ -1,0 +1,65 @@
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+Level 5 Abilities
+  Evolution [restricted]
+Level 6 Abilities
+  Adaptive Protection
+  Optional, Pick one:
+    ( ) Hunter
+    (x) Apex
+  Mend
+  Sleight of Mind
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: Small
+Weapons: Dagger, Short, Long, Heavy Thrown, Bow
+Look the part:
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant) (20') ( Verbal )( Sorcery )
+"Tracking" x3
+Level 2
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Release 1/Life Charge x3 (ex) (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex) (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+Shadow Step 1/Life (ex) (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 4
+-
+-
+Level 5
+-
+Level 6
+Adaptive Protection 1/Life (ex) (Self) ( Enchantment )( Protection )
+"I enchant thee with this protection" x3
+( White strip )
+Archetype chosen: Apex ( Archetype )( Neutral )
+Mend 1/Life (Touch) (ex) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+Sleight of Mind 1/Life (Self) (ex) ( Enchantment )( Sorcery )
+"May thy power remain" x3
+( Yellow strip )

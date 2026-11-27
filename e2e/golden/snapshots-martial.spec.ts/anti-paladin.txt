@@ -1,0 +1,407 @@
+=== Anti-Paladin, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+
+=== Anti-Paladin, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+
+=== Anti-Paladin, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+
+=== Anti-Paladin, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+
+=== Anti-Paladin, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+
+=== Anti-Paladin, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+
+=== Anti-Paladin, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+Level 4 Abilities
+  Brutal Strike
+
+=== Anti-Paladin, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+Level 4 Abilities
+  Brutal Strike
+
+=== Anti-Paladin, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant)
+Level 5
+Terror 1/Life (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+Level 4 Abilities
+  Brutal Strike
+Level 5 Abilities
+  Terror
+
+=== Anti-Paladin, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant)
+Level 5
+Terror 1/Life (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+Level 4 Abilities
+  Brutal Strike
+Level 5 Abilities
+  Terror
+
+=== Anti-Paladin, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant)
+Level 5
+Terror 1/Life (m)
+Level 6
+Flame Blade 2/Refresh (ex)
+Optional, Pick one in edit mode
+Infernal
+Corruptor
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+Level 4 Abilities
+  Brutal Strike
+Level 5 Abilities
+  Terror
+Level 6 Abilities
+  Flame Blade
+  Optional, Pick one:
+    ( ) Infernal
+    ( ) Corruptor
+
+=== Anti-Paladin, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Terror 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Flame ( T )
+Level 2
+Poison 1/Life Charge x3 (ex)
+Level 3
+Steal Life Essence 1/Life Charge x5 (m)
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant)
+Level 5
+Terror 1/Life (m)
+Level 6
+Flame Blade 2/Refresh (ex)
+Optional, Pick one in edit mode
+Infernal
+Corruptor
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Flame
+Level 2 Abilities
+  Poison
+Level 3 Abilities
+  Steal Life Essence
+Level 4 Abilities
+  Brutal Strike
+Level 5 Abilities
+  Terror
+Level 6 Abilities
+  Flame Blade
+  Optional, Pick one:
+    ( ) Infernal
+    ( ) Corruptor

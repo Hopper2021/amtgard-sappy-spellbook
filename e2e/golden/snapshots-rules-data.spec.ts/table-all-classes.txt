@@ -1,0 +1,14 @@
+[
+ "Bard",
+ "Druid",
+ "Healer",
+ "Wizard",
+ "Anti-Paladin",
+ "Archer",
+ "Assassin",
+ "Barbarian",
+ "Monk",
+ "Paladin",
+ "Scout",
+ "Warrior"
+]

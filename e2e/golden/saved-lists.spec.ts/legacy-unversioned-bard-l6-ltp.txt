@@ -1,0 +1,51 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Bard
+Points Remaining...
+L3: 1,L4: 2,L5: 3,L6: 3,
+**** Spells ****
+Level 1
+2x Release 4/Life (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
+1x Confidence 2/Refresh Charge x5 (Other) ( Verbal )( Sorcery )
+"My power grants thee confidence"
+1x Equipment: Weapon, Short ( Neutral )
+1x Insult 2/Life (20') ( Verbal )( Command )
+"I command thy attention" x3
+1x Shove 2/Life (20') ( Verbal )( Sorcery )
+"My power shoves thee" x3
+Level 2
+1x Empower 4/Refresh (Other) ( Verbal )( Sorcery )
+"I empower thee"
+1x Innate 1/Refresh ( Meta-Magic )( Neutral )
+"Innate"
+1x Song of Visit Unlimited (Self) ( Enchantment )( Protection )
+"I sing to entertain friend and foe" x3
+Level 3
+1x Break Concentration 2/Life (20') ( Verbal )( Command )
+"I command thee suppressed"
+1x Song of Freedom Unlimited (Self) ( Enchantment )( Protection )
+"I sing of my unquenchable wanderlust"
+Level 4
+1x Restoration 2/Refresh (Other) ( Verbal )( Sorcery )
+"I restore thee to thy full potency"
+1x Song of Power Unlimited (Self) ( Enchantment )( Protection )
+"I sing to inspire my comrades-in-arms"
+1x Terror 2/Refresh (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 5
+1x Discordia 1/Refresh (Self) ( Enchantment )( Command )
+"My discordant melodies shall stymie my foes" x3
+( Five red strips )
+1x Lost 2/Life (20') ( Verbal )( Command )
+"I command thee to be lost" x3
+Level 6
+1x Dervish ( Archetype )( Neutral )
+1x Silver Tongue 1/Refresh (Touch) ( Enchantment )( Sorcery )
+"My power quickens thine" x3
+( Yellow strip )

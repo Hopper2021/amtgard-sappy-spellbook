@@ -1,0 +1,17 @@
+This list is out of date with the current rulebook versions and cannot be edited.
+To have an up to date list, create a new one!
+Overview
+show type/school
+show incantation
+show strips/materials
+show range
+Class: Wizard
+Points Remaining...
+L1: 5,L2: 5,L3: 5,L4: 5,L5: 5,L6: 5,
+**** Spells ****
+Level 1
+Level 2
+Level 3
+Level 4
+Level 5
+Level 6

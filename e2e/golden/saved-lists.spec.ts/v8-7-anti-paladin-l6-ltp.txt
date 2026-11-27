@@ -1,0 +1,36 @@
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Anti-Paladin
+Armor: 4pts
+Shields: Large
+Weapons: No Javelins or Great Weapons due to Corruptor
+Look the part:
+Terror 1/Life Charge x10 (m) (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 1
+Immune to Command ( T ) ( Trait )
+Immune to Flame ( T ) ( Trait )
+Level 2
+Poison 1/Life Charge x3 (ex) (Self) ( Enchantment )( Death )
+"I coat these weapons with a deadly poison" x2
+( Red strip )
+Level 3
+Steal Life Essence 1/Life Charge x5 (m) (Touch) ( Verbal )( Death )
+"Steal life"
+Level 4
+Brutal Strike 1/Life Charge x10 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
+"And stay down!"
+Level 5
+Terror 1/Life Charge x10 (m) (20') ( Verbal )( Death )
+"Death makes thee terrified" x3
+Level 6
+-
+Archetype chosen: Corruptor ( Archetype )( Neutral )
+Void Touched 2/Refresh (Self) (m) ( Enchantment )( Sorcery )
+"Embrace the old ones and surrender thyself" x3
+( Red strip and white strip )

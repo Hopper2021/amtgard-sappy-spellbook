@@ -1,0 +1,227 @@
+{
+ "lookThePartSpells": [
+  {
+   "name": "Rage",
+   "id": 116,
+   "frequency": {
+    "amount": 1,
+    "per": "Refresh",
+    "charge": "Charge x10"
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": true,
+   "restricted": false,
+   "chosen": null
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Berserk",
+       "id": 192,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Immune to Command",
+       "id": 182,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Immune to Subdual",
+       "id": 184,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Rage",
+       "id": 116,
+       "frequency": {
+        "amount": 1,
+        "per": "Refresh",
+        "charge": "Charge x10"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": true,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Adrenaline",
+       "id": 4,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Rage",
+       "id": 116,
+       "frequency": {
+        "amount": 1,
+        "per": "Refresh",
+        "charge": "Charge x10"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": true,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Brutal Strike",
+       "id": 32,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x3"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": true,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Blood and Thunder",
+       "id": 30,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": "Unlimited"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ],
+     "optionalPickOne": [
+      {
+       "name": "Raider",
+       "id": 117,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Berserker",
+       "id": 22,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

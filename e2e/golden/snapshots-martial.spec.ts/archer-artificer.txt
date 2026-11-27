@@ -1,0 +1,70 @@
+--- edit
+Level 1 Abilities
+  Reload
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 2 Abilities
+  Mend
+Level 3 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 4 Abilities
+  Suppression Arrow [restricted]
+Level 5 Abilities
+  Pick two of three:
+    ( ) Destruction Arrow
+    ( ) Pinning Arrow
+    ( ) Poison Arrow
+Level 6 Abilities
+  Phase Arrow [restricted]
+  Optional, Pick one:
+    ( ) Sniper
+    (x) Artificer
+  Greater Mend
+  Pinning Arrow
+  Phase Arrow
+  Suppression Arrow
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Archer
+Armor: 2pts
+Shields: Small shield due to Artificer
+Weapons: Daggers, Short, Bow
+Look the part:
+Pinning Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Pinning Arrow"
+Level 1
+Reload 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Sorcery )
+"I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload." x3
+-
+Level 2
+Mend 2/Life Charge x3 (ex) (Touch) ( Verbal )( Sorcery )
+"I make this item whole again" x5
+Level 3
+-
+Level 4
+Level 5
+-
+Level 6
+Archetype chosen: Artificer ( Archetype )( Neutral )
+Greater Mend 2/Refresh Charge x10 (ex) ( Verbal )( Sorcery )
+"Return this <object name> to its former glory" x5
+Pinning Arrow 3/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Pinning Arrow"
+( Arrow with yellow head cover labeled 'Pinning' )
+Phase Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Phase Arrow"
+( Arrow with gray cover labeled 'Phase' )
+Suppression Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+"Suppression Arrow"
+( Arrow with purple head cover labeled 'Suppression' )

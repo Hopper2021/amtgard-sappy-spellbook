@@ -1,0 +1,407 @@
+=== Paladin, level 1, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+
+=== Paladin, level 1, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+
+=== Paladin, level 2, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+
+=== Paladin, level 2, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+
+=== Paladin, level 3, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+
+=== Paladin, level 3, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+
+=== Paladin, level 4, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+Level 4
+Greater Resurrect 1/Life (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+Level 4 Abilities
+  Greater Resurrect
+
+=== Paladin, level 4, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+Level 4
+Greater Resurrect 1/Life (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+Level 4 Abilities
+  Greater Resurrect
+
+=== Paladin, level 5, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+Level 4
+Greater Resurrect 1/Life (m)
+Level 5
+Awe 1/Life (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+Level 4 Abilities
+  Greater Resurrect
+Level 5 Abilities
+  Awe
+
+=== Paladin, level 5, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+Level 4
+Greater Resurrect 1/Life (m)
+Level 5
+Awe 1/Life (m)
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+Level 4 Abilities
+  Greater Resurrect
+Level 5 Abilities
+  Awe
+
+=== Paladin, level 6, Look The Part off
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+-
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+Level 4
+Greater Resurrect 1/Life (m)
+Level 5
+Awe 1/Life (m)
+Level 6
+Protection from Magic 2/Refresh (m)
+Optional, Pick one in edit mode
+Guardian
+Inquisitor
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+Level 4 Abilities
+  Greater Resurrect
+Level 5 Abilities
+  Awe
+Level 6 Abilities
+  Protection from Magic
+  Optional, Pick one:
+    ( ) Guardian
+    ( ) Inquisitor
+
+=== Paladin, level 6, Look The Part on
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Paladin
+Armor: 4pts
+Shields: Large
+Weapons: All Melee, Javelins
+Look the part:
+Awe 1/Life (m)
+Level 1
+Immune to Command ( T )
+Immune to Death ( T )
+Level 2
+Greater Heal 1/Life Charge x3 (m)
+Level 3
+Extend Immunities 1/Refresh Charge x5 (ex)
+Level 4
+Greater Resurrect 1/Life (m)
+Level 5
+Awe 1/Life (m)
+Level 6
+Protection from Magic 2/Refresh (m)
+Optional, Pick one in edit mode
+Guardian
+Inquisitor
+--- edit
+Level 1 Abilities
+  Immune to Command
+  Immune to Death
+Level 2 Abilities
+  Greater Heal
+Level 3 Abilities
+  Extend Immunities
+Level 4 Abilities
+  Greater Resurrect
+Level 5 Abilities
+  Awe
+Level 6 Abilities
+  Protection from Magic
+  Optional, Pick one:
+    ( ) Guardian
+    ( ) Inquisitor

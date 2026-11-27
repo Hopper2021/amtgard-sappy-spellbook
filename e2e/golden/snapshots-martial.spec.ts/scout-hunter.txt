@@ -1,0 +1,64 @@
+--- edit
+Level 1 Abilities
+  Tracking
+Level 2 Abilities
+  Heal
+  Release [restricted]
+Level 3 Abilities
+  Dispel Magic
+  Shadow Step
+Level 4 Abilities
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+Level 5 Abilities
+  Evolution [restricted]
+Level 6 Abilities
+  Adaptive Protection
+  Optional, Pick one:
+    (x) Hunter
+  Pick one of two:
+    ( ) Hold Person
+    ( ) Pinning Arrow
+    ( ) Apex
+--- details
+Overview
+V8.7
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Scout
+Armor: 3pts
+Shields: None due to Hunter
+Weapons: May wield Great Weapons and Javelins due to Hunter
+Look the part:
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Level 1
+Tracking 2/Life Charge x3 (ex) (Ambulant) (20') ( Verbal )( Sorcery )
+"Tracking" x3
+Level 2
+Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+-
+Level 3
+Dispel Magic 1/Refresh Charge x5 (ex) (20') ( Verbal )( Sorcery )
+"By my power I dispel that magic" x3
+Shadow Step 1/Life (ex) (Self) ( Verbal )( Sorcery )
+"I step into the shadows"
+Level 4
+Pick one in edit mode:
+Hold Person
+Pinning Arrow
+Level 5
+-
+Level 6
+Adaptive Protection 1/Life (ex) (Self) ( Enchantment )( Protection )
+"I enchant thee with this protection" x3
+( White strip )
+Archetype chosen: Hunter ( Archetype )( Neutral )
+Pick one in edit mode:
+Hold Person
+Pinning Arrow

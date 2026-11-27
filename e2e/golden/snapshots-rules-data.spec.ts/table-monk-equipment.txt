@@ -1,0 +1,6 @@
+{
+ "lookThePart": "Heal 1/Life (ex)",
+ "armor": "1pt",
+ "shields": "None",
+ "weapons": "All Melee, Heavy Thrown"
+}

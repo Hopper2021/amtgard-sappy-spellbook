@@ -1,0 +1,6 @@
+{
+ "lookThePart": "Pick One: Poison (Self) 1/Life Charge x3, Poison Arrow - 1 Arrow / Unlimited (ex)",
+ "armor": "2pts",
+ "shields": "None",
+ "weapons": "Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow"
+}

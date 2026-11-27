@@ -1,0 +1,212 @@
+{
+ "lookThePartSpells": [
+  {
+   "name": "Heal",
+   "id": 75,
+   "frequency": {
+    "amount": 1,
+    "per": "Life",
+    "charge": null
+   },
+   "trait": false,
+   "extraordinary": true,
+   "magical": false,
+   "ambulant": false,
+   "restricted": false,
+   "chosen": null
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Enlightened Soul",
+       "id": 193,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Missile Block",
+       "id": 194,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Banish",
+       "id": 13,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x5"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Sanctuary",
+       "id": 128,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x5"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": true,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Heal",
+       "id": 75,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x3"
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Resurrect",
+       "id": 127,
+       "frequency": {
+        "amount": 1,
+        "per": "Refresh",
+        "charge": "Charge x5"
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": true,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 6,
+   "spells": [
+    {
+     "base": [
+      {
+       "name": "Innate",
+       "id": 86,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      }
+     ],
+     "optionalPickOne": [
+      {
+       "name": "Medium",
+       "id": 97,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      },
+      {
+       "name": "Mystic",
+       "id": 102,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": false,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
