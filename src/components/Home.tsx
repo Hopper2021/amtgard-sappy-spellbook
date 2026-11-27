@@ -48,6 +48,8 @@ const App = () => {
         maxLevel: clickedSpellList?.maxLevel || 1,
         lookThePart: clickedSpellList?.lookThePart || false,
         levels: clickedSpellList?.levels || [],
+        // Martial lists keep their Look The Part abilities and the choice made among them.
+        ...(Array.isArray(clickedSpellList?.lookThePartSpells) ? { lookThePartSpells: clickedSpellList.lookThePartSpells } : {}),
       }
     updateLocalStorage(newlyVersionsClickedList)
   }

@@ -6,6 +6,9 @@ import App from './App'
 import reportWebVitals from './reportWebVitals'
 import { HashRouter } from 'react-router-dom'
 import 'bootstrap/dist/css/bootstrap.min.css'
+import { repairSavedLists } from './savedLists.ts'
+
+repairSavedLists()
 
 const root = ReactDOM.createRoot(document.getElementById('root'))
 root.render(

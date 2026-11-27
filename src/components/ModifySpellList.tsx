@@ -12,6 +12,8 @@ import {
 	MARTIAL_CLASSES,
 } from '../appConstants'
 import Alert from 'react-bootstrap/Alert'
+import { adjustedSpellsFor } from '../casterRules.ts'
+import { computePoints } from '../points.js'
 import { IoIosWarning } from 'react-icons/io'
 
 interface SpellLevel {
@@ -134,8 +136,12 @@ const ModifySpellList = () => {
 	}
 
 	const updateLocalStorage = () => {
+		// A caster's points depend on Look The Part and on what the list holds, so they are worked out again here.
+		const listToSave = isCasterClass
+			? computePoints(modifiedSpellList, adjustedSpellsFor(modifiedSpellList.class, modifiedSpellList) || []).list
+			: modifiedSpellList
 		const updatedAllSpellLists = allSpellLists.map((list: SpellList) =>
-			list.id === modifiedSpellList.id ? modifiedSpellList : list
+			list.id === modifiedSpellList.id ? listToSave : list
 		)
 		localStorage.setItem('allSpellLists', JSON.stringify(updatedAllSpellLists))
 		navigate('/')

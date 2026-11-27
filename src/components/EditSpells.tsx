@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react'
-import { Container, Row, Accordion, Button, CardHeader, Modal } from 'react-bootstrap'
-import { ALL_SPELLS, BARD_SPELLS, HEALER_SPELLS, WIZARD_SPELLS, DRUID_SPELLS, CURRENT_AMTGARD_VERSION } from '../appConstants'
+import { Alert, Container, Row, Accordion, Button, CardHeader, Modal } from 'react-bootstrap'
+import { ALL_SPELLS, DRUID_SPELLS, CURRENT_AMTGARD_VERSION } from '../appConstants'
+import { adjustedSpellsFor } from '../casterRules.ts'
+import { computePoints } from '../points.js'
 import { useNavigate, useParams } from 'react-router-dom'
 import { Toast, ToastContainer } from 'react-bootstrap'
 import AlertTip from './AlertTip.tsx'
@@ -81,10 +83,8 @@ const EditSpells = () => {
   const [longPressTimeout, setLongPressTimeout] = useState<NodeJS.Timeout | null>(null)
   const [selectedSpell, setSelectedSpell] = useState<SelectedSpellType>(null)
   const [addOrRemoveSpells, setAddOrRemoveSpells] = useState('Add')
-  const [cannotAffordSpell, setCannotAffordSpell] = useState(false)
-  const [spellMaxReached, setSpellMaxReached] = useState(false)
+  const [toastMessage, setToastMessage] = useState('')
   const [showToast, setShowToast] = useState(false)
-  const [showExperiencedToast, setShowExperiencedToast] = useState(false)
   const [showDisabledToast, setShowDisabledSpellToast] = useState(false)
   const [openModal, setOpenModal] = useState(false)
   const [openExperiencedModal, setOpenExperiencedModal] = useState(false)
@@ -108,232 +108,7 @@ const EditSpells = () => {
       return expSpell && spell.id === expSpell.id
     })
 
-  // Healer Archetype list adjustments
-  const getAdjustedHealerSpells = (baseHealerSpells, spellList) => {
-    const priestArchetype = ALL_SPELLS.find(spell => spell.name === 'Priest')
-    const warderArchetype = ALL_SPELLS.find(spell => spell.name === 'Warder')
-    const necromancerArchetype = ALL_SPELLS.find(spell => spell.name === 'Necromancer')
-    const healSpell = ALL_SPELLS.find(spell => spell.name === 'Heal')
-    const priestPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === priestArchetype?.id)
-    )
-    const warderPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === warderArchetype?.id)
-    )
-    const necromancerPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === necromancerArchetype?.id)
-    )
-
-    // Collect all restricted schools based on present archetypes
-    let restrictedSchools: string[] = []
-    if (warderPresent) restrictedSchools.push('Death', 'Command', 'Subdual')
-    if (necromancerPresent) restrictedSchools.push('Protection')
-
-    // Always apply restrictions if any archetype is present
-    return baseHealerSpells.map(level => ({
-      ...level,
-      spells: level.spells.map(spell => {
-        const allSpell = ALL_SPELLS.find(s => s.id === spell.id)
-        let restricted = false
-        if (
-          allSpell &&
-          allSpell.school &&
-          restrictedSchools.includes(allSpell.school)
-        ) {
-          restricted = true
-        }
-        if (spell.id === healSpell?.id && priestPresent) {
-          return { ...spell, cost: 0, restricted }
-        }
-        return { ...spell, restricted }
-      }),
-    }))
-  }
-
-  // Wizard Archetype list adjustments
-  const getAdjustedWizardSpells = (baseWizardSpells, spellList) => {
-    const evokerArchetype = ALL_SPELLS.find(spell => spell.name === 'Evoker')
-    const evokerPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === evokerArchetype?.id)
-    )
-    const warlockArchetype = ALL_SPELLS.find(spell => spell.name === 'Warlock')
-    const warlockPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === warlockArchetype?.id)
-    )
-    const battleMadeArchetype = ALL_SPELLS.find(spell => spell.name === 'Battlemage')
-    const battleMagePresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === battleMadeArchetype?.id)
-    )
-
-    // Collect all restricted schools based on present archetypes
-    let restrictedTypes: string[] = []
-    let restrictedRanges: string[] = []
-    let restrictedSchools: string[] = []
-    if (evokerPresent) restrictedTypes.push('Verbal')
-    if (evokerPresent) restrictedRanges.push("20'", "50'")
-    if (warlockPresent) restrictedSchools.push('Spirit', 'Sorcery', 'Command')
-    if (battleMagePresent) restrictedTypes.push('Enchantment', 'Magic Ball')
-
-    // Always apply restrictions if any archetype is present
-    return baseWizardSpells.map(level => ({
-      ...level,
-      spells: level.spells.map(spell => {
-        const allSpell = ALL_SPELLS.find(s => s.id === spell.id)
-        let restricted = false
-
-        // Battle Mage: restrict Enchantments and Magic Balls
-        if (
-          battleMagePresent &&
-          allSpell &&
-          allSpell.type !== null &&
-          ['Enchantment', 'Magic Ball'].includes(allSpell.type)
-        ) {
-          restricted = true
-        }
-
-        // Evoker: restrict Verbals with range 20' or 50'
-        if (
-          evokerPresent &&
-          allSpell &&
-          allSpell.type === 'Verbal' &&
-          (allSpell.range === "20'" || allSpell.range === "50'")
-        ) {
-          restricted = true
-        }
-
-        // Warlock: restrict Verbals in Spirit, Sorcery, or Command schools
-        if (
-          warlockPresent &&
-          allSpell &&
-          allSpell.type === 'Verbal' &&
-          allSpell.school !== null &&
-          ['Spirit', 'Sorcery', 'Command'].includes(allSpell.school)
-        ) {
-          restricted = true
-        }
-
-        return { ...spell, restricted }
-      }),
-    }))
-  }
-
-  // Druid Archetype list adjustments
-  const getAdjustedDruidSpells = (baseDruidSpells, spellList) => {
-    const summonerArchetype = ALL_SPELLS.find(spell => spell.name === 'Summoner')
-    const summonerPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === summonerArchetype?.id)
-    )
-    const rangerArchetype = ALL_SPELLS.find(spell => spell.name === 'Ranger')
-    const rangerPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === rangerArchetype?.id)
-    )
-
-    // Collect all restricted schools based on present archetypes
-    let restrictedTypes: string[] = []
-    let restrictedRanges: string[] = []
-    if (summonerArchetype) restrictedTypes.push('Verbal')
-    if (summonerArchetype) restrictedRanges.push("20'", "50'")
-
-    // Always apply restrictions if any archetype is present
-    return baseDruidSpells.map(level => ({
-      ...level,
-      spells: level.spells.map(spell => {
-        const allSpell = ALL_SPELLS.find(s => s.id === spell.id)
-        const spellInDruidList = baseDruidSpells.find(level => level.spells.some(s => s.id === spell.id))
-        let restricted = false
-        let cost = allSpell && typeof allSpell.cost === 'number' ? allSpell.cost : 0
-
-        // Summoner: restrict Verbals that are not Touch or Self
-        if (
-          summonerPresent &&
-          allSpell &&
-          allSpell.type === 'Verbal' &&
-          (allSpell.range === "20'" || allSpell.range === "50'")
-        ) {
-          restricted = true
-        }
-
-        // Summoner: Restricts Equipment beyond level 2
-        if (
-          summonerPresent &&
-          allSpell &&
-          allSpell.name.includes('Equipment:') &&
-          spellInDruidList.level > 2
-        ) {
-          restricted = true
-        }
-
-        // Ranger: May use bows. Cost of equipment is 0. Enchantment costs are doubled.
-        if (
-          rangerPresent &&
-          allSpell &&
-          allSpell.name.includes('Equipment:')
-        ) {
-          return { ...spell, cost: 0, restricted }
-        }
-
-        if (
-          rangerPresent &&
-          allSpell &&
-          allSpell.school &&
-          allSpell.type === 'Enchantment'
-        ) {
-          cost = spell?.cost * 2
-          return { ...spell, cost, restricted }
-        }
-
-        return { ...spell, restricted }
-      }),
-    }))
-  }
-
-  // Bard Archetype list adjustments
-  const getAdjustedBardSpells = (baseBardSpells, spellList) => {
-    const dervishArcheType = ALL_SPELLS.find(spell => spell.name === 'Dervish')
-    const dervishPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === dervishArcheType?.id)
-    )
-    const legendArcheType = ALL_SPELLS.find(spell => spell.name === 'Legend')
-    const legendPresent = spellList?.levels.some(level =>
-      level.spells.some(spell => spell.id === legendArcheType?.id)
-    )
-
-    return baseBardSpells.map(level => ({
-      ...level,
-      spells: level.spells.map(spell => {
-        const allSpell = ALL_SPELLS.find(s => s.id === spell.id)
-        let restricted = false
-        let cost = allSpell && typeof allSpell.cost === 'number' ? allSpell.cost : 0
-
-        // Dervish: doubles equipment costs
-        if (
-          dervishPresent &&
-          allSpell &&
-          allSpell.name.includes('Equipment:')
-        ) {
-          cost = spell?.cost * 2
-          return { ...spell, cost, restricted }
-        }
-
-        // Legend: restricts swift
-        if (
-          legendPresent &&
-          allSpell &&
-          allSpell.name === 'Swift'
-        ) {
-          restricted = true
-        }
-
-        return { ...spell, restricted }
-      }),
-    }))
-  }
-
-  const spellsByClass =
-    (spellListToEdit?.class === 'Bard' && getAdjustedBardSpells(BARD_SPELLS.levels, spellListToEdit)) ||
-    (spellListToEdit?.class === 'Healer' && getAdjustedHealerSpells(HEALER_SPELLS.levels, spellListToEdit)) ||
-    (spellListToEdit?.class === 'Wizard' && getAdjustedWizardSpells(WIZARD_SPELLS.levels, spellListToEdit)) ||
-    (spellListToEdit?.class === 'Druid' && getAdjustedDruidSpells(DRUID_SPELLS.levels, spellListToEdit))
+  const spellsByClass = adjustedSpellsFor(modifiedSpellList.class, modifiedSpellList)
 
   const isSpellTaken = (spellList: SpellList, spellId: number): boolean =>
     spellList.levels.some(level =>
@@ -411,187 +186,76 @@ const EditSpells = () => {
 
   const modifiedSpellListVerbals = getAllVerbals(modifiedSpellList)
 
-  const autoRemoveAndRefundSpell = (spellId: number, spellList: SpellList) => {
-    const spellLevel = findSpellLevel(spellId)
-    if (!spellLevel) return spellList
+  // ---- Changing the list ----
+  // Points are never adjusted by hand. After every change the remaining points
+  // of each level are worked out again from what the list holds (src/points.js).
 
-    const spellData = getSpellData(spellLevel, spellId)
-    let spellCost = spellData?.cost ?? 0
+  const NOT_AFFORDABLE = 'You cannot afford this spell at this level.'
+  const MAX_REACHED = 'Maximum spell purchase amount reached.'
+  const NO_EXPERIENCED_TARGET = 'No valid spells to apply Experienced to.'
+  const EXPERIENCED_ID = ALL_SPELLS.find(s => s.name === 'Experienced')?.id ?? 56
 
-    const currentLevelObj = spellList.levels.find(level => level.level === spellLevel.level)
-    if (!currentLevelObj) return spellList
+  const notify = (message: string) => {
+    setToastMessage(message)
+    setShowToast(true)
+  }
 
-    const spellExists = currentLevelObj.spells.find((spell: Spell) => spell.id === spellId)
-    if (!spellExists) return spellList
+  const priceTable = (list: SpellList) => adjustedSpellsFor(list.class, list) || []
 
-    let rolledDownMap = getRolledDownMap(spellExists)
-    const maxLevel = spellList.maxLevel
-    const lookThePart = spellList.lookThePart
-    const eligibleLevels = getEligibleLevels(spellList, spellLevel)
-    const refundedLevels = refundPointsToLevels(
-      eligibleLevels,
-      { ...rolledDownMap },
-      spellLevel,
-      spellCost,
-      lookThePart,
-      maxLevel
-    )
-    const newLevels = spellList.levels.map(level => {
-      const refunded = refundedLevels.find(l => l.level === level.level)
-      return refunded ? refunded : level
-    })
-    const newSpellLevels = updateSpellPurchasesAfterRemoval(
-      newLevels,
-      spellLevel,
-      spellExists,
-      spellId,
-      { ...(spellExists?.rolledDown || {}) }
-    )
+  const priceOf = (table, spellId: number): number => {
+    for (const level of table) {
+      const match = level.spells.find(spell => spell.id === spellId)
+      if (match) return typeof match.cost === 'number' ? match.cost : 0
+    }
+    return 0
+  }
+
+  /** Drops every spell that the list's archetypes forbid. */
+  const withoutRestricted = (list: SpellList): SpellList => {
+    const restricted = new Set<number>()
+    priceTable(list).forEach(level => level.spells.forEach(spell => {
+      if (spell.restricted) restricted.add(spell.id)
+    }))
+    if (!list.levels.some(level => level.spells.some(spell => restricted.has(spell.id)))) return list
     return {
-      ...spellList,
-      levels: newSpellLevels,
+      ...list,
+      levels: list.levels.map(level => ({ ...level, spells: level.spells.filter(spell => !restricted.has(spell.id)) })),
     }
   }
 
-  const checkIfArchetypeIsPresent = (archetypeId: number) => {
-    const archetypePresent = modifiedSpellList.levels.some(level =>
-      level.spells.some(spell => spell.id === archetypeId)
-    )
-    return archetypePresent
+  /** The list with forbidden spells dropped and every level's points worked out from what it holds. */
+  const settle = (list: SpellList) => {
+    const cleaned = withoutRestricted(list)
+    return computePoints(cleaned, priceTable(cleaned))
   }
 
+  // How many points of spells the list holds beyond what it can pay for. 0 for a legal list.
+  const overBy = computePoints(modifiedSpellList, priceTable(modifiedSpellList)).shortfall
+
+  /** Names of held spells that cost more in `after` than they did in `before`. */
+  const pricedUp = (before: SpellList, after: SpellList): string[] => {
+    const oldTable = priceTable(before)
+    const newTable = priceTable(after)
+    const names: string[] = []
+    after.levels.forEach(level => level.spells.forEach(spell => {
+      if (priceOf(newTable, spell.id) > priceOf(oldTable, spell.id)) names.push(getSpellName(spell.id) || '')
+    }))
+    return names
+  }
+
+  const commit = (list: SpellList) => {
+    setModifiedSpellList(list)
+    updateLocalStorage(list)
+  }
+
+  // A list saved by an older version can hold wrong point totals, or spells
+  // that one of its archetypes forbids. Opening the editor puts both right.
   useEffect(() => {
-    const warderArchetype = ALL_SPELLS.find(spell => spell.name === 'Warder')
-    const necromancerArchetype = ALL_SPELLS.find(spell => spell.name === 'Necromancer')
-    const summonerArchetype = ALL_SPELLS.find(spell => spell.name === 'Summoner')
-    const legendArchetype = ALL_SPELLS.find(spell => spell.name === 'Legend')
-    const warderPresent = checkIfArchetypeIsPresent(warderArchetype?.id || 0)
-    const necromancerPresent = checkIfArchetypeIsPresent(necromancerArchetype?.id || 0)
-    const summonerPresent = checkIfArchetypeIsPresent(summonerArchetype?.id || 0)
-    const legendPresent = checkIfArchetypeIsPresent(legendArchetype?.id || 0)
-
-    let cleanedSpellList = modifiedSpellList
-    let shouldUpdate = false
-
-    // Healer Archetype spell limitations
-    if (warderPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(s => s.school !== null && ['Death', 'Command', 'Subdual'].includes(s.school))
-        .map(s => s.id)
-
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    if (necromancerPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(s => s.school === 'Protection')
-        .map(s => s.id)
-
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    // Druid Archetype spell limitations
-    if (summonerPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(s => s.type !== null && s.type === 'Verbal' && (s.range === "20'" || s.range === "50'"))
-        .map(s => s.id)
-
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    if (summonerPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(
-          s => s.name !== null &&
-          s.name.includes('Equipment') &&
-          modifiedSpellList.levels.some(level => level.level > 2 && level.spells.some(spell => spell.id === s.id))
-        )
-        .map(s => s.id)
-
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    // Wizard Archetype spell limitations
-    const evokerArchetype = ALL_SPELLS.find(spell => spell.name === 'Evoker')
-    const evokerPresent = modifiedSpellList.levels.some(level =>
-      level.spells.some(spell => spell.id === evokerArchetype?.id)
-    )
-    const warlockArchetype = ALL_SPELLS.find(spell => spell.name === 'Warlock')
-    const warlockPresent = modifiedSpellList.levels.some(level =>
-      level.spells.some(spell => spell.id === warlockArchetype?.id)
-    )
-    const battleMageArchetype = ALL_SPELLS.find(spell => spell.name === 'Battlemage')
-    const battleMagePresent = modifiedSpellList.levels.some(level =>
-      level.spells.some(spell => spell.id === battleMageArchetype?.id)
-    )
-
-    if (battleMagePresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(s => s.type !== null && ['Enchantment', 'Magic Ball'].includes(s.type))
-        .map(spell => spell.id)
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    if (warlockPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(s => s.school !== null && s.type === 'Verbal' && ['Spirit', 'Sorcery', 'Command', 'Protection', 'Neutral', 'Spirit'].includes(s.school))
-        .map(spell => spell.id)
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    if (evokerPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(spell => spell.type === 'Verbal' && (spell.range === "20'" || spell.range === "50'"))
-        .map(spell => spell.id)
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    // Bard Archetype spell limitations
-    if (legendPresent) {
-      const restrictedIds = ALL_SPELLS
-        .filter(s => s.name !== null && s.name === 'Swift')
-        .map(s => s.id)
-
-      restrictedIds.forEach(spellId => {
-        cleanedSpellList = autoRemoveAndRefundSpell(spellId, cleanedSpellList)
-      })
-      shouldUpdate = true
-    }
-
-    if (
-      shouldUpdate &&
-      JSON.stringify(cleanedSpellList) !== JSON.stringify(modifiedSpellList)
-    ) {
-      setModifiedSpellList(cleanedSpellList)
-      const updatedSpellLists = allSpellLists.map((list: SpellList) =>
-        list.id === cleanedSpellList.id ? cleanedSpellList : list
-      )
-      localStorage.setItem('allSpellLists', JSON.stringify(updatedSpellLists))
-    }
-
+    if (!spellListToEdit) return
+    const { list } = settle(modifiedSpellList)
+    if (JSON.stringify(list) !== JSON.stringify(modifiedSpellList)) commit(list)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [modifiedSpellList, allSpellLists])
+  }, [modifiedSpellList])
 
   const getSpellName = (spellId: number) => {
     const spell = ALL_SPELLS.find(spell => spell.id === spellId)
@@ -640,478 +304,125 @@ const EditSpells = () => {
     return spellExists && spellExists.purchased >= spellMax
   }
 
-  const deductPointsForSpell = (spellCost: number, spellLevel, modifiedSpellList) => {
-    let remainingCost = spellCost
-    let rolledDown: { [level: number]: number } = {}
-    const updatedLevels = modifiedSpellList.levels.map(modifiedListLevel => {
-      if (remainingCost > 0 && modifiedListLevel.level === spellLevel.level && modifiedListLevel.points > 0) {
-        const deduct = Math.min(modifiedListLevel.points, remainingCost)
-        remainingCost -= deduct
-        if (deduct > 0) rolledDown[modifiedListLevel.level] = (rolledDown[modifiedListLevel.level] || 0) + deduct
-        return { ...modifiedListLevel, points: modifiedListLevel.points - deduct }
-      }
-      if (remainingCost > 0 && modifiedListLevel.level > spellLevel.level && modifiedListLevel.points > 0) {
-        const deduct = Math.min(modifiedListLevel.points, remainingCost)
-        remainingCost -= deduct
-        if (deduct > 0) rolledDown[modifiedListLevel.level] = (rolledDown[modifiedListLevel.level] || 0) + deduct
-        return { ...modifiedListLevel, points: modifiedListLevel.points - deduct }
-      }
-      return modifiedListLevel
-    })
-    return { updatedLevels, rolledDown, remainingCost }
-  }
-
-  const updateSpellPurchases = (updatedLevels, spellLevel, spellId, rolledDown) => {
-    return updatedLevels.map(level => {
-      if (level.level === spellLevel.level) {
-        let updatedSpells: Spell[]
-        const spellExists = level.spells.find((spell: Spell) => spell.id === spellId)
-        if (spellExists) {
-          const mergedRolledDown = { ...spellExists.rolledDown }
-          for (const key in rolledDown) {
-            mergedRolledDown[key] = (mergedRolledDown[key] || 0) + rolledDown[key]
-          }
-          updatedSpells = level.spells.map((spell: Spell) =>
-            spell.id === spellId
-              ? { ...spell, purchased: spell.purchased + 1, rolledDown: mergedRolledDown, experienced: typeof spell.experienced === 'number' ? spell.experienced : 0 }
-              : { ...spell, experienced: typeof spell.experienced === 'number' ? spell.experienced : 0 }
-          )
-        } else {
-          updatedSpells = [
-            ...level.spells.map((spell: Spell) => ({
-              ...spell,
-              experienced: typeof spell.experienced === 'number' ? spell.experienced : 0,
-            })),
-            {
-              id: spellId,
-              purchased: 1,
-              rolledDown,
-              experienced: 0,
-            }
-          ]
-        }
-        return { ...level, spells: updatedSpells }
-      }
+  const withOneMore = (list: SpellList, levelNumber: number, spellId: number): SpellList => ({
+    ...list,
+    levels: list.levels.map(level => {
+      if (level.level !== levelNumber) return level
+      const held = level.spells.find((spell: Spell) => spell.id === spellId)
       return {
         ...level,
-        spells: level.spells.map((spell: Spell) => ({
-          ...spell,
-          experienced: typeof spell.experienced === 'number' ? spell.experienced : 0,
-        })),
+        spells: held
+          ? level.spells.map((spell: Spell) => (spell.id === spellId ? { ...spell, purchased: spell.purchased + 1 } : spell))
+          : [...level.spells, { id: spellId, purchased: 1, experienced: 0 }],
       }
-    })
-  }
-
-  const addSpellToList = (spellId: number, targetSpellId?: number) => {
-    const experiencedSpellId = ALL_SPELLS.find(s => s.name === "Experienced")?.id
-
-    // --- Experienced logic ---
-    if (spellId === experiencedSpellId && typeof targetSpellId === "number") {
-      // Count how many spells have experienced set to 1
-      let experiencedCount = 0
-      let updatedSpellList = { ...modifiedSpellList }
-      updatedSpellList.levels = updatedSpellList.levels.map(level => ({
-        ...level,
-        spells: level.spells.map(spell => {
-          if (spell.experienced === 1) experiencedCount++
-          return spell
-        })
-      }))
-
-      // Set experienced value on the target spell
-      updatedSpellList.levels = updatedSpellList.levels.map(level => ({
-        ...level,
-        spells: level.spells.map(spell => {
-          if (spell.id === targetSpellId) {
-            return { ...spell, experienced: experiencedCount === 0 ? 1 : 2 }
-          }
-          return spell
-        })
-      }))
-
-      // Deduct points for Experienced from level 1 (or trickle down)
-      const experiencedCost = ALL_SPELLS.find(s => s.name === "Experienced")?.cost ?? 2
-      const level1Obj = updatedSpellList.levels.find(lvl => lvl.level === 1)
-      if (!level1Obj) return
-
-      // Use deductPointsForSpell to get updated levels and rolledDown for Experienced
-      const { updatedLevels, rolledDown, remainingCost } = deductPointsForSpell(
-        experiencedCost,
-        { level: 1 },
-        updatedSpellList
-      )
-
-      if (remainingCost > 0) {
-        setCannotAffordSpell(true)
-        setShowToast(true)
-        setSpellMaxReached(false)
-        return
-      }
-
-      // Add or increment Experienced in level 1, using updatedLevels as the base
-      const level1Idx = updatedLevels.findIndex(lvl => lvl.level === 1)
-      if (level1Idx !== -1) {
-        const level1 = updatedLevels[level1Idx]
-        const experiencedIdx = level1.spells.findIndex(s => s.id === experiencedSpellId)
-        if (experiencedIdx !== -1) {
-          // Increment purchased if already present, merge rolledDown
-          updatedLevels[level1Idx] = {
-            ...level1,
-            spells: level1.spells.map((s, idx) =>
-              idx === experiencedIdx
-                ? {
-                  ...s,
-                  purchased: (s.purchased || 0) + 1,
-                  rolledDown: (() => {
-                    const merged = { ...(s.rolledDown || {}) }
-                    for (const key in rolledDown) {
-                      merged[key] = (merged[key] || 0) + rolledDown[key]
-                    }
-                    return merged
-                  })()
-                }
-                : s
-            )
-          }
-        } else {
-          // Add Experienced if not present
-          updatedLevels[level1Idx] = {
-            ...level1,
-            spells: [
-              ...level1.spells,
-              { id: experiencedSpellId, purchased: 1, rolledDown, experienced: 0 }
-            ]
-          }
-        }
-      }
-
-      setModifiedSpellList({ ...updatedSpellList, levels: updatedLevels })
-      setOpenExperiencedModal(false)
-      updateLocalStorage({ ...updatedSpellList, levels: updatedLevels })
-      return
-    }
-
-    // --- Standard add logic for all other spells ---
-    const spellLevel = findSpellLevel(spellId)
-    if (!spellLevel) return
-
-    const spellData = getSpellData(spellLevel, spellId)
-    let spellCost = spellData?.cost ?? 0
-    const spellMax = spellData?.max ?? Infinity
-
-    const priestSpellId = ALL_SPELLS.find(spell => spell.name === 'Priest')?.id
-    const healSpellId = ALL_SPELLS.find(spell => spell.name === 'Heal')?.id
-    if (spellId === priestSpellId && typeof healSpellId === 'number') {
-      // Check if Heal is present
-      const healLevel = findSpellLevel(healSpellId)
-      const healExists = healLevel && healLevel.spells.some(spell => spell.id === healSpellId)
-      if (healExists) {
-        // Refund and remove Heal using existing logic
-        let newSpellList = autoRemoveAndRefundSpell(healSpellId, modifiedSpellList)
-        setModifiedSpellList(newSpellList)
-        updateLocalStorage(newSpellList)
-      }
-    }
-
-    const currentLevelObj = modifiedSpellList.levels.find(level => level.level === spellLevel.level)
-    if (!currentLevelObj) {
-      setCannotAffordSpell(true)
-      setShowToast(true)
-      setSpellMaxReached(false)
-      return
-    }
-
-    if (isMaxReached(currentLevelObj, spellId, spellMax)) {
-      setShowToast(true)
-      setSpellMaxReached(true)
-      return
-    } else {
-      setSpellMaxReached(false)
-    }
-
-    const isHeal = spellData?.name === 'Heal'
-    const priestIsPresent = priestSpellId !== undefined && modifiedSpellList.levels.some(level =>
-      level.spells.some(spell => spell.id === priestSpellId)
-    )
-    if (isHeal && priestIsPresent) {
-      spellCost = 0
-    }
-
-    const { updatedLevels, rolledDown, remainingCost } = deductPointsForSpell(spellCost, spellLevel, modifiedSpellList)
-
-    if (remainingCost > 0) {
-      setCannotAffordSpell(true)
-      setShowToast(true)
-      setSpellMaxReached(false)
-      return
-    }
-
-    const newLevels = updateSpellPurchases(updatedLevels, spellLevel, spellId, rolledDown)
-
-    let newSpellList: SpellList = {
-      ...modifiedSpellList,
-      levels: newLevels,
-    }
-
-    const rangerArchetype = ALL_SPELLS.find(spell => spell.name === 'Ranger')
-    if (spellId === rangerArchetype?.id) {
-      const equipmentIds = ALL_SPELLS.filter(s => s.name.includes('Equipment:')).map(s => s.id)
-      equipmentIds.forEach(equipId => {
-        newSpellList = autoRemoveAndRefundSpell(equipId, newSpellList)
-      })
-    }
-
-    const dervishArchetype = ALL_SPELLS.find(spell => spell.name === 'Dervish')
-    if (spellId === dervishArchetype?.id) {
-      const equipmentIds = ALL_SPELLS.filter(s => s.name.includes('Equipment:')).map(s => s.id)
-      equipmentIds.forEach(equipId => {
-        newSpellList = autoRemoveAndRefundSpell(equipId, newSpellList)
-      })
-    }
-
-    setModifiedSpellList(newSpellList)
-    updateLocalStorage(newSpellList)
-  }
-
-  const findCurrentLevelObj = (spellLevel, modifiedSpellList) => {
-    return modifiedSpellList.levels.find(level => level.level === spellLevel.level)
-  }
-
-  const getRolledDownMap = (spellExists) => {
-    let rolledDownMap: { [level: number]: number } = {}
-    if (spellExists && spellExists.rolledDown) {
-      rolledDownMap = { ...spellExists.rolledDown }
-    }
-    return rolledDownMap
-  }
-
-  const getEligibleLevels = (modifiedSpellList, spellByClassLevel) => {
-    return [...modifiedSpellList.levels]
-      .filter(level => level.level >= spellByClassLevel.level)
-      .sort((a, b) => b.level - a.level)
-  }
-
-  const refundPointsToLevels = (eligibleLevels, rolledDownMap, spellByClassLevel, spellCost, lookThePart, maxLevel) => {
-    let remainingRefund = spellCost
-    return eligibleLevels.map(level => {
-      let maxPoints = 5
-      if (lookThePart && level.level === maxLevel) {
-        maxPoints = 6
-      }
-      const pointsCanRefund = Math.max(0, maxPoints - level.points)
-
-      let refund = 0
-
-      if (rolledDownMap[level.level]) {
-        refund = Math.min(pointsCanRefund, remainingRefund, rolledDownMap[level.level])
-        rolledDownMap[level.level] -= refund
-      } else if (level.level === spellByClassLevel.level) {
-        refund = Math.min(pointsCanRefund, remainingRefund)
-      }
-
-      if (refund > 0) {
-        remainingRefund -= refund
-        return { ...level, points: level.points + refund }
-      }
-      return level
-    })
-  }
-
-  const updateSpellPurchasesAfterRemoval = (newLevels, spellByClassLevel, spellExists, spellId, rolledDownMap) => {
-    let safeRolledDownMap = { ...(rolledDownMap || {}) }
-    return newLevels.map(level => {
-      if (level.level === spellByClassLevel.level) {
-        if (spellExists) {
-          if (spellExists.purchased <= 1) {
-            return {
-              ...level,
-              spells: level.spells.filter((spell: Spell) => spell.id !== spellId),
-            }
-          } else {
-            let newRolledDown = { ...safeRolledDownMap }
-            Object.keys(newRolledDown).forEach(key => {
-              if (newRolledDown[key] <= 0) delete newRolledDown[key]
-            })
-            return {
-              ...level,
-              spells: level.spells.map((spell: Spell) =>
-                spell.id === spellId
-                  ? { ...spell, purchased: spell.purchased - 1, rolledDown: newRolledDown, experienced: typeof spell.experienced === 'number' ? spell.experienced : 0 }
-                  : { ...spell, experienced: typeof spell.experienced === 'number' ? spell.experienced : 0 }
-              ),
-            }
-          }
-        }
-      }
-      return level
-    })
-  }
-
-const removeSpellFromList = (spellId: number) => {
-  if (!Array.isArray(spellsByClass)) return
-  const spellByClassLevel = findSpellLevel(spellId)
-  if (!spellByClassLevel) return
-
-  const spellByClassLevelData = getSpellData(spellByClassLevel, spellId)
-  const spellCost = spellByClassLevelData?.cost ?? 0
-
-  const currentLevelObj = findCurrentLevelObj(spellByClassLevel, modifiedSpellList)
-  if (!currentLevelObj) return
-
-  const spellExists = currentLevelObj.spells.find((spell: Spell) => spell.id === spellId)
-  if (!spellExists) return
-
-  let modifiedList = { ...modifiedSpellList }
-
-  // --- Special logic for removing the Experienced spell itself ---
-  if (spellId === 56) {
-    // Find the spell with the highest experienced value (1 or 2)
-    let highestExp = 0
-    let highestExpLevelIdx = -1
-    let highestExpSpellIdx = -1
-
-    modifiedList.levels.forEach((level, lvlIdx) => {
-      level.spells.forEach((spell, spellIdx) => {
-        if (typeof spell.experienced === 'number' && spell.experienced > highestExp) {
-          highestExp = spell.experienced
-          highestExpLevelIdx = lvlIdx
-          highestExpSpellIdx = spellIdx
-        }
-      })
-    })
-
-    // Set that spell's experienced to 0
-    if (highestExpLevelIdx !== -1 && highestExpSpellIdx !== -1) {
-      modifiedList.levels = modifiedList.levels.map((level, lvlIdx) => ({
-        ...level,
-        spells: level.spells.map((spell, spellIdx) =>
-          lvlIdx === highestExpLevelIdx && spellIdx === highestExpSpellIdx
-            ? { ...spell, experienced: 0 }
-            : spell
-        )
-      }))
-    }
-  }
-
-  // --- Handle Experienced removal if the spell being removed has experienced >= 1 ---
-  if (spellExists.experienced && spellExists.experienced >= 1) {
-    // Find Experienced in level 1
-    const level1 = modifiedList.levels.find(level => level.level === 1)
-    const experiencedIdx = level1?.spells.findIndex(s => s.id === 56)
-    if (level1 && experiencedIdx !== undefined && experiencedIdx !== -1) {
-      const expSpell = level1.spells[experiencedIdx]
-      const expSpellCost = ALL_SPELLS.find(s => s.id === 56)?.cost ?? 2
-      const expRolledDownMap = { ...(expSpell.rolledDown || {}) }
-      const expEligibleLevels = getEligibleLevels(modifiedList, { level: 1 })
-
-      // Refund Experienced points to the correct levels
-      const expRefundedLevels = refundPointsToLevels(
-        expEligibleLevels,
-        { ...expRolledDownMap },
-        { level: 1 },
-        expSpellCost,
-        modifiedList.lookThePart,
-        modifiedList.maxLevel
-      )
-
-      // Update points for refunded levels
-      modifiedList.levels = modifiedList.levels.map(lvl => {
-        const refunded = expRefundedLevels.find(l => l.level === lvl.level)
-        return refunded ? refunded : lvl
-      })
-
-      // Now remove/decrement Experienced in level 1
-      modifiedList.levels = modifiedList.levels.map(level => {
-        if (level.level === 1) {
-          if ((expSpell.purchased || 1) > 1) {
-            return {
-              ...level,
-              spells: level.spells.map((s, idx) =>
-                idx === experiencedIdx
-                  ? { ...s, purchased: s.purchased - 1 }
-                  : s
-              )
-            }
-          } else {
-            return {
-              ...level,
-              spells: level.spells.filter((_, idx) => idx !== experiencedIdx)
-            }
-          }
-        }
-        return level
-      })
-
-      // Set experienced to 0 on the spell being removed
-      modifiedList.levels = modifiedList.levels.map(level => ({
-        ...level,
-        spells: level.spells.map(spell =>
-          spell.id === spellId
-            ? { ...spell, experienced: 0 }
-            : spell
-        )
-      }))
-    }
-  }
-
-  // --- Default removal logic for all spells, including Experienced ---
-  let rolledDownMap = getRolledDownMap(spellExists)
-  let refundRolledDownMap = { ...rolledDownMap }
-  const maxLevel = modifiedList.maxLevel
-  const lookThePart = modifiedList.lookThePart
-  const eligibleLevels = getEligibleLevels(modifiedList, spellByClassLevel)
-
-  const refundedLevels = refundPointsToLevels(
-    eligibleLevels,
-    { ...refundRolledDownMap },
-    spellByClassLevel,
-    spellCost,
-    lookThePart,
-    maxLevel
-  )
-
-  const newLevels = modifiedList.levels.map(level => {
-    const refunded = refundedLevels.find(l => l.level === level.level)
-    return refunded ? refunded : level
+    }),
   })
 
-  const newSpellLevels = updateSpellPurchasesAfterRemoval(
-    newLevels,
-    spellByClassLevel,
-    spellExists,
-    spellId,
-    { ...(spellExists?.rolledDown || {}) }
-  )
+  const withOneLess = (list: SpellList, levelNumber: number, spellId: number): SpellList => ({
+    ...list,
+    levels: list.levels.map(level => {
+      if (level.level !== levelNumber) return level
+      const held = level.spells.find((spell: Spell) => spell.id === spellId)
+      if (!held) return level
+      return {
+        ...level,
+        spells: held.purchased <= 1
+          ? level.spells.filter((spell: Spell) => spell.id !== spellId)
+          : level.spells.map((spell: Spell) => (spell.id === spellId ? { ...spell, purchased: spell.purchased - 1 } : spell)),
+      }
+    }),
+  })
 
-  let newSpellList: SpellList = {
-    ...modifiedList,
-    levels: newSpellLevels,
+  const addSpellToList = (spellId: number, targetSpellId?: number) => {
+    const spellLevel = findSpellLevel(spellId)
+    if (!spellLevel) return
+    const currentLevelObj = modifiedSpellList.levels.find(level => level.level === spellLevel.level)
+    if (!currentLevelObj) {
+      notify(NOT_AFFORDABLE)
+      return
+    }
+
+    let candidate: SpellList = modifiedSpellList
+    if (spellId === EXPERIENCED_ID && typeof targetSpellId === 'number') {
+      // Experienced marks one Verbal. The first one marked gets 1, the second gets 2.
+      const oneIsMarked = modifiedSpellList.levels.some(level => level.spells.some(spell => spell.experienced === 1))
+      candidate = {
+        ...candidate,
+        levels: candidate.levels.map(level => ({
+          ...level,
+          spells: level.spells.map(spell => (spell.id === targetSpellId ? { ...spell, experienced: oneIsMarked ? 2 : 1 } : spell)),
+        })),
+      }
+    } else {
+      const spellMax = getSpellData(spellLevel, spellId)?.max ?? Infinity
+      if (isMaxReached(currentLevelObj, spellId, spellMax)) {
+        notify(MAX_REACHED)
+        return
+      }
+    }
+    candidate = withOneMore(candidate, spellLevel.level, spellId)
+
+    // An archetype can change prices and forbid spells. Both are applied before judging the cost.
+    const { list, shortfall } = settle(candidate)
+    if (shortfall > overBy) {
+      const raised = pricedUp(modifiedSpellList, list)
+      notify(raised.length
+        ? `You cannot afford ${getSpellName(spellId)} with this list. It raises the cost of ${raised.join(', ')}. Remove some of them first.`
+        : NOT_AFFORDABLE)
+      return
+    }
+    setOpenExperiencedModal(false)
+    commit(list)
   }
 
-  // Remove archetype-related spells if needed (existing logic)
-  const rangerArchetype = ALL_SPELLS.find(spell => spell.name === 'Ranger')
-  if (spellId === rangerArchetype?.id) {
-    const equipmentIds = ALL_SPELLS.filter(s => s.name.includes('Equipment:')).map(s => s.id)
-    const enchantmentIds = ALL_SPELLS.filter(s => s.type.includes('Enchantment')).map(s => s.id)
-    equipmentIds.forEach(equipId => {
-      newSpellList = autoRemoveAndRefundSpell(equipId, newSpellList)
-    })
-    enchantmentIds.forEach(equipId => {
-      newSpellList = autoRemoveAndRefundSpell(equipId, newSpellList)
-    })
-  }
+  const removeSpellFromList = (spellId: number) => {
+    if (!Array.isArray(spellsByClass)) return
+    const spellLevel = findSpellLevel(spellId)
+    if (!spellLevel) return
+    const currentLevelObj = modifiedSpellList.levels.find(level => level.level === spellLevel.level)
+    const held = currentLevelObj?.spells.find((spell: Spell) => spell.id === spellId)
+    if (!held) return
 
-  const dervishArchetype = ALL_SPELLS.find(spell => spell.name === 'Dervish')
-  if (spellId === dervishArchetype?.id) {
-    const equipmentIds = ALL_SPELLS.filter(s => s.name.includes('Equipment:')).map(s => s.id)
-    equipmentIds.forEach(equipId => {
-      newSpellList = autoRemoveAndRefundSpell(equipId, newSpellList)
+    const clearMark = (list: SpellList, isTarget: (spell: Spell) => boolean): SpellList => ({
+      ...list,
+      levels: list.levels.map(level => ({
+        ...level,
+        spells: level.spells.map(spell => (isTarget(spell) ? { ...spell, experienced: 0 } : spell)),
+      })),
     })
-  }
 
-  setModifiedSpellList(newSpellList)
-  updateLocalStorage(newSpellList)
-}
+    let candidate: SpellList = modifiedSpellList
+    if (spellId === EXPERIENCED_ID) {
+      // Removing Experienced itself clears the latest mark.
+      let highest = 0
+      candidate.levels.forEach(level => level.spells.forEach(spell => {
+        if (typeof spell.experienced === 'number' && spell.experienced > highest) highest = spell.experienced
+      }))
+      let cleared = false
+      if (highest > 0) {
+        candidate = clearMark(candidate, spell => {
+          if (cleared || spell.experienced !== highest) return false
+          cleared = true
+          return true
+        })
+      }
+    } else if (held.experienced && held.experienced >= 1) {
+      // Removing a marked spell also hands back its Experienced.
+      const experiencedLevel = findSpellLevel(EXPERIENCED_ID)
+      if (experiencedLevel) candidate = withOneLess(candidate, experiencedLevel.level, EXPERIENCED_ID)
+      candidate = clearMark(candidate, spell => spell.id === spellId)
+    }
+    candidate = withOneLess(candidate, spellLevel.level, spellId)
+
+    // Dropping an archetype can raise prices (Heal without Priest, Equipment without Ranger).
+    const { list, shortfall } = settle(candidate)
+    if (shortfall > overBy) {
+      const raised = pricedUp(modifiedSpellList, list)
+      notify(`You cannot remove ${getSpellName(spellId)} yet. Without it this list cannot pay for ${raised.join(', ') || 'its spells'}. Remove some of them first.`)
+      return
+    }
+    commit(list)
+  }
 
   const updateLocalStorage = (updatedList: SpellList) => {
     const updatedSpellLists = allSpellLists.map((list: SpellList) =>
@@ -1370,24 +681,24 @@ const removeSpellFromList = (spellId: number) => {
         style={{ zIndex: 9999 }}>
         <Toast
           className="bg-info text-white"
-          show={showToast || showExperiencedToast}
-          onClose={() => {
-            setShowToast(false)
-            setShowExperiencedToast(false)
-            setSpellMaxReached(false)
-          }}
-          autohide delay={3000}
+          show={showToast}
+          onClose={() => setShowToast(false)}
+          autohide delay={toastMessage.length > 60 ? 8000 : 3000}
         >
           <Toast.Body>
-            {cannotAffordSpell && <span>You cannot afford this spell at this level. </span>}
-            {spellMaxReached && <span>Maximum spell purchase amount reached. </span>}
-            {showExperiencedToast && <span>No valid spells to apply Experienced to. </span>}
+            <span>{toastMessage} </span>
           </Toast.Body>
         </Toast>
       </ToastContainer>
 
       <Container className="pt-2">
         <AlertTip message={'Long press on any spell below to view its effects and limitations.'} />
+        {overBy > 0 && (
+          <Alert variant="warning" className="mt-2">
+            This list holds {overBy} more {overBy === 1 ? 'point' : 'points'} of spells than it can pay for.
+            Remove spells until this message goes away.
+          </Alert>
+        )}
         <CardHeader className="d-flex justify-content-between align-items-center mt-2">
           <h6>{addOrRemoveSpells} {modifiedSpellList.class} Spells</h6>
           <div>
@@ -1406,7 +717,7 @@ const removeSpellFromList = (spellId: number) => {
                     border: '1px solid #bbb',
                   }
               }
-              onClick={() => setAddOrRemoveSpells(addOrRemoveSpells === 'Add' ? 'Remove' : 'Add')}>
+              onClick={() => setAddOrRemoveSpells('Add')}>
               Add
             </Button>
             <Button
@@ -1424,7 +735,7 @@ const removeSpellFromList = (spellId: number) => {
                     border: '1px solid #bbb',
                   }
               }
-              onClick={() => setAddOrRemoveSpells(addOrRemoveSpells === 'Add' ? 'Remove' : 'Add')}>
+              onClick={() => setAddOrRemoveSpells('Remove')}>
               Remove
             </Button>
           </div>
@@ -1476,12 +787,11 @@ const removeSpellFromList = (spellId: number) => {
                                 setShowDisabledSpellToast(true)
                               } else if (spellsByLevel.id === 56) {
                                 if (experiencedSpell && experiencedSpell.purchased >= experiencedMax) {
-                                  setSpellMaxReached(true)
-                                  setShowToast(true)
+                                  notify(MAX_REACHED)
                                 } else if (modifiedSpellListVerbals.length > 0) {
                                   setOpenExperiencedModal(true)
                                 } else {
-                                  setShowExperiencedToast(true)
+                                  notify(NO_EXPERIENCED_TARGET)
                                 }
                               } else {
                                 addSpellToList(spellsByLevel.id)
