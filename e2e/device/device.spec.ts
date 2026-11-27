@@ -30,7 +30,8 @@ test.describe('installed app', () => {
   test('cold start reaches the home screen', async ({ androidDevice }) => {
     const started = Date.now()
     const page = await launchApp(androidDevice!)
-    await expect(page.getByText('Spell Books')).toBeVisible()
+    // Exact, because an empty home screen also says "No Spell Books Found".
+    await expect(page.getByText('Spell Books', { exact: true })).toBeVisible()
     test.info().annotations.push({ type: 'cold start', description: `${Date.now() - started} ms from launch command to home screen` })
     expect(await inForeground(androidDevice!)).toBe(true)
   })
@@ -39,6 +40,11 @@ test.describe('installed app', () => {
     await seedAndOpen(page, [])
     await createListViaUi(page, { name: 'Stays Put', className: 'Healer', level: 3, lookThePart: true })
     const before = await savedLists(page)
+    // The WebView writes localStorage to disk about a second after a change
+    // (measured on a Pixel 9 Pro, WebView 149: lost when the app is stopped
+    // within 0.75 s, kept from 1 s). launchApp stops the app first, so give
+    // the write time to land.
+    await page.waitForTimeout(2500)
     const reopened = await launchApp(androidDevice!)
     await expect(listRow(reopened, 'Stays Put')).toBeVisible()
     expect(await savedLists(reopened)).toEqual(before)
