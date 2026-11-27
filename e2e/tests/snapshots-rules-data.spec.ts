@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { ALL_SPELLS, CASTER_TABLES, frequencyText, RAW, spellName } from '../helpers/rules'
 
 // The rules tables as data, with no browser involved. After a rulebook update

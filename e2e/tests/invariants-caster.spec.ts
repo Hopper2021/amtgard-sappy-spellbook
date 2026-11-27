@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { CasterRun, Config, formatViolations } from '../helpers/caster-run'
 import { expectedFailure } from '../helpers/known-bugs'
 import { CASTER_CLASSES } from '../helpers/rules'

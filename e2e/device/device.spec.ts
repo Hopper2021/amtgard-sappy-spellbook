@@ -1,0 +1,112 @@
+import fs from 'fs'
+import path from 'path'
+import { AndroidDevice, Page } from '@playwright/test'
+import { createListViaUi, listRow, savedLists, seedAndOpen } from '../helpers/app'
+import { knownBug } from '../helpers/known-bugs'
+import { emptyCasterList } from '../helpers/model'
+import { newMartialList } from '../helpers/martial'
+import { expect, launchApp, test } from '../helpers/test'
+
+// Checks that only make sense inside the installed app: cold start, storage
+// that survives the app being closed, the system back button, and screenshots
+// to judge the header against the status bar and the round button against the
+// navigation bar.
+
+const pkg = process.env.E2E_ANDROID_PACKAGE!
+const shots = path.resolve(process.env.E2E_REPORT_DIR || 'e2e/reports/pixel-latest', 'screenshots')
+
+const shell = async (device: AndroidDevice, command: string) => (await device.shell(command)).toString()
+const inForeground = async (device: AndroidDevice) => /(mResumedActivity|topResumedActivity|ResumedActivity)[^\n]*com\.swiftgard\.app/.test(await shell(device, 'dumpsys activity activities'))
+const screenshot = async (device: AndroidDevice, name: string) => {
+  fs.mkdirSync(shots, { recursive: true })
+  await device.screenshot({ path: path.join(shots, `${name}.png`) })
+}
+const pressBack = async (device: AndroidDevice, page: Page) => {
+  await device.shell('input keyevent KEYCODE_BACK')
+  await page.waitForTimeout(1200).catch(() => {})
+}
+
+test.describe('installed app', () => {
+  test('cold start reaches the home screen', async ({ androidDevice }) => {
+    const started = Date.now()
+    const page = await launchApp(androidDevice!)
+    await expect(page.getByText('Spell Books')).toBeVisible()
+    test.info().annotations.push({ type: 'cold start', description: `${Date.now() - started} ms from launch command to home screen` })
+    expect(await inForeground(androidDevice!)).toBe(true)
+  })
+
+  test('lists are still there after the app is closed and opened again', async ({ page, androidDevice }) => {
+    await seedAndOpen(page, [])
+    await createListViaUi(page, { name: 'Stays Put', className: 'Healer', level: 3, lookThePart: true })
+    const before = await savedLists(page)
+    const reopened = await launchApp(androidDevice!)
+    await expect(listRow(reopened, 'Stays Put')).toBeVisible()
+    expect(await savedLists(reopened)).toEqual(before)
+  })
+
+  test('screenshots of the main screens', async ({ page, androidDevice }) => {
+    await seedAndOpen(page, [emptyCasterList(1, 'Wizard', 6, false, 'Shot Wizard'), newMartialList(2, 'Archer', 6, true, 'Shot Archer')], '/', { tips: true })
+    await screenshot(androidDevice!, '1-home')
+    await listRow(page, 'Shot Wizard').click()
+    await expect(page.getByText('Class: Wizard')).toBeVisible()
+    await screenshot(androidDevice!, '2-details')
+    await page.getByRole('button', { name: 'Edit' }).click()
+    await expect(page.getByRole('button', { name: 'Done Editing' })).toBeVisible()
+    await screenshot(androidDevice!, '3-edit')
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+    await screenshot(androidDevice!, '4-edit-bottom')
+    const metrics = await page.evaluate(() => {
+      const nav = document.querySelector('nav.navbar')!.getBoundingClientRect()
+      return { innerWidth: window.innerWidth, innerHeight: window.innerHeight, devicePixelRatio: window.devicePixelRatio, navbarTop: nav.top, navbarHeight: nav.height, userAgent: navigator.userAgent }
+    })
+    fs.writeFileSync(path.join(shots, 'metrics.json'), JSON.stringify(metrics, null, 1))
+  })
+})
+
+test.describe('system back button', () => {
+  const lists = () => [emptyCasterList(1, 'Bard', 2, false, 'Back Test')]
+
+  test('from a list, back returns to the home screen and the app stays open', async ({ page, androidDevice }) => {
+    knownBug('BUG-003')
+    await seedAndOpen(page, lists())
+    await listRow(page, 'Back Test').click()
+    await expect(page).toHaveURL(/#\/listDetails\/1$/)
+    await pressBack(androidDevice!, page)
+    expect(await inForeground(androidDevice!), 'the app is still on screen').toBe(true)
+    await expect(page).toHaveURL(/#\/$/)
+    await expect(listRow(page, 'Back Test')).toBeVisible()
+  })
+
+  test('from the editor, back returns to the list and the app stays open', async ({ page, androidDevice }) => {
+    knownBug('BUG-003')
+    await seedAndOpen(page, lists())
+    await listRow(page, 'Back Test').click()
+    await page.getByRole('button', { name: 'Edit' }).click()
+    await expect(page).toHaveURL(/#\/editList\/1$/)
+    await pressBack(androidDevice!, page)
+    expect(await inForeground(androidDevice!), 'the app is still on screen').toBe(true)
+    await expect(page).toHaveURL(/#\/listDetails\/1$/)
+  })
+
+  for (const route of ['/createList', '/patchNotes', '/bugsAndFeatures']) {
+    test(`from ${route}, back returns to the home screen and the app stays open`, async ({ page, androidDevice }) => {
+      knownBug('BUG-003')
+      await seedAndOpen(page, lists())
+      if (route === '/createList') await page.locator('button.rounded-circle').click()
+      else {
+        await page.locator('nav .dropdown-toggle, nav .custom-dropdown-toggle').first().click()
+        await page.locator('nav .dropdown-menu.show .dropdown-item').nth(route === '/patchNotes' ? 0 : 2).click()
+      }
+      await expect(page).toHaveURL(new RegExp(`#${route}$`))
+      await pressBack(androidDevice!, page)
+      expect(await inForeground(androidDevice!), 'the app is still on screen').toBe(true)
+      await expect(page).toHaveURL(/#\/$/)
+    })
+  }
+})
+
+test('the test build is the one under test', async ({ androidDevice }) => {
+  const info = await shell(androidDevice!, `dumpsys package ${pkg}`)
+  expect(info).toContain(`Package [${pkg}]`)
+  test.info().annotations.push({ type: 'app', description: (info.match(/versionName=\S+/) || [''])[0] + ' ' + (info.match(/versionCode=\d+/) || [''])[0] })
+})

@@ -1,4 +1,5 @@
-import { test, expect, Page } from '@playwright/test'
+import { Page } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { listRow, mainText, savedList, savedLists, seedAndOpen, trackErrors } from '../helpers/app'
 import { loadFixture, slug } from '../helpers/fixtures'
 import { knownBug } from '../helpers/known-bugs'
