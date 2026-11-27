@@ -1,4 +1,8 @@
-export const IS_APK = false
+import { Capacitor } from '@capacitor/core'
+
+// True inside the Android app, false on the website. The same build serves
+// both, so nothing has to be changed by hand for an Android release.
+export const IS_APK = Capacitor.isNativePlatform()
 
 export const CURRENT_AMTGARD_VERSION = 'V8.7'
 export const CURRENT_AMTGARD_VERSION_NAME = 'V8.7 "Soupy"'
