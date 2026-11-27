@@ -21,7 +21,9 @@ Tests: `bugs-points.spec.ts` (16 tests, the four forms for each caster class) an
 
 ## BUG-003: the Android back gesture leaves the app
 
-Swiping back from any screen hides the app instead of going back one screen. `@capacitor/app` is not installed, so nothing handles the back button. No test yet. It needs the device run on the Pixel.
+Swiping back from any screen hides the app instead of going back one screen. `@capacitor/app` is not installed, so nothing handles the back button.
+
+Tests: five in `device/device.spec.ts`, which run only on a phone (`tools/pixel-run.js`). On a Pixel 9 Pro with Android 17 all five fail: after the back button the app is no longer on screen.
 
 ## BUG-004: Look The Part on the modify screen does not change a caster list's points
 
@@ -64,6 +66,20 @@ Tests: 17 in `saved-lists.spec.ts`, one per martial list in the V8.6.4 fixture.
 Ranger doubles Enchantment costs for a Druid. Buy an Enchantment for 1 point, then take Ranger. The edit screen shows the Enchantment at cost 2, but only 1 point is spent. Taking Ranger removes and refunds Equipment (which becomes free), but does nothing about Enchantments already held.
 
 Tests: one in `bugs-points.spec.ts`. Two random sequences in `expected-failures.json` also touch it.
+
+## BUG-011: the top of the header buttons sits under the Android status bar and ignores taps
+
+Found by the device run on a Pixel 9 Pro (Android 17, WebView 149), with the app built the way Play release 17 is (`IS_APK = true`). The figures below are screen pixels on that phone.
+
+The app is drawn from the top edge of the screen, under the status bar, which ends at 153. `HeaderBar.tsx` makes room for it with a fixed `pt-5` (3rem, 108 pixels here). The back arrow, the "Swiftgard" title and the menu button therefore run from 112 to 202, and their top 41 pixels lie under the status bar. The status bar takes the taps in that strip: a tap 8 pixels inside the top of each button does nothing, while a tap at the centre or near the bottom works. The header looks right, with the clock and icons above the buttons. A phone with a taller status bar loses more of each button; one with a shorter status bar may not show the bug.
+
+The cause is that `android/variables.gradle` sets `targetSdkVersion = 35`, and Android 15 draws apps that target 35 edge to edge, under the status and navigation bars. The app allows for the bars with fixed padding (`pt-5` on the header, `mb-5` on the round button) rather than their real size. Capacitor 7.1 added the `android.adjustMarginsForEdgeToEdge` setting in `capacitor.config.ts` (off by default), which places the WebView between the bars instead; the fixed padding would then have to go.
+
+The round + button ends at 2034, clear of the navigation bar (2088 to 2142).
+
+The first phone runs built the app with `IS_APK = false`, the website setting. That build has no room above the header at all: the clock sits on top of the back arrow, and none of the header buttons answers a tap. Players do not get that build.
+
+Tests: two in `device/device.spec.ts` (phone only): the header buttons start below the status bar, and a tap near the top of the back arrow goes back. Both fail with either setting.
 
 ## Checked and found consistent
 
