@@ -27,9 +27,14 @@ yarn-error.log*
 !/e2e/reports/baseline
 !/e2e/reports/phase-1
 !/e2e/reports/pixel-phase-1
+!/e2e/reports/phase-2
 /e2e/reports/baseline/*
 /e2e/reports/phase-1/*
 /e2e/reports/pixel-phase-1/*
+/e2e/reports/phase-2/*
+!/e2e/reports/phase-2/rules-audit-*.txt
+!/e2e/reports/phase-2/rules-changes.md
+!/e2e/reports/*/compare-with-*.txt
 !/e2e/reports/*/summary.md
 !/e2e/reports/*/outcomes.json
 !/e2e/reports/*/compare-with-baseline.txt

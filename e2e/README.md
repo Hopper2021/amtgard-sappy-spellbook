@@ -54,6 +54,16 @@ The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-
 2. A snapshot test that fails shows a diff. If the new output is what the change intended, run `npx playwright test --update-snapshots` and commit the changed files in `e2e/golden`, so the diff is reviewed with the change.
 3. `node e2e/tools/compare-runs.js e2e/reports/baseline/outcomes.json e2e/reports/latest/outcomes.json` lists every test whose result differs from the baseline run.
 
+## Checking the rules data against the rulebook
+
+`tools/rules-audit.mjs` compares the rules data in `src/appConstants.js` with the rulebook and lists every difference: each ability's type, school, range, incantation, materials, effect, limitations and note for every class that uses it, the caster tables, the martial tables with their choices, Look The Part, equipment, and what each archetype grants.
+
+```
+node e2e/tools/rules-audit.mjs --pdf <rulebook.pdf> --rop <amtgard-rop checkout> --out e2e/reports/phase-2/rules-audit-v8.08.txt
+```
+
+The official PDF is the authority. It is read with `pdftotext`, which comes with Git for Windows (set `PDFTOTEXT` to use another copy), and every text field in the app also has to be found in the PDF word for word. `--rop` points at a checkout of https://github.com/baltinerdist/amtgard-rop, the markdown conversion of the rulebook. Next to the PDF it is a cross-check, and the report lists where the two disagree. On its own it is the source, which is how the app was checked against V8.7 (commit `55842d4` of that repo). Differences the app keeps on purpose are listed in `tools/rules-audit-exceptions.json` with the reason. The script exits with 1 while anything is left that is neither fixed nor listed.
+
 ## When a random sequence fails
 
 The test's attachments hold the full sequence. To cut it down to the fewest steps that still break one rule:

@@ -1,0 +1,1509 @@
+Rules audit of src/appConstants.js (V8.7 "Soupy") against the PDF amtgard_8_08_spongy.pdf ("July 25, 2026 - V8.08 "Spongy""), cross-checked with the markdown at 3f0cbd6
+446 differences: 446 open, 0 listed as intended in rules-audit-exceptions.json.
+Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the book's ability list.
+
+== Abilities (224)
+- #1 Abeyance [effect] (Healer 5)
+    app : Target is Stunned for 60 seconds. Ignores armor.
+    book: This Magic Ball ignores armor. Player hit is Stunned for 60 seconds.
+    key: ability:1:effect
+- #2 Adaptive Blessing [effect] (Healer 2)
+    app : Bearer becomes Resistant to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting. Does not count towards a players Enchantment limit.
+    book: Bearer becomes Resistant to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting. Does not count towards the bearer's Enchantment limit.
+    key: ability:2:effect
+- #4 Adrenaline [incantation] (Barbarian 3)
+    app : null
+    book: "Adrenaline"
+    key: ability:4:incantation
+- #4 Adrenaline [effect] (Barbarian 3)
+    app : Player heals a wound.
+    book: Caster heals a wound.
+    key: ability:4:effect
+- #6 Ambulant [effect] (Bard 5, Druid 5, Healer 5, Wizard 5)
+    app : An incantation may be said while moving.
+    book: The next Enchantment, Magic Ball, or Verbal may be cast while moving.
+    key: ability:6:effect
+- #6 Ambulant [limitation] (Bard 5, Druid 5, Healer 5, Wizard 5)
+    app : May not be used on the Charge Incantation.
+    book: null
+    key: ability:6:limitation
+- #7 Ancestral Armor [incantation] (Healer 6)
+    app : "May this armor protect thee from all forms of harm. May the flames of the fire not burn thee. May the bolts from the heavens not strike thee. May the arrows of your enemies not pierce thee. May this armor protect thee from all forms of harm."
+    book: "May this armor protect thee from all forms of harm" x3
+    key: ability:7:incantation
+- #7 Ancestral Armor [limitation] (Healer 6)
+    app : Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.
+    book: null
+    key: ability:7:limitation
+- #7 Ancestral Armor [note] (Healer 6)
+    app : Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.
+    book: Engulfing Effects that do not strike the bearer's armor, abilities that ignore armor entirely, and abilities that have been entirely negated due to Ability Order do not trigger Ancestral Armor. Phasing equipment interacts with armor worn by the bearer as though Ancestral Armor was not present.
+    key: ability:7:note
+- #8 Agoraphobia [effect] (Bard 5)
+    app : Target must remain at least 20' away from all other living players unless forced there by another ability. Lasts 30 seconds.
+    book: Target must remain at least 20' away from all other living players unless forced there by another Forced Movement effect. Lasts 30 seconds.
+    key: ability:8:effect
+- #8 Agoraphobia [note] (Bard 5)
+    app : null
+    book: This is a Forced Movement effect.
+    key: ability:8:note
+- #9 Apex [effect] (Scout 6)
+    app : Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex)
+    book: Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).
+    key: ability:9:effect
+- #9 Apex [limitation] (Scout 6)
+    app : Loses all instances of Evolution, Hold Person, Pinning Arrow.
+    book: Lose all instances of Evolution, Hold Person, and Pinning Arrow.
+    key: ability:9:limitation
+- #10 Artificer [limitation] (Archer 6)
+    app : Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 1 Arrow / Unlimited (ex) - Suppression Arrow 1 Arrow/ Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    book: Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    key: ability:10:limitation
+- #13 Banish [effect] (Healer 1, Wizard 1, Monk 2)
+    app : Target Insubstantial player must return to their base where their Insubstantial State immediately ends.
+    book: Target Insubstantial player must return to their base. Upon arrival, they must immediately end the effect as per Insubstantial.
+    key: ability:13:effect
+- #13 Banish [note] (Healer 1, Wizard 1, Monk 2)
+    app : The target's Insubstantial State is replaced with a new Insubstantial State from Banish. If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Banish is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.
+    book: The target's Insubstantial State is replaced with a new Insubstantial State from Banish. If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Banish is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.
+    key: ability:13:note
+- #15 Battlefield Triage [materials] (Bard 3)
+    app : null
+    book: Three yellow strips
+    key: ability:15:materials
+- #15 Battlefield Triage [effect] (Bard 3)
+    app : Bearer may cast Heal (m) by incanting "<Player> thou art made whole" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    book: Bearer may cast Heal (m) by incanting "Thou art made whole" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: ability:15:effect
+- #17 Attuned [range] (Druid 3)
+    app : null
+    book: Other
+    key: ability:17:range
+- #17 Attuned [limitation] (Druid 3)
+    app : This ability may not be used in conjunction with any other similar ability.
+    book: This ability may not be used in conjunction with itself or any other similar abilities.
+    key: ability:17:limitation
+- #19 Avatar of Nature [effect] (Druid 6)
+    app : All the casters Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.
+    book: All the caster's Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.
+    key: ability:19:effect
+- #20 Awe [effect] (Bard 3, Paladin 5, Paladin Look The Part)
+    app : Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another ability. Lasts 30 seconds.
+    book: Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.
+    key: ability:20:effect
+- #20 Awe [note] (Bard 3, Paladin 5, Paladin Look The Part)
+    app : If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated.
+    book: If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect.
+    key: ability:20:note
+- #22 Berserker [limitation] (Barbarian 6)
+    app : May not wear Armor, and loses all instances of Blood and Thunder.
+    book: May not wear Armor, and lose all instances of Blood and Thunder.
+    key: ability:22:limitation
+- #23 Blessed Aura [effect] (Healer 5)
+    app : Resistant to all effects from the next source which would inflict a wound, death, State, or negatively affect them or their carried equipment. Does not trigger against effects cast by the player.
+    book: Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or negatively affect them or their carried equipment. Does not trigger against effects cast by the bearer.
+    key: ability:23:effect
+- #25 Blessing Against Harm [effect] (Healer 4)
+    app : Resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the player.
+    book: Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the bearer.
+    key: ability:25:effect
+- #26 Blessing Against Wounds [range]: one app entry is shared by classes the book treats differently
+    app : Other
+    book: Other  (Healer 1)
+    book: Touch  (Monk Medium)
+    key: ability:26:range:shared
+- #26 Blessing Against Wounds [effect] (Healer 1, Monk Medium)
+    app : Resistant to wounds. Does not count towards a players Enchantment limit.
+    book: Bearer is resistant to wounds. Does not count towards the bearer's Enchantment limit.
+    key: ability:26:effect
+- #27 Blink [effect] (Assassin 3)
+    app : Player becomes Insubstantial. While Insubstantial in this way, player can move as they wish as long as they remain within 50' from their starting point.
+    book: Caster becomes Insubstantial. While Insubstantial in this way, caster can move as they wish as long as they remain within 50' from their starting point.
+    key: ability:27:effect
+- #27 Blink [limitation] (Assassin 3)
+    app : Caster may not end State within 10' of a living enemy.
+    book: Caster may not end State within 10' of a living enemy. Blink fails if the caster is Stopped.
+    key: ability:27:limitation
+- #28 Circle of Protection [effect] (Healer 4)
+    app : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: - May not move from their starting location, and are unaffected by abilities that allow or require the player to move. - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. - May end this Insubstantial State at any time by using the exit incantation for Insubstantial. The caster may end Circle of Protection for all targets at any time by using the exit incantation for Insubstantial. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+    book: The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: - May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish. - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. - May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+    key: ability:28:effect
+- #29 Combat Caster [effect] (Bard 6)
+    app : Does not require an empty hand to cast abilities
+    book: Does not require an empty hand to cast abilities.
+    key: ability:29:effect
+- #30 Blood and Thunder [effect] (Barbarian 6)
+    app : Player gains Blessing Against Wounds (ex).
+    book: Caster gains Blessing Against Wounds (ex).
+    key: ability:30:effect
+- #30 Blood and Thunder [note] (Barbarian 6)
+    app : Player must still wear a white strip to denote Blessing Against Wounds.
+    book: Caster must still wear a white strip to denote Blessing Against Wounds.
+    key: ability:30:note
+- #32 Brutal Strike [effect] (Anti-Paladin 4, Barbarian 5, Barbarian Raider)
+    app : Target is Cursed. Target is also Suppressed for 30 seconds.
+    book: Target player is Cursed indefinitely. Target player is also Suppressed for 30 seconds.
+    key: ability:32:effect
+- #35 Corrosive Mist [effect] (Druid 2)
+    app : Bearer may cast Destroy Armor (m) by incanting "<player> the mists of corrosion destroy your <armor location> armor" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    book: Bearer may cast Destroy Armor (m) by incanting "<Player> the mists of corrosion destroy thine <armor location> armor" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: ability:35:effect
+- #36 Corruptor [limitation] (Anti-Paladin 6)
+    app : May not wield Great Weapons or Javelins and loses all instances of Flame Blade.
+    book: May not wield Great Weapons or Javelins and lose all instances of Flame Blade.
+    key: ability:36:limitation
+- #37 Destruction Arrow [materials] (Archer 1, Archer 3, Archer 5, Archer Look The Part)
+    app : Arrow with red head cover labeled 'Destruction'
+    book: Arrow with red head cover labeled 'Destruction'.
+    key: ability:37:materials
+- #38 Dimensional Rift [effect] (Wizard 4)
+    app : Target insubstantial player dies.
+    book: Target Insubstantial player dies.
+    key: ability:38:effect
+- #41 Destroy Armor [note] (Wizard 4)
+    app : Destroy Armor targets the player but affects the Hit Location. Visibility can be drawn to any part of the player, not just the desired Hit Location. Immunities, resistances, and other protections will only protect the armor from Destroy Armor if they specifically extend to the armor, such as Blessed Aura. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Death) do not extend to armor and thus cannot protect against Destroy Armor. Ancestral Armor does not protect against verbal magic and thus cannot protect against Destroy Armor.
+    book: Destroy Armor targets the player but affects the hit location. Visibility can be drawn to any part of the player, not just the desired hit location. Immunities, resistances, and other protections will only protect the armor from Destroy Armor if they specifically extend to the armor, such as Blessed Aura. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Death) do not extend to armor and thus cannot protect against Destroy Armor. Ancestral Armor does not protect against verbal magic and thus cannot protect against Destroy Armor.
+    key: ability:41:note
+- #43 Dispel Magic [incantation] (Druid 3, Healer 4, Wizard 3, Scout 3)
+    app : "By my power I dispel that magic" x3
+    book: "By my power I dispel thy magic" x3
+    key: ability:43:incantation
+- #43 Dispel Magic [effect] (Druid 3, Healer 4, Wizard 3, Scout 3)
+    app : All Enchantments on target are removed.
+    book: All Enchantments on target are removed. Will always remove Enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments (except Sleight of Mind).
+    key: ability:43:effect
+- #43 Dispel Magic [note] (Druid 3, Healer 4, Wizard 3, Scout 3)
+    app : Will always remove Enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments (except Sleight of Mind).
+    book: Does not affect Invulnerable players.
+    key: ability:43:note
+- #45 Elemental Barrage [effect] (Wizard 6)
+    app : Caster may use Magic Balls they are currently carrying by stating the name of the Magic Ball immediately prior to throwing the ball in place of the incantation.
+    book: Caster may use Magic Balls they are currently carrying by declaring the name of the Magic Ball immediately prior to throwing the ball in place of the incantation.
+    key: ability:45:effect
+- #45 Elemental Barrage [note] (Wizard 6)
+    app : The effect is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.
+    book: The declaration is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.
+    key: ability:45:note
+- #46 Empower [limitation] (Bard 2)
+    app : null
+    book: Does not function on Empower, Confidence, or Restoration.
+    key: ability:46:limitation
+- #46 Empower [note] (Bard 2)
+    app : null
+    book: Does not allow a player to have more than their maximum uses of an ability.
+    key: ability:46:note
+- #47 Enlightened Soul [effect] (Healer 5)
+    app : Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.
+    book: Bearer is unaffected by Verbal Magical abilities used at a Range greater than Touch.
+    key: ability:47:effect
+- #48 Entangle [effect] (Druid 1, Healer 2, Wizard 2)
+    app : Target is Stopped for 60 seconds. Engulfing.
+    book: Player struck is Stopped for 60 seconds. Engulfing.
+    key: ability:48:effect
+- #49 Equipment: Armor, 1 Point [type] (Bard 2)
+    app : Neutral
+    book: Trait
+    key: ability:49:type
+- #50 Equipment: Shield, Medium [type] (Bard 5, Healer 3)
+    app : Neutral
+    book: Trait
+    key: ability:50:type
+- #50 Equipment: Shield, Medium [effect] (Bard 5, Healer 3)
+    app : May wield up to a Medium shield.
+    book: May wield up to a Medium shield (but may carry extras).
+    key: ability:50:effect
+- #51 Equipment: Shield, Small [type] (Bard 3, Druid 2, Healer 1)
+    app : Neutral
+    book: Trait
+    key: ability:51:type
+- #51 Equipment: Shield, Small [effect] (Bard 3, Druid 2, Healer 1)
+    app : May wield a Small shield.
+    book: May wield a Small shield (but may carry extras).
+    key: ability:51:effect
+- #52 Equipment: Weapon, Short [type] (Bard 1, Druid 1, Healer 1, Wizard 1)
+    app : Neutral
+    book: Trait
+    key: ability:52:type
+- #53 Essence Graft [limitation] (Druid 5)
+    app : Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with any other similar abilities.
+    book: Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with itself or any other similar abilities.
+    key: ability:53:limitation
+- #54 Evoker [effect] (Wizard 6)
+    app : May not purchase Verbals with a range of 20' or 50'. Elemental Barrage becomes Charge x10.
+    book: Elemental Barrage becomes Charge x10.
+    key: ability:54:effect
+- #54 Evoker [limitation] (Wizard 6)
+    app : null
+    book: May not purchase Verbals with a range of 20' or 50'.
+    key: ability:54:limitation
+- #56 Experienced [type] (Bard 1, Druid 1, Healer 1, Wizard 1)
+    app : Neutral
+    book: Trait
+    key: ability:56:type
+- #57 Extend Immunities: not in the book (Paladin 3)
+    key: ability:57:not-in-book
+- #60 Fireball [effect] (Wizard 4, Anti-Paladin Infernal)
+    app : Fireball will have one of the following effects on the object first struck: 1. A weapon hit is destroyed 2. A Shield hit is subject to Shield Destroying 3. Armor hit with Armor Points remaining is subject to Armor Destroying. 4. A player hit dies.
+    book: This Magic Ball is Weapon Destroying, Armor Destroying, and Shield Destroying. Player hit dies.
+    key: ability:60:effect
+- #61 Force Bolt [effect] (Druid 2, Wizard 1, Monk Mystic)
+    app : Force Bolt will have one of the following effects on the object first struck: 1. A weapon hit is destroyed 2. Armor hit with Armor Points remaining is subject to Armor Breaking. 3. A player hit receives a wound to that hit location.
+    book: This Magic Ball is Weapon Destroying and Armor Breaking. Player hit receives a wound to that hit location.
+    key: ability:61:effect
+- #62 Gift of Air [effect] (Druid 5)
+    app : The effects of any weapon or ammunition which just struck the bearer are ignored, instead the bearer declares "Gift of Air" and becomes Insubstantial. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Bearer may choose to return directly to their base immediately after Gift of Air activates. Melee weapons with the Siege, Armor Breaking, Armor Destroying, Shield Crushing, or Shield Destroying Special Effects will affect the bearer as normal and do not trigger Gift of Air.
+    book: The effects of any weapon or arrow which just struck the bearer are ignored, instead the bearer declares "Gift of Air" and becomes Insubstantial. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Immediately after Gift of Air activates, bearer must choose one of the following: 1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial. 2. Bearer becomes Insubstantial and must return to their base as a Forced Movement effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base Melee weapons with the Siege, Armor Breaking, Armor Destroying, Shield Crushing, or Shield Destroying Special Effects will affect the bearer as normal and do not trigger Gift of Air.
+    key: ability:62:effect
+- #64 Gift of Fire [materials] (Druid 3)
+    app : null
+    book: Red strip and white strip
+    key: ability:64:materials
+- #65 Flame Blade [incantation] (Druid 4)
+    app : "The element of fire shall infuse your weapons" x3
+    book: "The element of fire shall infuse thy weapons" x3
+    key: ability:65:incantation
+- #66 Force Barrier [effect] (Wizard 1)
+    app : Player is Frozen for 10 seconds.
+    book: Caster is Frozen for 10 seconds.
+    key: ability:66:effect
+- #68 Golem [effect] (Druid 4)
+    app : Bearer is Immune to Death. Bearer is Cursed. Bearer can remove a wound via Mend. Bearer may use the caster as an alternate respawn point while the caster is alive. Bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. Non-magical armor worn affected as per Imbue Armor. All Enchantments worn by the Bearer, including Golem, are Persistent while Golem is worn.
+    book: Bearer is Immune to Death. Bearer is Cursed. Bearer can remove a wound via Mend. Bearer may use the caster as an alternate respawn point while the caster is alive. Bearer may treat the caster as an Alternate Base. All Enchantments worn by the Bearer, including Golem, are Persistent while Golem is worn. Golem remains active while the bearer is dead.
+    key: ability:68:effect
+- #68 Golem [limitation] (Druid 4)
+    app : A caster may only have a single Golem Enchantment at a time.
+    book: A caster may only have a single Golem Enchantment at a time and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.
+    key: ability:68:limitation
+- #69 Greater Harden [range]: one app entry is shared by classes the book treats differently
+    app : Other
+    book: Other  (Healer 3)
+    book: Self  (Warrior Juggernaut)
+    key: ability:69:range:shared
+- #69 Greater Harden [effect]: one app entry is shared by classes the book treats differently
+    app : Shields and weapons wielded by the player are affected as per Harden.
+    book: Shields and weapons wielded by the bearer are affected as per Harden.  (Healer 3)
+    book: Shields and weapons wielded by the player are affected as per Harden.  (Warrior Juggernaut)
+    key: ability:69:effect:shared
+- #71 Greater Mend [effect] (Druid 3, Wizard 3, Archer Artificer)
+    app : Will restore all armor points in one location or repair a damaged or broken item.
+    book: Will restore all armor points in one location, repair one armor point in each location, or repair a damaged or broken item.
+    key: ability:71:effect
+- #72 Greater Resurrect [effect] (Healer 5, Paladin 4)
+    app : Target dead player who has not moved more than 5' from where they died is returned to life. Any wounds on the player are healed. Works regardless of any States on the target, and removes Cursed if present.
+    book: Target willing dead player who has not moved more than 5' from where they died is returned to life. Any wounds on the player are healed. Works regardless of any States on the target, and removes Cursed if present.
+    key: ability:72:effect
+- #73 Guardian [effect] (Paladin 6)
+    app : Gain Imbue Shield (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).
+    book: Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).
+    key: ability:73:effect
+- #73 Guardian [limitation] (Paladin 6)
+    app : Loses all instances of Protection from Magic and Extend Immunities. May only have one instance of Imbue Shield active at a time.
+    book: Lose all instances of Protection from Evil and Protection from Magic. May only have one instance of Imbue at a time.
+    key: ability:73:limitation
+- #77 Heart of the Swarm [effect] (Bard 5, Druid 5)
+    app : Bearer is Stopped. Any player on the bearer's team may use the bearer as their respawn point as per the normal game rules. Players respawning at the caster do so by announcing "My life for the swarm." Players on the bearer's team may treat the bearer as a base for the purposes of the effects which require the teammate to go to their base.
+    book: Bearer is Stopped. Friendly players may use the bearer as their respawn point as per the normal game rules. Players respawning at the caster do so by declaring "My life for the swarm." Friendly players may treat the caster as an Alternate Base.
+    key: ability:77:effect
+- #77 Heart of the Swarm [limitation] (Bard 5, Druid 5)
+    app : Players cannot respawn at the bearer if there are living enemy players or a game objective within 20' of the bearer.
+    book: Players cannot respawn at the bearer if there are living enemy players or game objectives within 20' of the bearer.
+    key: ability:77:limitation
+- #78 Heat Weapon [incantation] (Druid 1, Wizard 1)
+    app : "I call upon flame to heat that [type of weapon]" x3
+    book: "I call upon flame to heat thy weapon" x3
+    key: ability:78:incantation
+- #80 Hunter [effect] (Scout 6)
+    app : May wield Great weapons and Javelins. Pick one: -Hold Person becomes 1/Life Charge x3 (m). -Pinning Arrow becomes 2 Arrows / Unlimited (ex)
+    book: May wield Great Weapons and Javelins. Pick one: -Hold Person becomes 1/Life Charge x3 (m). -Pinning Arrow becomes 2 Arrows / Unlimited (ex)
+    key: ability:80:effect
+- #80 Hunter [limitation] (Scout 6)
+    app : May not wield shields. Loses all instances of Release and Evolution.
+    book: May not wield shields. Lose all instances of Release and Evolution.
+    key: ability:80:limitation
+- #80 Hunter [note] (Scout 6)
+    app : You only gain the benefit of an option if you already have that ability.
+    book: Gain the benefit of an option only if that ability was chosen at level 4.
+    key: ability:80:note
+- #81 Imbue Shield: not in the book (Paladin Guardian)
+    key: ability:81:not-in-book
+- #82 Iceball [effect] (Druid 4, Healer 3, Wizard 3)
+    app : Target player becomes Frozen for 60 seconds. Engulfing.
+    book: Player struck is Frozen for 60 seconds. Engulfing.
+    key: ability:82:effect
+- #84 Imbue Armor: not in the book (not used by any class table)
+    key: ability:84:not-in-book
+- #85 Infernal [limitation] (Anti-Paladin 6)
+    app : May not wield shields. Lose all instances of Steal Life Essence.
+    book: May not wield shields and lose all instances of Steal Life Essence.
+    key: ability:85:limitation
+- #87 Inquisitor [effect] (Paladin 6)
+    app : Gain Sacred Blades (Self) 1/Life (ex)
+    book: Gain Sacred Blades (Self) 1/Life (ex).
+    key: ability:87:effect
+- #87 Inquisitor [limitation] (Paladin 6)
+    app : Player loses all instances of Greater Resurrect.
+    book: Lose all instances of Greater Resurrect.
+    key: ability:87:limitation
+- #90 Juggernaut [effect] (Warrior 6)
+    app : Replace Harden with Greater Harden (Self) (ex) at the same frequency. Gain Phoenix Tears (Self) 3/Refresh (ex) (Swift) and Imbue Armor (T).
+    book: Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift). Replace Harden with Greater Harden (Self) (ex) at the same frequency.
+    key: ability:90:effect
+- #90 Juggernaut [limitation] (Warrior 6)
+    app : Loses all instances of Ancestral Armor and True Grit.
+    book: Lose all instances of Ancestral Armor and True Grit.
+    key: ability:90:limitation
+- #92 Lightning Bolt [effect] (Wizard 3)
+    app : A player struck is subject to an Engulfing Stopped effect for 60 seconds. In addition Lightning Bolt will have one of the following effects on the object first struck: 1. A weapon hit is destroyed 2. Armor hit with Armor Points remaining is subject to Armor Breaking. 3. A player hit receives a wound in that hit location.
+    book: This Magic Ball is Weapon Destroying and Armor Breaking. Player hit receives a wound to that hit location. Player struck is Stopped for 60 seconds. Engulfing.
+    key: ability:92:effect
+- #93 Lost [effect] (Bard 5)
+    app : Player becomes Insubstantial and must move directly to their base. Player must end their Insubstantial State as per normal once they reach their base.
+    book: Target player becomes Insubstantial, must move directly to their base. Upon arrival, they must immediately end the effect as per Insubstantial.
+    key: ability:93:effect
+- #93 Lost [note] (Bard 5)
+    app : If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.
+    book: If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.
+    key: ability:93:note
+- #94 Lycanthropy [incantation] (Druid 4)
+    app : "I enchant thee with Lycanthopy" x3
+    book: "I enchant thee with Lycanthropy" x3
+    key: ability:94:incantation
+- #96 Mass Healing [effect] (Healer 6)
+    app : Caster may Heal (m) a player at Touch by stating "I grant thee healing" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    book: Caster may Heal (m) a player at Touch by declaring "I grant thee healing" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: ability:96:effect
+- #96 Mass Healing [note] (Healer 6)
+    app : The effect is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.
+    book: The declaration is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.
+    key: ability:96:note
+- #97 Medium [limitation] (Monk 6)
+    app : May not wear Armor and may not wield Great weapons.
+    book: May not wear Armor nor wield Great weapons.
+    key: ability:97:limitation
+- #98 Mend [effect]: one app entry is shared by classes the book treats differently
+    app : Destroyed or damaged item is repaired, or one point of armor in one location is repaired.
+    book: Destroyed or damaged item is repaired, or one point of armor in one location is repaired.  (Bard 2, Druid 1, Healer 3, Wizard 1)
+    book: Destroyed or damaged item is repaired. One point of armor in one location is repaired.  (Archer 2, Archer Sniper, Scout Apex)
+    key: ability:98:effect:shared
+- #99 Missile Block [effect] (not used by any class table)
+    app : Player may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
+    book: Bearer may block projectiles, including Magic Balls, with their hands and with wielded melee or thrown weapons. Any projectile touched in this way is nullified.
+    key: ability:99:effect
+- #100 Momentum [school]: one app entry is shared by classes the book treats differently
+    app : Sorcery
+    book: Sorcery  (Archer Sniper, Barbarian Berserker)
+    book: Sorcery R:Self  (Warrior Marauder)
+    key: ability:100:school:shared
+- #100 Momentum [range]: one app entry is shared by classes the book treats differently
+    app : Self
+    book: Self  (Archer Sniper, Barbarian Berserker)
+    book: null  (Warrior Marauder)
+    key: ability:100:range:shared
+- #100 Momentum [limitation] (Archer Sniper, Barbarian Berserker, Warrior Marauder)
+    app : Kill trigger.
+    book: Kill Trigger
+    key: ability:100:limitation
+- #101 Mutation: not in the book (not used by any class table)
+    key: ability:101:not-in-book
+- #102 Mystic [effect] (Monk 6)
+    app : Gain Force Bolt 4 Balls / Unlimited (m). Gain Suppression Bolt 2 Balls / Unlimited (m).
+    book: Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).
+    key: ability:102:effect
+- #103 Naturalize Magic [effect] (Druid 6)
+    app : Bearer may cast Dispel Magic (m) by incanting "<player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    book: Bearer may cast Dispel Magic (m) by incanting"<Player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: ability:103:effect
+- #104 Necromancer [effect] (Healer 6)
+    app : All abilities purchased in the Death School become Charge x3. You may have a combined total of five Undead Minion Enchantments.
+    book: All abilities purchased in the Death School become Charge x3. Bearer may have a combined total of five Undead Minion Enchantments.
+    key: ability:104:effect
+- #104 Necromancer [limitation] (Healer 6)
+    app : You may not purchase any abilities from the Protection School.
+    book: Bearer may not purchase any abilities from the Protection School.
+    key: ability:104:limitation
+- #106 Phase Arrow [materials] (Archer 6, Archer Artificer)
+    app : Arrow with gray cover labeled 'Phase'
+    book: Arrow with gray cover labeled 'Phase'.
+    key: ability:106:materials
+- #106 Phase Arrow [effect] (Archer 6, Archer Artificer)
+    app : This arrow does not interact with other ongoing abilities nor Traits. Example: This arrow is not stopped by Stoneskin, Protection from Projectiles, and does not trigger the effects of Gift of Air, Troll Blood, Missile Block, or similar abilities.
+    book: This arrow is Phasing.
+    key: ability:106:effect
+- #106 Phase Arrow [limitation] (Archer 6, Archer Artificer)
+    app : This arrow does not supercede the Frozen, Insubstantial, or Invulnerable States.
+    book: null
+    key: ability:106:limitation
+- #107 Phase Bolt [effect] (Wizard 5)
+    app : This Magic Ball does not interact with other ongoing abilities nor Traits. Example: This Magic Ball is not stopped by Stoneskin, Protection from Projectiles, and does not trigger the effects of Gift of Air, Troll Blood, Missile Block, or similar abilities. Will have one of the following effects: 1. A weapon hit is destroyed 2. Armor hit with Armor Points remaining is subject to Armor Breaking. 3. A player hit receives a wound in that hit location.
+    book: This Magic Ball is Phasing, Weapon Destroying, and Armor Breaking. Player hit receives a wound to that hit location.
+    key: ability:107:effect
+- #107 Phase Bolt [limitation] (Wizard 5)
+    app : Does not supercede the Frozen, Insubstantial, or Invulnerable States.
+    book: null
+    key: ability:107:limitation
+- #108 Phoenix Tears [effect] (Healer 6)
+    app : Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. When the Frozen State is ended, the bearer is affected as follows: 1. All wounds are removed. 2. All States that would be removed by death or Respawning are removed. 3. All Ongoing Effects with a timer expire. 4. All of their carried equipment is fully repaired. 5. All non-persistent enchantments, other than Phoenix Tears, are removed. Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
+    book: Bearer does not die as normal. When the bearer would otherwise die they instead remove all wounds and become Frozen for 30 seconds. If the bearer is still enchanted when the Frozen State elapses or is removed: 1. Remove the Cursed state, if Cursed 2. Repair all carried equipment. 3. Remove all non-persistent enchantments other than Phoenix Tears. 4. Remove a strip. Additionally, Phoenix Tears allows the bearer to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
+    key: ability:108:effect
+- #108 Phoenix Tears [limitation] (Healer 6)
+    app : Phoenix Tears is removed when the last strip is removed. If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.
+    book: May not be worn with Attuned or Essence Graft.
+    key: ability:108:limitation
+- #108 Phoenix Tears [note] (Healer 6)
+    app : null
+    book: Phoenix Tears is removed when the last strip is removed If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.
+    key: ability:108:note
+- #109 Pinning Arrow [materials] (Archer 1, Archer 3, Archer 5, Archer Look The Part, Archer Artificer, Archer Artificer, Scout 4, Scout Hunter)
+    app : Arrow with yellow head cover labeled 'Pinning'
+    book: Arrow with yellow head cover labeled 'Pinning'.
+    key: ability:109:materials
+- #110 Planar Grounding [incantation] (Wizard 2)
+    app : "My power closes the aether to you" x3
+    book: "My power closes the aether to thee" x3
+    key: ability:110:incantation
+- #111 Poison [range]: one app entry is shared by classes the book treats differently
+    app : Self
+    book: Other  (Druid 2)
+    book: Self  (Anti-Paladin 2, Assassin 2, Assassin Look The Part)
+    key: ability:111:range:shared
+- #111 Poison [effect]: one app entry is shared by classes the book treats differently
+    app : The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.
+    book: The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.  (Druid 2, Anti-Paladin 2)
+    book: The next Wound dealt by the bearerwith a wielded melee weapon is Wounds Kill.  (Assassin 2, Assassin Look The Part)
+    key: ability:111:effect:shared
+- #112 Poison Arrow [materials] (Archer 1, Archer 3, Archer 5, Archer Look The Part, Assassin 2)
+    app : Arrow with green head cover labeled 'Poison'
+    book: Arrow with green head cover labeled 'Poison'.
+    key: ability:112:materials
+- #113 Poison Glands [incantation] (Druid 5)
+    app : "Thou shalt secrete poison from thy venemous glands" x3
+    book: "Thou shalt secrete poison from thy venomous glands" x3
+    key: ability:113:incantation
+- #116 Rage [effect] (Barbarian 2, Barbarian 4, Barbarian Look The Part)
+    app : Caster is unaffected by Verbal abilities and their wielded melee weapons are Shield Crushing and Armor Breaking for seven seconds. Caster must count this time out loud, audible to 50'; failure to count ends the effect.
+    book: Caster is unaffected by Verbal abilities and their wielded melee weapons are Shield Crushing and Armor Breaking for seven seconds. Caster must count this time out loud, audible to 50'. Failure to count or starting an Incantation ends the effect.
+    key: ability:116:effect
+- #117 Raider [effect] (Barbarian 6)
+    app : Gain Bear Strength (Self) 1/Life (ex). Look the part becomes an additional use of Brutal Strike.
+    book: Gain Bear Strength (Self) 1/Life (ex). Look the Part becomes an additional use of Brutal Strike.
+    key: ability:117:effect
+- #117 Raider [limitation] (Barbarian 6)
+    app : Loses all instances of Rage.
+    book: Lose all instances of Rage.
+    key: ability:117:limitation
+- #118 Protection from Magic [effect] (Healer 6, Wizard 6)
+    app : Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.
+    book: Bearer is unaffected by Magical abilities from any school. Upon death the bearer is Cursed.
+    key: ability:118:effect
+- #119 Protection from Projectiles [effect] (Healer 4)
+    app : Bearer is unaffected by ammunition, thrown javelins, rocks, and thrown weapons. Engulfing effects from those objects, such as Pinning Arrow, do not affect the player.
+    book: Bearer is unaffected by projectiles other than Magic Balls. Engulfing effects from those projectiles, such as Pinning Arrow, do not affect the bearer.
+    key: ability:119:effect
+- #119 Protection from Projectiles [note] (Healer 4)
+    app : Equipment can still be affected by the above. Does not protect bearer against Magic Balls.
+    book: Equipment can still be affected by the above.
+    key: ability:119:note
+- #120 Raise Dead [range] (Healer 3)
+    app : Touch
+    book: Other
+    key: ability:120:range
+- #120 Raise Dead [effect] (Healer 3)
+    app : Target dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
+    book: Target willing dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
+    key: ability:120:effect
+- #125 Reload [effect] (Archer 1)
+    app : Player becomes Invulnerable and may move about the field retrieving their arrows. The player may remove their Invulnerable State in the location they started or at base by stating, "I return with a full quiver" x3.
+    book: Caster becomes Invulnerable and may move about the field retrieving their arrows. Caster may remove their Invulnerable State in the location they started or at base by declaring, "I return with a full quiver" x3.
+    key: ability:125:effect
+- #125 Reload [limitation] (Archer 1)
+    app : Must stay at least 10' away from other players at all times. A player may not exit Reload at an alternate base location, such as Heart of the Swarm, in this way.
+    book: Must stay at least 10' away from combat at all times.
+    key: ability:125:limitation
+- #125 Reload [note] (Archer 1)
+    app : May ask reeve for assistance in retrieving arrows that are within 10' of other players.
+    book: A player may not exit Reload at an Alternate Base. May ask reeve for assistance in retrieving arrows that are within 10' of other players.
+    key: ability:125:note
+- #126 Restoration [effect] (Bard 4)
+    app : Player has all uses of their per-life abilities restored.
+    book: Target player has all uses of their per-life abilities restored.
+    key: ability:126:effect
+- #127 Resurrect [incantation]: one app entry is shared by classes the book treats differently
+    app : "Sword Cut, spear stab, mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee."
+    book: "Sword Cut, spear stab, mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee."  (Druid 5, Healer 3)
+    book: "Sword Cut, spear stab mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee."  (Monk 5)
+    key: ability:127:incantation:shared
+- #127 Resurrect [effect] (Druid 5, Healer 3, Monk 5)
+    app : Target dead player who has not moved more than 5' from where they died is returned to life. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
+    book: Target willing dead player who has not moved more than 5' from where they died is returned to life. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
+    key: ability:127:effect
+- #128 Sanctuary [effect] (Monk 3)
+    app : Player and their carried equipment are unaffected by hostile actions originating from within 20'. Must Chant "sanctuary". Player may end Sanctuary at any time by ceasing to chant and declaring "No longer in sanctuary" or by picking up a weapon with their hand.
+    book: Caster and their carried equipment are unaffected by hostile actions originating from within 20'. Must Chant "sanctuary". Caster may end Sanctuary at any time by ceasing to chant and declaring "No longer in sanctuary".
+    key: ability:128:effect
+- #128 Sanctuary [limitation] (Monk 3)
+    app : If the player is voluntarily touching (other than blocking) or carrying weapons in any fashion (tucked under arms, tied to thongs, etc) at any point during Sanctuary then they may only voluntarily end Sanctuary within 20' of a friendly base, and must continue chanting until there. Player may not cast this ability while they have any weapons in hand. Cannot interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. May not come within 20' of a non-friendly base.
+    book: Caster may not come within 20' of an unfriendly base, interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. If the caster voluntarily carries or touches a weapon in any fashion (other than blocking) at any point during Sanctuary, they may only voluntarily end Sanctuary at base and must continue chanting until there.
+    key: ability:128:limitation
+- #129 Scavenge [effect] (Warrior 2)
+    app : Destroyed or damaged item is repaired, or one point of armor in one location is repaired.
+    book: A destroyed or damaged item carried by the caster is repaired, or one point of armor in one of the caster's hit locations is repaired.
+    key: ability:129:effect
+- #130 Sever Spirit [effect] (Healer 2, Monk Medium)
+    app : May only target dead players. Player is Cursed. Any Enchantments on the player are removed.
+    book: Target dead player is Cursed. Any Enchantments on the player are removed. Will always remove enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments.
+    key: ability:130:effect
+- #130 Sever Spirit [limitation] (Healer 2, Monk Medium)
+    app : null
+    book: Target must be dead when the caster begins the Incantation.
+    key: ability:130:limitation
+- #130 Sever Spirit [note] (Healer 2, Monk Medium)
+    app : Will always remove enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments.
+    book: null
+    key: ability:130:note
+- #131 Shadow Step [effect] (Assassin 1, Scout 3)
+    app : Player becomes Insubstantial. Shadow Step may be cast while moving.
+    book: Caster becomes Insubstantial. Shadow Step may be cast while moving.
+    key: ability:131:effect
+- #132 Shake It Off [effect] (Warrior 5)
+    app : 10 seconds after casting Shake It Off the player may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the player is alive, even while the player would otherwise be prevented from casting abilities by Stunned, Suppressed, or similar.
+    book: 10 seconds after casting Shake It Off the caster may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the caster is alive, even while the caster would otherwise be prevented from casting abilities by Stunned, Suppressed, or similar.
+    key: ability:132:effect
+- #132 Shake It Off [note] (Warrior 5)
+    app : null
+    book: Immunity to Shake It Off only matters when the ability is cast, not after 10 seconds.
+    key: ability:132:note
+- #134 Shove [effect] (Bard 1, Healer 2, Wizard 1)
+    app : Target player is moved back 20' in a straight line away from the caster. Works on Stopped players. If the caster is the target, the caster may choose the direction they move.
+    book: Target player is moved back 20' in a straight line away from the caster. Works on Stopped and Stunned players. If the caster is the target, the caster may choose the direction they move.
+    key: ability:134:effect
+- #134 Shove [note] (Bard 1, Healer 2, Wizard 1)
+    app : null
+    book: This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.
+    key: ability:134:note
+- #136 Sleight of Mind [range]: one app entry is shared by classes the book treats differently
+    app : Other
+    book: Other  (Bard 4)
+    book: Self  (Scout Apex)
+    key: ability:136:range:shared
+- #137 Snaring Vines [incantation] (Druid 6)
+    app : "The hands of the earth rise to your bidding" x3
+    book: "The hands of the earth rise to thy bidding" x3
+    key: ability:137:incantation
+- #137 Snaring Vines [effect] (Druid 6)
+    app : Bearer may cast Hold Person (m) by incanting "<player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    book: Bearer may cast Hold Person (m) by incanting "<Player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: ability:137:effect
+- #138 Shatter Weapon [incantation] (Wizard 3)
+    app : "My power destroys thy [type of weapon]" x3
+    book: "My power destroys thy weapon" x3
+    key: ability:138:incantation
+- #139 Sniper [effect] (Archer 6)
+    app : May physically carry any number of Specialty Arrows of each type. The frequency of each type of Specialty Arrow ability becomes 1 Arrow/Life Charge x3. Gain Momentum Unlimited (ex) (Ambulant). Look the part becomes Mend 1/Life.
+    book: May physically carry any number of Specialty Arrows of each type. The frequency of each type of Specialty Arrow ability becomes 1 Arrow/Life Charge x3. Gain Momentum Unlimited (ex) (Ambulant). Look the Part becomes Mend 1/Life (ex).
+    key: ability:139:effect
+- #141 Song of Deflection [effect] (Bard 4)
+    app : Bearer is unaffected by ammunition, thrown Javelins, Rocks, and thrown weapons. Engulfing effects from those objects, such as Pinning Arrow, do not affect the player. Bearer must Chant "Song of Deflection" or sing a song of their acrobatic prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    book: Bearer is unaffected by projectiles other than Magic Balls. Engulfing effects from those projectiles, such as Pinning Arrow, do not affect the bearer. Bearer must Chant "Song of Deflection" or sing a song of their acrobatic prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    key: ability:141:effect
+- #141 Song of Deflection [note] (Bard 4)
+    app : Does not protect the bearer against Magic Balls.
+    book: Equipment can still be affected by the above.
+    key: ability:141:note
+- #145 Song of Power [effect] (Bard 4)
+    app : Friendly players within 20' of the bearer have their Charging Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is Stopped. Bearer must Chant "Song of Power" or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    book: Friendly players within 20' of the bearer have their Charge Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is Stopped. Bearer must Chant "Song of Power" or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    key: ability:145:effect
+- #145 Song of Power [limitation] (Bard 4)
+    app : Players can only benefit from one instance of Song of Power at a time.
+    book: Players can only benefit from one instance of Song of Power at a time. Song of Power ends if the bearer moves from their starting location.
+    key: ability:145:limitation
+- #146 Song of Survival [effect] (Bard 5)
+    app : When the bearer would otherwise die, they instead declare "Song of Survival" and become Insubstantial. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Bearer may choose to return directly to their base immediately after Song of Survival activates. Bearer must Chant "Song of Survival" or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    book: When the bearer would otherwise die, they instead declare "Song of Survival" and become Insubstantial. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Immediately after Song of Survival activates, bearer must choose one of the following: 1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial. 2. Bearer becomes Insubstantial and must return to their base as a Forced Movement effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base. Bearer must Chant "Song of Survival" or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    key: ability:146:effect
+- #147 Song of Visit [effect] (Bard 2)
+    app : Bearer cannot be wounded and is Immune to all Schools. Bearer is Stopped. Bearer must Chant "Song of Visit" or sing a song regarding their general good nature and friendly disposition. Singing in place of the normal Chant is still a Chant and must follow all Chant rules. When Song of Visit is removed player becomes Insubstantial and must immediately move directly to their base. Upon arrival, they must immediately end the effect as per Insubstantial.'
+    book: Bearer is Stopped and Invulnerable. Bearer must Chant "Song of Visit" or sing a song regarding their general good nature and friendly disposition. Singing in place of the normal Chant is still a Chant and must follow all Chant rules. Immediately when Song of Visit is removed, the bearer becomes Invulnerable and must move directly to their base as a Forced Movement effect. Upon arrival, bearer must declare "I return from my visit," at which point the Invulnerable state is removed and the Forced Movement effect ends.
+    key: ability:147:effect
+- #147 Song of Visit [limitation] (Bard 2)
+    app : Bearer may not wield weapons, interact with game objects, impede play, gain further Enchantments, or target any player.
+    book: Bearer may not impede play.
+    key: ability:147:limitation
+- #147 Song of Visit [note] (Bard 2)
+    app : This Enchantment can be removed by Dispel Magic and similar abilities. If the Insubstantial State is ended, the rest of the effect is ended as well.
+    book: null
+    key: ability:147:note
+- #149 Sphere of Annihilation [effect] (Wizard 6)
+    app : Sphere of Annihilation ignores armor and enchantments and will have one of the following effects on the object first struck: 1. A weapon struck is destroyed 2. A shield struck is subject to Shield Destroying. 3. A player struck dies and is Cursed.
+    book: This Magic Ball is Weapon Destroying, Shield Destroying, and ignores armor and Enchantments. Player hit dies and is Cursed.
+    key: ability:149:effect
+- #149 Sphere of Annihilation [note] (Wizard 6)
+    app : Does not ignore Traits, such as Missile Block.
+    book: Because Sphere of Annihilation ignores Enchantments, a player enchanted with Phoenix Tears would remain dead after being killed, and an Imbued Shield would still be destroyed.
+    key: ability:149:note
+- #151 Steal Life Essence [effect] (Healer 5, Wizard 5, Anti-Paladin 3)
+    app : Caster may heal a wound or instantly Charge an ability. May only be used on a dead player. That player is Cursed.
+    book: Target dead player is Cursed. Caster may heal a wound or instantly Charge an ability.
+    key: ability:151:effect
+- #151 Steal Life Essence [limitation] (Healer 5, Wizard 5, Anti-Paladin 3)
+    app : Does not work on Cursed players. The caster does not gain the effect if the dead player is unaffected.
+    book: Does not work on Cursed players.
+    key: ability:151:limitation
+- #151 Steal Life Essence [note] (Healer 5, Wizard 5, Anti-Paladin 3)
+    app : In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation.
+    book: Caster will always benefit if successfully cast on a valid target, regardless of the caster's Traits, States, Immunities, Ongoing Effects, or Enchantments. In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation.
+    key: ability:151:note
+- #155 Summoner [limitation] (Druid 6)
+    app : May not purchase Verbals with a range other than Touch or Self. May not purchase equipment beyond 2nd level.
+    book: May not purchase Verbals with a range of 20' or 50'. May not purchase equipment beyond 2nd level.
+    key: ability:155:limitation
+- #157 Suppression Arrow [materials] (Archer 4, Archer Artificer)
+    app : Arrow with purple head cover labeled 'Suppression'
+    book: Arrow with purple head cover labeled 'Suppression'.
+    key: ability:157:materials
+- #158 Suppression Bolt [effect] (Wizard 2, Monk Mystic)
+    app : Target is Suppressed for 60 seconds. Engulfing.
+    book: Player struck is Suppressed for 60 seconds. Engulfing.
+    key: ability:158:effect
+- #160 Teleport [note] (Druid 4, Healer 4, Wizard 2)
+    app : If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.
+    book: If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.
+    key: ability:160:note
+- #161 Terror [effect] (Bard 4, Anti-Paladin 5, Anti-Paladin Look The Part)
+    app : Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 50' away from the caster unless forced there by another ability. Lasts 30 seconds.
+    book: Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 50' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.
+    key: ability:161:effect
+- #161 Terror [note] (Bard 4, Anti-Paladin 5, Anti-Paladin Look The Part)
+    app : If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated.
+    book: If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect.
+    key: ability:161:note
+- #162 Throw [effect] (Wizard 3)
+    app : Target player is moved 50' in a straight line away from the caster. Works on Stopped players. If the caster is the target, the caster may choose the direction they move.
+    book: Target player is moved back 50' in a straight line away from the caster. Works on Stopped and Stunned players. If the caster is the target, the caster may choose the direction they move.
+    key: ability:162:effect
+- #162 Throw [note] (Wizard 3)
+    app : null
+    book: This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.
+    key: ability:162:note
+- #165 Troll Blood [effect] (Druid 5)
+    app : Enchanted player does not die as normal. When the player would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.
+    book: Bearer does not die as normal. When the bearer would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.
+    key: ability:165:effect
+- #166 True Grit [incantation] (Warrior 3)
+    app : "The wicked flee when I pursue"
+    book: "The wicked flee when I pursue" immediately after dying
+    key: ability:166:incantation
+- #166 True Grit [effect] (Warrior 3)
+    app : Player returns to life with their wounds healed and is immediately Frozen for 30 seconds
+    book: Caster returns to life with their wounds healed and is immediately Frozen for 30 seconds.
+    key: ability:166:effect
+- #166 True Grit [note] (Warrior 3)
+    app : Enchantments on the player are retained.
+    book: Enchantments on the caster are retained.
+    key: ability:166:note
+- #167 Undead Minion [incantation] (Healer 5)
+    app : "By the power of my will, arise my minion!" x5
+    book: "Cheat thy death and arise, my undead minion!" x5
+    key: ability:167:incantation
+- #167 Undead Minion [effect] (Healer 5)
+    app : Bearer is Cursed and cannot respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) white can only be cast with the bearer as the target and ignores the requirement for the bearer to have not movedd from where they died. For the duration of the Enchantment, the bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. This Enchantment is Persistent, and remains active while the bearer is dead.
+    book: Bearer is Cursed and cannot Respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) which can only be cast with the bearer as the target, and ignores the requirement for the bearer to have not moved from where they died. Bearer may treat the caster as an Alternate Base. This enchantment is Persistent, and remains active while the bearer is dead.
+    key: ability:167:effect
+- #167 Undead Minion [limitation] (Healer 5)
+    app : The caster may not have more than three Undead Minion Enchantments.
+    book: The caster may not have more than three Undead Minion Enchantments and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.
+    key: ability:167:limitation
+- #168 Vampirism [effect] (Wizard 4)
+    app : Player gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.
+    book: Bearer gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.
+    key: ability:168:effect
+- #169 Void Touched [range]: one app entry is shared by classes the book treats differently
+    app : Other
+    book: Other  (Wizard 5)
+    book: Self  (Anti-Paladin Corruptor)
+    key: ability:169:range:shared
+- #169 Void Touched [effect] (Wizard 5, Anti-Paladin Corruptor)
+    app : Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. May still benefit from their own Steal Life Essence. Player is Cursed.
+    book: Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. Bearer is Cursed.
+    key: ability:169:effect
+- #170 Ward Self: not in the book (not used by any class table)
+    key: ability:170:not-in-book
+- #172 Warlock [effect] (Wizard 6)
+    app : Each Verbal purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.
+    book: Verbals and Magic Balls purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.
+    key: ability:172:effect
+- #172 Warlock [limitation] (Wizard 6)
+    app : Player may not purchase Verbals from any School other than the Death and Flame Schools.
+    book: Player may not purchase Verbals or Magic Balls from any School other than the Death and Flame Schools.
+    key: ability:172:limitation
+- #174 Wounding [note] (Wizard 4)
+    app : Wounding targets the player but affects the Hit Location. Visibility can be drawn to any part of the player, not just the desired Hit Location.
+    book: Wounding targets the player but affects the hit location. Visibility can be drawn to any part of the player, not just the desired hit location.
+    key: ability:174:note
+- #175 Equipment: Weapon, Long [type] (Bard 4, Druid 4, Wizard 5)
+    app : Neutral
+    book: Trait
+    key: ability:175:type
+- #176 Equipment: Weapon, Hinged [type] (Healer 2)
+    app : Neutral
+    book: Trait
+    key: ability:176:type
+- #177 Equipment: Weapon, Great [type] (Druid 5)
+    app : Neutral
+    book: Trait
+    key: ability:177:type
+- #180 Imbue Weapon: not in the book (not used by any class table)
+    key: ability:180:not-in-book
+- #181 Rogue [effect] (Assassin 6)
+    app : Regain a use of Coup de Grace upon killing a player with a thrown weapon.
+    book: Regain a use of Coup de Grace upon killing an enemy with a thrown weapon.
+    key: ability:181:effect
+- #181 Rogue [limitation] (Assassin 6)
+    app : May not wield Long weapons or Bows.
+    book: May not wield Bows nor Long weapons.
+    key: ability:181:limitation
+- #182 Immune to Command: not in the book (Anti-Paladin 1, Barbarian 1, Paladin 1)
+    key: ability:182:not-in-book
+- #183 Immune to Flame: not in the book (Anti-Paladin 1)
+    key: ability:183:not-in-book
+- #184 Immune to Subdual: not in the book (Barbarian 1)
+    key: ability:184:not-in-book
+- #185 Immune to Death: not in the book (Paladin 1)
+    key: ability:185:not-in-book
+- #186 Equipment: Armor, 1 Point [type] (Bard 6)
+    app : Neutral
+    book: Trait
+    key: ability:186:type
+- #188 Ancestral Armor [limitation] (Warrior 6)
+    app : Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.
+    book: null
+    key: ability:188:limitation
+- #188 Ancestral Armor [note] (Warrior 6)
+    app : Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.
+    book: Engulfing Effects that do not strike the bearer's armor, abilities that ignore armor entirely, and abilities that have been entirely negated due to Ability Order do not trigger Ancestral Armor. Phasing equipment interacts with armor worn by the bearer as though Ancestral Armor was not present.
+    key: ability:188:note
+- #189 Flame Blade [incantation] (Anti-Paladin 6)
+    app : "The element of fire shall infuse your weapons" x3
+    book: "The element of fire shall infuse thy weapons" x3
+    key: ability:189:incantation
+- #190 Teleport [note] (Assassin 5)
+    app : If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.
+    book: If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.
+    key: ability:190:note
+- #191 Trickery [type] (Assassin 1)
+    app : Trait
+    book: Granted as a Trait
+    key: ability:191:type
+- #191 Trickery [school] (Assassin 1)
+    app : null
+    book: Sorcery
+    key: ability:191:school
+- #191 Trickery [range] (Assassin 1)
+    app : null
+    book: Self
+    key: ability:191:range
+- #192 Berserk [type] (Barbarian 1)
+    app : Trait
+    book: Granted as a Trait
+    key: ability:192:type
+- #192 Berserk [school] (Barbarian 1)
+    app : null
+    book: Sorcery
+    key: ability:192:school
+- #192 Berserk [range] (Barbarian 1)
+    app : null
+    book: Self
+    key: ability:192:range
+- #193 Enlightened Soul [type] (Monk 1)
+    app : Trait
+    book: Granted as a Trait
+    key: ability:193:type
+- #193 Enlightened Soul [school] (Monk 1)
+    app : null
+    book: Protection
+    key: ability:193:school
+- #193 Enlightened Soul [range] (Monk 1)
+    app : null
+    book: Self
+    key: ability:193:range
+- #193 Enlightened Soul [effect] (Monk 1)
+    app : Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.
+    book: Bearer is unaffected by Verbal Magical abilities used at a Range greater than Touch.
+    key: ability:193:effect
+- #194 Missile Block [type] (Monk 1)
+    app : Trait
+    book: Granted as a Trait
+    key: ability:194:type
+- #194 Missile Block [school] (Monk 1)
+    app : null
+    book: Protection
+    key: ability:194:school
+- #194 Missile Block [range] (Monk 1)
+    app : null
+    book: Self
+    key: ability:194:range
+- #194 Missile Block [effect] (Monk 1)
+    app : Player may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
+    book: Bearer may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
+    key: ability:194:effect
+- #195 Protection from Magic [effect] (Paladin 6)
+    app : Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.
+    book: Bearer is unaffected by Magical abilities from any school. Upon death the bearer is Cursed.
+    key: ability:195:effect
+- #196 Evolution [type] (Scout 5)
+    app : Trait
+    book: Granted as a Trait
+    key: ability:196:type
+- #196 Evolution [school] (Scout 5)
+    app : null
+    book: Sorcery
+    key: ability:196:school
+- #196 Evolution [range] (Scout 5)
+    app : null
+    book: Self
+    key: ability:196:range
+- #198 Harden [range] (Warrior 1)
+    app : Self
+    book: Other
+    key: ability:198:range
+- #199 Imbue Armor: not in the book (Warrior Juggernaut)
+    key: ability:199:not-in-book
+- #200 Phoenix Tears [incantation] (Warrior Juggernaut)
+    app : "May the tears of the phoenix wash over thee"
+    book: "May the tears of the phoenix wash over thee" x3
+    key: ability:200:incantation
+- #200 Phoenix Tears [effect] (Warrior Juggernaut)
+    app : Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. When the Frozen State is ended, the bearer is affected as follows: 1. All wounds are removed. 2. All States that would be removed by death or Respawning are removed. 3. All Ongoing Effects with a timer expire. 4. All of their carried equipment is fully repaired. 5. All non-persistent enchantments, other than Phoenix Tears, are removed. Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
+    book: Bearer does not die as normal. When the bearer would otherwise die they instead remove all wounds and become Frozen for 30 seconds. If the bearer is still enchanted when the Frozen State elapses or is removed: 1. Remove the Cursed state, if Cursed 2. Repair all carried equipment. 3. Remove all non-persistent enchantments other than Phoenix Tears. 4. Remove a strip. Additionally, Phoenix Tears allows the bearer to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
+    key: ability:200:effect
+- #200 Phoenix Tears [limitation] (Warrior Juggernaut)
+    app : Phoenix Tears is removed when the last strip is removed. If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.
+    book: May not be worn with Attuned or Essence Graft.
+    key: ability:200:limitation
+- #200 Phoenix Tears [note] (Warrior Juggernaut)
+    app : null
+    book: Phoenix Tears is removed when the last strip is removed If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.
+    key: ability:200:note
+- #201 Poison Arrow [materials] (Assassin Look The Part)
+    app : Arrow with green head cover labeled 'Poison'
+    book: Arrow with green head cover labeled 'Poison'.
+    key: ability:201:materials
+
+== Caster tables (52)
+- Bard 1: Equipment: Weapon, Short type Neutral, book table Trait
+    key: caster:Bard:52:type
+- Bard 1: Equipment: Weapon, Short school null, book table Neutral
+    key: caster:Bard:52:school
+- Bard 1: Experienced type Neutral, book table Trait
+    key: caster:Bard:56:type
+- Bard 2: Equipment: Armor, 1 Point type Neutral, book table Trait
+    key: caster:Bard:49:type
+- Bard 2: Equipment: Armor, 1 Point school null, book table Neutral
+    key: caster:Bard:49:school
+- Bard 3: Equipment: Shield, Small type Neutral, book table Trait
+    key: caster:Bard:51:type
+- Bard 3: Equipment: Shield, Small school null, book table Neutral
+    key: caster:Bard:51:school
+- Bard 4: Equipment: Weapon, Long type Neutral, book table Trait
+    key: caster:Bard:175:type
+- Bard 4: Equipment: Weapon, Long school null, book table Neutral
+    key: caster:Bard:175:school
+- Bard 5: Equipment: Shield, Medium type Neutral, book table Trait
+    key: caster:Bard:50:type
+- Bard 5: Equipment: Shield, Medium school null, book table Neutral
+    key: caster:Bard:50:school
+- Bard 6: Equipment: Armor, 1 Point type Neutral, book table Trait
+    key: caster:Bard:186:type
+- Bard 6: Equipment: Armor, 1 Point school null, book table Neutral
+    key: caster:Bard:186:school
+- Druid 1: Equipment: Weapon, Short type Neutral, book table Trait
+    key: caster:Druid:52:type
+- Druid 1: Equipment: Weapon, Short school null, book table Neutral
+    key: caster:Druid:52:school
+- Druid 1: Experienced type Neutral, book table Trait
+    key: caster:Druid:56:type
+- Druid 1: Imbue Armor (#84) is not on the book's Druid 1 list
+    key: caster:Druid:84:level
+- Druid 1: the book has Harden Armor (cost 1, max -, 1/Life), the app does not
+    key: caster:Druid:L1:Harden Armor:missing
+- Druid 2: Equipment: Shield, Small type Neutral, book table Trait
+    key: caster:Druid:51:type
+- Druid 2: Equipment: Shield, Small school null, book table Neutral
+    key: caster:Druid:51:school
+- Druid 4: Equipment: Weapon, Long type Neutral, book table Trait
+    key: caster:Druid:175:type
+- Druid 4: Equipment: Weapon, Long school null, book table Neutral
+    key: caster:Druid:175:school
+- Druid 5: Equipment: Weapon, Great type Neutral, book table Trait
+    key: caster:Druid:177:type
+- Druid 5: Equipment: Weapon, Great school null, book table Neutral
+    key: caster:Druid:177:school
+- Druid 6: Avatar of Nature costs 1, book 2
+    key: caster:Druid:19:cost
+- Druid 6: Imbue Weapon (#180) is not on the book's Druid 6 list
+    key: caster:Druid:180:level
+- Druid 6: the book has Toxic Blades (cost 1, max -, 1/Refresh), the app does not
+    key: caster:Druid:L6:Toxic Blades:missing
+- Healer 1: Equipment: Shield, Small type Neutral, book table Trait
+    key: caster:Healer:51:type
+- Healer 1: Equipment: Shield, Small school null, book table Neutral
+    key: caster:Healer:51:school
+- Healer 1: Equipment: Weapon, Short type Neutral, book table Trait
+    key: caster:Healer:52:type
+- Healer 1: Equipment: Weapon, Short school null, book table Neutral
+    key: caster:Healer:52:school
+- Healer 1: Experienced type Neutral, book table Trait
+    key: caster:Healer:56:type
+- Healer 2: Equipment: Weapon, Hinged type Neutral, book table Trait
+    key: caster:Healer:176:type
+- Healer 2: Equipment: Weapon, Hinged school null, book table Neutral
+    key: caster:Healer:176:school
+- Healer 3: Equipment: Shield, Medium type Neutral, book table Trait
+    key: caster:Healer:50:type
+- Healer 3: Equipment: Shield, Medium school null, book table Neutral
+    key: caster:Healer:50:school
+- Healer 4: Blessing Against Harm max -, book 2
+    key: caster:Healer:25:max
+- Healer 4: Blessing Against Harm frequency 1/Refresh, book 1/Life
+    key: caster:Healer:25:frequency
+- Healer 4: Imbue Shield (#81) is not on the book's Healer 4 list
+    key: caster:Healer:81:level
+- Healer 4: the book has Imbue (cost 1, max 2, 2/Refresh), the app does not
+    key: caster:Healer:L4:Imbue:missing
+- Healer 5: Blessed Aura max -, book 2
+    key: caster:Healer:23:max
+- Healer 5: Blessed Aura frequency 1/Refresh, book 1/Life
+    key: caster:Healer:23:frequency
+- Healer 6: Necromancer costs 1, book 2
+    key: caster:Healer:104:cost
+- Wizard 1: Equipment: Weapon, Short type Neutral, book table Trait
+    key: caster:Wizard:52:type
+- Wizard 1: Equipment: Weapon, Short school null, book table Neutral
+    key: caster:Wizard:52:school
+- Wizard 1: Experienced type Neutral, book table Trait
+    key: caster:Wizard:56:type
+- Wizard 4: Icy Blast max -, book 4
+    key: caster:Wizard:83:max
+- Wizard 4: Shatter max -, book 4
+    key: caster:Wizard:133:max
+- Wizard 5: Equipment: Weapon, Long type Neutral, book table Trait
+    key: caster:Wizard:175:type
+- Wizard 5: Equipment: Weapon, Long school null, book table Neutral
+    key: caster:Wizard:175:school
+- Wizard 5: Ward Self (#170) is not on the book's Wizard 5 list
+    key: caster:Wizard:170:level
+- Wizard 5: the book has Blessing Against Harm (cost 1, max 2, 1/Refresh), the app does not
+    key: caster:Wizard:L5:Blessing Against Harm:missing
+
+== Martial tables (13)
+- Archer 4: Suppression Arrow: frequency 1 Arrow / Unlimited, book 2 Arrows / Unlimited
+    key: martial:Archer:L4:base:157
+- Archer 6: Phase Arrow: frequency 1 Arrow / Unlimited, book 2 Arrows / Unlimited
+    key: martial:Archer:L6:base:106
+- Monk 2: Banish: tags (ex), book (m)
+    key: martial:Monk:L2:base:13
+- Monk 6: Innate: frequency 1/Life, book 2/Life
+    key: martial:Monk:L6:base:86
+- Paladin 3: app has Extend Immunities (Other) 1/Refresh Charge x5 (ex), the book does not
+    key: martial:Paladin:L3:base:57:extra
+- Paladin 3: the book has Protection from Evil 1/Refresh Charge x5 (ex), the app does not
+    key: martial:Paladin:L3:base:Protection from Evil:missing
+- Scout 1: the book has Evolution (T), the app does not
+    key: martial:Scout:L1:base:Evolution:missing
+- Scout 2: Heal: frequency 1/Life, book 1/Life Charge x5
+    key: martial:Scout:L2:base:75
+- Scout 5: app has Evolution (T), the book does not
+    key: martial:Scout:L5:base:196:extra
+- Scout 5: the book has Heal 1/Life Charge x5 (ex), the app does not
+    key: martial:Scout:L5:base:Heal:missing
+- Scout 5: the book has Release 1/Life Charge x3 (ex), the app does not
+    key: martial:Scout:L5:base:Release:missing
+- Scout Look The Part: Heal: frequency 1/Life, book 1/Life Charge x5
+    key: ltp:Scout:75
+- Warrior 5: Shake It Off: frequency 1/Refresh Charge x3, book 1/Life Charge x3
+    key: martial:Warrior:L5:base:132
+
+== Archetypes (8)
+- Archer Artificer: app grants "Phase Arrow 1 Arrow / Unlimited (ex)", not found in the book's Artificer text
+    book: May wield a Small shield. Gain Greater Mend 2/Refresh Charge x10 (ex). Mend becomes 2/Life Charge x3 (ex). Casting Mend on weapons or shields does not consume a use of Mend. Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    key: archetype:Artificer:_SPELLS:106
+- Archer Artificer: app grants "Suppression Arrow 1 Arrow / Unlimited (ex)", not found in the book's Artificer text
+    book: May wield a Small shield. Gain Greater Mend 2/Refresh Charge x10 (ex). Mend becomes 2/Life Charge x3 (ex). Casting Mend on weapons or shields does not consume a use of Mend. Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    key: archetype:Artificer:_SPELLS:157
+- Archer Artificer: app grants "Pinning Arrow 1 Arrow / Unlimited (ex)", not found in the book's Artificer text
+    book: May wield a Small shield. Gain Greater Mend 2/Refresh Charge x10 (ex). Mend becomes 2/Life Charge x3 (ex). Casting Mend on weapons or shields does not consume a use of Mend. Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    key: archetype:Artificer:_LOOKTHEPART_SPELL:109
+- Barbarian Raider: app grants "Brutal Strike (Unlimited) 1/Life Charge x3 (ex) (Ambulant)", not found in the book's Raider text
+    book: Gain Bear Strength (Self) 1/Life (ex). Look the Part becomes an additional use of Brutal Strike. Lose all instances of Rage.
+    key: archetype:Raider:_LOOKTHEPART_SPELL:32
+- Monk Mystic: app grants "Force Bolt 4 Balls / Unlimited (m)", not found in the book's Mystic text
+    book: Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m). May not wield Heavy Thrown. Lose all instances of Resurrect.
+    key: archetype:Mystic:_SPELLS:61
+- Paladin Guardian: app grants "Imbue Shield (Touch) 1/Life (m)", not found in the book's Guardian text
+    book: Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex). Lose all instances of Protection from Evil and Protection from Magic. May only have one instance of Imbue at a time.
+    key: archetype:Guardian:_SPELLS:81
+- Warrior Juggernaut: app grants "Greater Harden (Self) 1/Life (ex)", not found in the book's Juggernaut text
+    book: Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift). Replace Harden with Greater Harden (Self) (ex) at the same frequency. Lose all instances of Ancestral Armor and True Grit.
+    key: archetype:Juggernaut:_SPELLS:69
+- Warrior Juggernaut: app grants "Imbue Armor (T)", not found in the book's Juggernaut text
+    book: Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift). Replace Harden with Greater Harden (Self) (ex) at the same frequency. Lose all instances of Ancestral Armor and True Grit.
+    key: archetype:Juggernaut:_SPELLS:199
+
+== Equipment (6)
+- Anti-Paladin Look The Part text: app "Terror 1/Life", book "Terror 1/Life (m)"
+    key: equipment:Anti-Paladin:lookThePart
+- Archer weapons: app "Daggers, Short, Bow", book "Dagger, Short, Bow"
+    key: equipment:Archer:weapons
+- Archer Look The Part text: app "Pick One: Destruction Arrow Poison Arrow Pinning Arrow, 1 Arrow / Unlimited (ex)", book "Pick One Ability: Destruction Arrow, Poison Arrow, Pinning Arrow; 1 Arrow / Unlimited (ex)"
+    key: equipment:Archer:lookThePart
+- Assassin Look The Part text: app "Pick One: Poison (Self) 1/Life Charge x3, Poison Arrow - 1 Arrow / Unlimited (ex)", book "Pick one: Poison (Self) 1/Life Charge x3 (ex) Poison Arrow - 1 Arrow / Unlimited (ex)"
+    key: equipment:Assassin:lookThePart
+- Barbarian Look The Part text: app "Rage 1/Refresh Charge x10 (ex)", book "Rage 1/Refresh Charge x10 (ex) (Ambulant)"
+    key: equipment:Barbarian:lookThePart
+- Scout Look The Part text: app "Heal 1/Life (ex)", book "Heal 1/Life Charge x5 (ex)"
+    key: equipment:Scout:lookThePart
+
+== Found in the PDF (143)
+- #1 Abeyance [effect] is not in the PDF text word for word
+    app : Target is Stunned for 60 seconds. Ignores armor.
+    key: pdf:1:effect
+- #2 Adaptive Blessing [effect] is not in the PDF text word for word
+    app : Bearer becomes Resistant to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting. Does not count towards a players Enchantment limit.
+    key: pdf:2:effect
+- #4 Adrenaline [effect] is not in the PDF text word for word
+    app : Player heals a wound.
+    key: pdf:4:effect
+- #6 Ambulant [effect] is not in the PDF text word for word
+    app : An incantation may be said while moving.
+    key: pdf:6:effect
+- #7 Ancestral Armor [incantation] is not in the PDF text word for word
+    app : "May this armor protect thee from all forms of harm. May the flames of the fire not burn thee. May the bolts from the heavens not strike thee. May the arrows of your enemies not pierce thee. May this armor protect thee from all forms of harm."
+    key: pdf:7:incantation
+- #7 Ancestral Armor [limitation] is not in the PDF text word for word
+    app : Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.
+    key: pdf:7:limitation
+- #7 Ancestral Armor [note] is not in the PDF text word for word
+    app : Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.
+    key: pdf:7:note
+- #8 Agoraphobia [effect] is not in the PDF text word for word
+    app : Target must remain at least 20' away from all other living players unless forced there by another ability. Lasts 30 seconds.
+    key: pdf:8:effect
+- #9 Apex [limitation] is not in the PDF text word for word
+    app : Loses all instances of Evolution, Hold Person, Pinning Arrow.
+    key: pdf:9:limitation
+- #10 Artificer [limitation] is not in the PDF text word for word
+    app : Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 1 Arrow / Unlimited (ex) - Suppression Arrow 1 Arrow/ Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    key: pdf:10:limitation
+- #13 Banish [effect] is not in the PDF text word for word
+    app : Target Insubstantial player must return to their base where their Insubstantial State immediately ends.
+    key: pdf:13:effect
+- #15 Battlefield Triage [effect] is not in the PDF text word for word
+    app : Bearer may cast Heal (m) by incanting "<Player> thou art made whole" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: pdf:15:effect
+- #17 Attuned [limitation] is not in the PDF text word for word
+    app : This ability may not be used in conjunction with any other similar ability.
+    key: pdf:17:limitation
+- #19 Avatar of Nature [effect] is not in the PDF text word for word
+    app : All the casters Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.
+    key: pdf:19:effect
+- #20 Awe [effect] is not in the PDF text word for word
+    app : Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another ability. Lasts 30 seconds.
+    key: pdf:20:effect
+- #22 Berserker [limitation] is not in the PDF text word for word
+    app : May not wear Armor, and loses all instances of Blood and Thunder.
+    key: pdf:22:limitation
+- #23 Blessed Aura [effect] is not in the PDF text word for word
+    app : Resistant to all effects from the next source which would inflict a wound, death, State, or negatively affect them or their carried equipment. Does not trigger against effects cast by the player.
+    key: pdf:23:effect
+- #25 Blessing Against Harm [effect] is not in the PDF text word for word
+    app : Resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the player.
+    key: pdf:25:effect
+- #26 Blessing Against Wounds [effect] is not in the PDF text word for word
+    app : Resistant to wounds. Does not count towards a players Enchantment limit.
+    key: pdf:26:effect
+- #27 Blink [effect] is not in the PDF text word for word
+    app : Player becomes Insubstantial. While Insubstantial in this way, player can move as they wish as long as they remain within 50' from their starting point.
+    key: pdf:27:effect
+- #28 Circle of Protection [effect] is not in the PDF text word for word
+    app : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: - May not move from their starting location, and are unaffected by abilities that allow or require the player to move. - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. - May end this Insubstantial State at any time by using the exit incantation for Insubstantial. The caster may end Circle of Protection for all targets at any time by using the exit incantation for Insubstantial. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+    key: pdf:28:effect
+- #30 Blood and Thunder [effect] is not in the PDF text word for word
+    app : Player gains Blessing Against Wounds (ex).
+    key: pdf:30:effect
+- #30 Blood and Thunder [note] is not in the PDF text word for word
+    app : Player must still wear a white strip to denote Blessing Against Wounds.
+    key: pdf:30:note
+- #32 Brutal Strike [effect] is not in the PDF text word for word
+    app : Target is Cursed. Target is also Suppressed for 30 seconds.
+    key: pdf:32:effect
+- #35 Corrosive Mist [effect] is not in the PDF text word for word
+    app : Bearer may cast Destroy Armor (m) by incanting "<player> the mists of corrosion destroy your <armor location> armor" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: pdf:35:effect
+- #36 Corruptor [limitation] is not in the PDF text word for word
+    app : May not wield Great Weapons or Javelins and loses all instances of Flame Blade.
+    key: pdf:36:limitation
+- #38 Dimensional Rift [effect] is not in the PDF text word for word
+    app : Target insubstantial player dies.
+    key: pdf:38:effect
+- #41 Destroy Armor [note] is not in the PDF text word for word
+    app : Destroy Armor targets the player but affects the Hit Location. Visibility can be drawn to any part of the player, not just the desired Hit Location. Immunities, resistances, and other protections will only protect the armor from Destroy Armor if they specifically extend to the armor, such as Blessed Aura. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Death) do not extend to armor and thus cannot protect against Destroy Armor. Ancestral Armor does not protect against verbal magic and thus cannot protect against Destroy Armor.
+    key: pdf:41:note
+- #43 Dispel Magic [incantation] is not in the PDF text word for word
+    app : "By my power I dispel that magic" x3
+    key: pdf:43:incantation
+- #45 Elemental Barrage [effect] is not in the PDF text word for word
+    app : Caster may use Magic Balls they are currently carrying by stating the name of the Magic Ball immediately prior to throwing the ball in place of the incantation.
+    key: pdf:45:effect
+- #45 Elemental Barrage [note] is not in the PDF text word for word
+    app : The effect is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.
+    key: pdf:45:note
+- #47 Enlightened Soul [effect] is not in the PDF text word for word
+    app : Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.
+    key: pdf:47:effect
+- #48 Entangle [effect] is not in the PDF text word for word
+    app : Target is Stopped for 60 seconds. Engulfing.
+    key: pdf:48:effect
+- #50 Equipment: Shield, Medium [effect] is not in the PDF text word for word
+    app : May wield up to a Medium shield.
+    key: pdf:50:effect
+- #53 Essence Graft [limitation] is not in the PDF text word for word
+    app : Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with any other similar abilities.
+    key: pdf:53:limitation
+- #54 Evoker [effect] is not in the PDF text word for word
+    app : May not purchase Verbals with a range of 20' or 50'. Elemental Barrage becomes Charge x10.
+    key: pdf:54:effect
+- #57 Extend Immunities [effect] is not in the PDF text word for word
+    app : The target player gains either Immune to Command or Immune to Death.
+    key: pdf:57:effect
+- #57 Extend Immunities [limitation] is not in the PDF text word for word
+    app : Type of ability must be chosen at the time of casting and may not be changed. The caster may only have one instance of Extend Immunities at a time.
+    key: pdf:57:limitation
+- #60 Fireball [effect] is not in the PDF text word for word
+    app : Fireball will have one of the following effects on the object first struck: 1. A weapon hit is destroyed 2. A Shield hit is subject to Shield Destroying 3. Armor hit with Armor Points remaining is subject to Armor Destroying. 4. A player hit dies.
+    key: pdf:60:effect
+- #61 Force Bolt [effect] is not in the PDF text word for word
+    app : Force Bolt will have one of the following effects on the object first struck: 1. A weapon hit is destroyed 2. Armor hit with Armor Points remaining is subject to Armor Breaking. 3. A player hit receives a wound to that hit location.
+    key: pdf:61:effect
+- #62 Gift of Air [effect] is not in the PDF text word for word
+    app : The effects of any weapon or ammunition which just struck the bearer are ignored, instead the bearer declares "Gift of Air" and becomes Insubstantial. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Bearer may choose to return directly to their base immediately after Gift of Air activates. Melee weapons with the Siege, Armor Breaking, Armor Destroying, Shield Crushing, or Shield Destroying Special Effects will affect the bearer as normal and do not trigger Gift of Air.
+    key: pdf:62:effect
+- #65 Flame Blade [incantation] is not in the PDF text word for word
+    app : "The element of fire shall infuse your weapons" x3
+    key: pdf:65:incantation
+- #66 Force Barrier [effect] is not in the PDF text word for word
+    app : Player is Frozen for 10 seconds.
+    key: pdf:66:effect
+- #68 Golem [effect] is not in the PDF text word for word
+    app : Bearer is Immune to Death. Bearer is Cursed. Bearer can remove a wound via Mend. Bearer may use the caster as an alternate respawn point while the caster is alive. Bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. Non-magical armor worn affected as per Imbue Armor. All Enchantments worn by the Bearer, including Golem, are Persistent while Golem is worn.
+    key: pdf:68:effect
+- #68 Golem [limitation] is not in the PDF text word for word
+    app : A caster may only have a single Golem Enchantment at a time.
+    key: pdf:68:limitation
+- #71 Greater Mend [effect] is not in the PDF text word for word
+    app : Will restore all armor points in one location or repair a damaged or broken item.
+    key: pdf:71:effect
+- #72 Greater Resurrect [effect] is not in the PDF text word for word
+    app : Target dead player who has not moved more than 5' from where they died is returned to life. Any wounds on the player are healed. Works regardless of any States on the target, and removes Cursed if present.
+    key: pdf:72:effect
+- #73 Guardian [effect] is not in the PDF text word for word
+    app : Gain Imbue Shield (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).
+    key: pdf:73:effect
+- #73 Guardian [limitation] is not in the PDF text word for word
+    app : Loses all instances of Protection from Magic and Extend Immunities. May only have one instance of Imbue Shield active at a time.
+    key: pdf:73:limitation
+- #77 Heart of the Swarm [effect] is not in the PDF text word for word
+    app : Bearer is Stopped. Any player on the bearer's team may use the bearer as their respawn point as per the normal game rules. Players respawning at the caster do so by announcing "My life for the swarm." Players on the bearer's team may treat the bearer as a base for the purposes of the effects which require the teammate to go to their base.
+    key: pdf:77:effect
+- #77 Heart of the Swarm [limitation] is not in the PDF text word for word
+    app : Players cannot respawn at the bearer if there are living enemy players or a game objective within 20' of the bearer.
+    key: pdf:77:limitation
+- #78 Heat Weapon [incantation] is not in the PDF text word for word
+    app : "I call upon flame to heat that [type of weapon]" x3
+    key: pdf:78:incantation
+- #80 Hunter [limitation] is not in the PDF text word for word
+    app : May not wield shields. Loses all instances of Release and Evolution.
+    key: pdf:80:limitation
+- #80 Hunter [note] is not in the PDF text word for word
+    app : You only gain the benefit of an option if you already have that ability.
+    key: pdf:80:note
+- #81 Imbue Shield [incantation] is not in the PDF text word for word
+    app : "This Shield shall neither bend nor break" x3
+    key: pdf:81:incantation
+- #81 Imbue Shield [effect] is not in the PDF text word for word
+    app : Shield wielded by the player cannot be destroyed nor damaged. Engulfing effects hitting the wielded shield are ignored.
+    key: pdf:81:effect
+- #82 Iceball [effect] is not in the PDF text word for word
+    app : Target player becomes Frozen for 60 seconds. Engulfing.
+    key: pdf:82:effect
+- #85 Infernal [limitation] is not in the PDF text word for word
+    app : May not wield shields. Lose all instances of Steal Life Essence.
+    key: pdf:85:limitation
+- #87 Inquisitor [limitation] is not in the PDF text word for word
+    app : Player loses all instances of Greater Resurrect.
+    key: pdf:87:limitation
+- #90 Juggernaut [effect] is not in the PDF text word for word
+    app : Replace Harden with Greater Harden (Self) (ex) at the same frequency. Gain Phoenix Tears (Self) 3/Refresh (ex) (Swift) and Imbue Armor (T).
+    key: pdf:90:effect
+- #90 Juggernaut [limitation] is not in the PDF text word for word
+    app : Loses all instances of Ancestral Armor and True Grit.
+    key: pdf:90:limitation
+- #92 Lightning Bolt [effect] is not in the PDF text word for word
+    app : A player struck is subject to an Engulfing Stopped effect for 60 seconds. In addition Lightning Bolt will have one of the following effects on the object first struck: 1. A weapon hit is destroyed 2. Armor hit with Armor Points remaining is subject to Armor Breaking. 3. A player hit receives a wound in that hit location.
+    key: pdf:92:effect
+- #93 Lost [effect] is not in the PDF text word for word
+    app : Player becomes Insubstantial and must move directly to their base. Player must end their Insubstantial State as per normal once they reach their base.
+    key: pdf:93:effect
+- #94 Lycanthropy [incantation] is not in the PDF text word for word
+    app : "I enchant thee with Lycanthopy" x3
+    key: pdf:94:incantation
+- #96 Mass Healing [effect] is not in the PDF text word for word
+    app : Caster may Heal (m) a player at Touch by stating "I grant thee healing" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: pdf:96:effect
+- #96 Mass Healing [note] is not in the PDF text word for word
+    app : The effect is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.
+    key: pdf:96:note
+- #97 Medium [limitation] is not in the PDF text word for word
+    app : May not wear Armor and may not wield Great weapons.
+    key: pdf:97:limitation
+- #100 Momentum [limitation] is not in the PDF text word for word
+    app : Kill trigger.
+    key: pdf:100:limitation
+- #102 Mystic [effect] is not in the PDF text word for word
+    app : Gain Force Bolt 4 Balls / Unlimited (m). Gain Suppression Bolt 2 Balls / Unlimited (m).
+    key: pdf:102:effect
+- #103 Naturalize Magic [effect] is not in the PDF text word for word
+    app : Bearer may cast Dispel Magic (m) by incanting "<player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: pdf:103:effect
+- #104 Necromancer [effect] is not in the PDF text word for word
+    app : All abilities purchased in the Death School become Charge x3. You may have a combined total of five Undead Minion Enchantments.
+    key: pdf:104:effect
+- #104 Necromancer [limitation] is not in the PDF text word for word
+    app : You may not purchase any abilities from the Protection School.
+    key: pdf:104:limitation
+- #106 Phase Arrow [effect] is not in the PDF text word for word
+    app : This arrow does not interact with other ongoing abilities nor Traits. Example: This arrow is not stopped by Stoneskin, Protection from Projectiles, and does not trigger the effects of Gift of Air, Troll Blood, Missile Block, or similar abilities.
+    key: pdf:106:effect
+- #106 Phase Arrow [limitation] is not in the PDF text word for word
+    app : This arrow does not supercede the Frozen, Insubstantial, or Invulnerable States.
+    key: pdf:106:limitation
+- #107 Phase Bolt [effect] is not in the PDF text word for word
+    app : This Magic Ball does not interact with other ongoing abilities nor Traits. Example: This Magic Ball is not stopped by Stoneskin, Protection from Projectiles, and does not trigger the effects of Gift of Air, Troll Blood, Missile Block, or similar abilities. Will have one of the following effects: 1. A weapon hit is destroyed 2. Armor hit with Armor Points remaining is subject to Armor Breaking. 3. A player hit receives a wound in that hit location.
+    key: pdf:107:effect
+- #107 Phase Bolt [limitation] is not in the PDF text word for word
+    app : Does not supercede the Frozen, Insubstantial, or Invulnerable States.
+    key: pdf:107:limitation
+- #108 Phoenix Tears [effect] is not in the PDF text word for word
+    app : Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. When the Frozen State is ended, the bearer is affected as follows: 1. All wounds are removed. 2. All States that would be removed by death or Respawning are removed. 3. All Ongoing Effects with a timer expire. 4. All of their carried equipment is fully repaired. 5. All non-persistent enchantments, other than Phoenix Tears, are removed. Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
+    key: pdf:108:effect
+- #108 Phoenix Tears [limitation] is not in the PDF text word for word
+    app : Phoenix Tears is removed when the last strip is removed. If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.
+    key: pdf:108:limitation
+- #110 Planar Grounding [incantation] is not in the PDF text word for word
+    app : "My power closes the aether to you" x3
+    key: pdf:110:incantation
+- #113 Poison Glands [incantation] is not in the PDF text word for word
+    app : "Thou shalt secrete poison from thy venemous glands" x3
+    key: pdf:113:incantation
+- #116 Rage [effect] is not in the PDF text word for word
+    app : Caster is unaffected by Verbal abilities and their wielded melee weapons are Shield Crushing and Armor Breaking for seven seconds. Caster must count this time out loud, audible to 50'; failure to count ends the effect.
+    key: pdf:116:effect
+- #117 Raider [effect] is not in the PDF text word for word
+    app : Gain Bear Strength (Self) 1/Life (ex). Look the part becomes an additional use of Brutal Strike.
+    key: pdf:117:effect
+- #117 Raider [limitation] is not in the PDF text word for word
+    app : Loses all instances of Rage.
+    key: pdf:117:limitation
+- #118 Protection from Magic [effect] is not in the PDF text word for word
+    app : Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.
+    key: pdf:118:effect
+- #119 Protection from Projectiles [effect] is not in the PDF text word for word
+    app : Bearer is unaffected by ammunition, thrown javelins, rocks, and thrown weapons. Engulfing effects from those objects, such as Pinning Arrow, do not affect the player.
+    key: pdf:119:effect
+- #119 Protection from Projectiles [note] is not in the PDF text word for word
+    app : Equipment can still be affected by the above. Does not protect bearer against Magic Balls.
+    key: pdf:119:note
+- #120 Raise Dead [effect] is not in the PDF text word for word
+    app : Target dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
+    key: pdf:120:effect
+- #125 Reload [effect] is not in the PDF text word for word
+    app : Player becomes Invulnerable and may move about the field retrieving their arrows. The player may remove their Invulnerable State in the location they started or at base by stating, "I return with a full quiver" x3.
+    key: pdf:125:effect
+- #125 Reload [limitation] is not in the PDF text word for word
+    app : Must stay at least 10' away from other players at all times. A player may not exit Reload at an alternate base location, such as Heart of the Swarm, in this way.
+    key: pdf:125:limitation
+- #126 Restoration [effect] is not in the PDF text word for word
+    app : Player has all uses of their per-life abilities restored.
+    key: pdf:126:effect
+- #127 Resurrect [effect] is not in the PDF text word for word
+    app : Target dead player who has not moved more than 5' from where they died is returned to life. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
+    key: pdf:127:effect
+- #128 Sanctuary [effect] is not in the PDF text word for word
+    app : Player and their carried equipment are unaffected by hostile actions originating from within 20'. Must Chant "sanctuary". Player may end Sanctuary at any time by ceasing to chant and declaring "No longer in sanctuary" or by picking up a weapon with their hand.
+    key: pdf:128:effect
+- #128 Sanctuary [limitation] is not in the PDF text word for word
+    app : If the player is voluntarily touching (other than blocking) or carrying weapons in any fashion (tucked under arms, tied to thongs, etc) at any point during Sanctuary then they may only voluntarily end Sanctuary within 20' of a friendly base, and must continue chanting until there. Player may not cast this ability while they have any weapons in hand. Cannot interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. May not come within 20' of a non-friendly base.
+    key: pdf:128:limitation
+- #130 Sever Spirit [effect] is not in the PDF text word for word
+    app : May only target dead players. Player is Cursed. Any Enchantments on the player are removed.
+    key: pdf:130:effect
+- #131 Shadow Step [effect] is not in the PDF text word for word
+    app : Player becomes Insubstantial. Shadow Step may be cast while moving.
+    key: pdf:131:effect
+- #132 Shake It Off [effect] is not in the PDF text word for word
+    app : 10 seconds after casting Shake It Off the player may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the player is alive, even while the player would otherwise be prevented from casting abilities by Stunned, Suppressed, or similar.
+    key: pdf:132:effect
+- #134 Shove [effect] is not in the PDF text word for word
+    app : Target player is moved back 20' in a straight line away from the caster. Works on Stopped players. If the caster is the target, the caster may choose the direction they move.
+    key: pdf:134:effect
+- #137 Snaring Vines [incantation] is not in the PDF text word for word
+    app : "The hands of the earth rise to your bidding" x3
+    key: pdf:137:incantation
+- #137 Snaring Vines [effect] is not in the PDF text word for word
+    app : Bearer may cast Hold Person (m) by incanting "<player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
+    key: pdf:137:effect
+- #138 Shatter Weapon [incantation] is not in the PDF text word for word
+    app : "My power destroys thy [type of weapon]" x3
+    key: pdf:138:incantation
+- #139 Sniper [effect] is not in the PDF text word for word
+    app : May physically carry any number of Specialty Arrows of each type. The frequency of each type of Specialty Arrow ability becomes 1 Arrow/Life Charge x3. Gain Momentum Unlimited (ex) (Ambulant). Look the part becomes Mend 1/Life.
+    key: pdf:139:effect
+- #141 Song of Deflection [effect] is not in the PDF text word for word
+    app : Bearer is unaffected by ammunition, thrown Javelins, Rocks, and thrown weapons. Engulfing effects from those objects, such as Pinning Arrow, do not affect the player. Bearer must Chant "Song of Deflection" or sing a song of their acrobatic prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    key: pdf:141:effect
+- #141 Song of Deflection [note] is not in the PDF text word for word
+    app : Does not protect the bearer against Magic Balls.
+    key: pdf:141:note
+- #145 Song of Power [effect] is not in the PDF text word for word
+    app : Friendly players within 20' of the bearer have their Charging Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is Stopped. Bearer must Chant "Song of Power" or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    key: pdf:145:effect
+- #146 Song of Survival [effect] is not in the PDF text word for word
+    app : When the bearer would otherwise die, they instead declare "Song of Survival" and become Insubstantial. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Bearer may choose to return directly to their base immediately after Song of Survival activates. Bearer must Chant "Song of Survival" or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.
+    key: pdf:146:effect
+- #147 Song of Visit [effect] is not in the PDF text word for word
+    app : Bearer cannot be wounded and is Immune to all Schools. Bearer is Stopped. Bearer must Chant "Song of Visit" or sing a song regarding their general good nature and friendly disposition. Singing in place of the normal Chant is still a Chant and must follow all Chant rules. When Song of Visit is removed player becomes Insubstantial and must immediately move directly to their base. Upon arrival, they must immediately end the effect as per Insubstantial.'
+    key: pdf:147:effect
+- #147 Song of Visit [limitation] is not in the PDF text word for word
+    app : Bearer may not wield weapons, interact with game objects, impede play, gain further Enchantments, or target any player.
+    key: pdf:147:limitation
+- #147 Song of Visit [note] is not in the PDF text word for word
+    app : This Enchantment can be removed by Dispel Magic and similar abilities. If the Insubstantial State is ended, the rest of the effect is ended as well.
+    key: pdf:147:note
+- #149 Sphere of Annihilation [effect] is not in the PDF text word for word
+    app : Sphere of Annihilation ignores armor and enchantments and will have one of the following effects on the object first struck: 1. A weapon struck is destroyed 2. A shield struck is subject to Shield Destroying. 3. A player struck dies and is Cursed.
+    key: pdf:149:effect
+- #149 Sphere of Annihilation [note] is not in the PDF text word for word
+    app : Does not ignore Traits, such as Missile Block.
+    key: pdf:149:note
+- #151 Steal Life Essence [effect] is not in the PDF text word for word
+    app : Caster may heal a wound or instantly Charge an ability. May only be used on a dead player. That player is Cursed.
+    key: pdf:151:effect
+- #151 Steal Life Essence [limitation] is not in the PDF text word for word
+    app : Does not work on Cursed players. The caster does not gain the effect if the dead player is unaffected.
+    key: pdf:151:limitation
+- #155 Summoner [limitation] is not in the PDF text word for word
+    app : May not purchase Verbals with a range other than Touch or Self. May not purchase equipment beyond 2nd level.
+    key: pdf:155:limitation
+- #158 Suppression Bolt [effect] is not in the PDF text word for word
+    app : Target is Suppressed for 60 seconds. Engulfing.
+    key: pdf:158:effect
+- #161 Terror [effect] is not in the PDF text word for word
+    app : Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 50' away from the caster unless forced there by another ability. Lasts 30 seconds.
+    key: pdf:161:effect
+- #162 Throw [effect] is not in the PDF text word for word
+    app : Target player is moved 50' in a straight line away from the caster. Works on Stopped players. If the caster is the target, the caster may choose the direction they move.
+    key: pdf:162:effect
+- #165 Troll Blood [effect] is not in the PDF text word for word
+    app : Enchanted player does not die as normal. When the player would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.
+    key: pdf:165:effect
+- #166 True Grit [effect] is not in the PDF text word for word
+    app : Player returns to life with their wounds healed and is immediately Frozen for 30 seconds
+    key: pdf:166:effect
+- #167 Undead Minion [incantation] is not in the PDF text word for word
+    app : "By the power of my will, arise my minion!" x5
+    key: pdf:167:incantation
+- #167 Undead Minion [effect] is not in the PDF text word for word
+    app : Bearer is Cursed and cannot respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) white can only be cast with the bearer as the target and ignores the requirement for the bearer to have not movedd from where they died. For the duration of the Enchantment, the bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. This Enchantment is Persistent, and remains active while the bearer is dead.
+    key: pdf:167:effect
+- #167 Undead Minion [limitation] is not in the PDF text word for word
+    app : The caster may not have more than three Undead Minion Enchantments.
+    key: pdf:167:limitation
+- #168 Vampirism [effect] is not in the PDF text word for word
+    app : Player gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.
+    key: pdf:168:effect
+- #169 Void Touched [effect] is not in the PDF text word for word
+    app : Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. May still benefit from their own Steal Life Essence. Player is Cursed.
+    key: pdf:169:effect
+- #172 Warlock [effect] is not in the PDF text word for word
+    app : Each Verbal purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.
+    key: pdf:172:effect
+- #172 Warlock [limitation] is not in the PDF text word for word
+    app : Player may not purchase Verbals from any School other than the Death and Flame Schools.
+    key: pdf:172:limitation
+- #174 Wounding [note] is not in the PDF text word for word
+    app : Wounding targets the player but affects the Hit Location. Visibility can be drawn to any part of the player, not just the desired Hit Location.
+    key: pdf:174:note
+- #181 Rogue [effect] is not in the PDF text word for word
+    app : Regain a use of Coup de Grace upon killing a player with a thrown weapon.
+    key: pdf:181:effect
+- #181 Rogue [limitation] is not in the PDF text word for word
+    app : May not wield Long weapons or Bows.
+    key: pdf:181:limitation
+- #182 Immune to Command [effect] is not in the PDF text word for word
+    app : Player is Immune to Command.
+    key: pdf:182:effect
+- #183 Immune to Flame [effect] is not in the PDF text word for word
+    app : Player is Immune to Flame.
+    key: pdf:183:effect
+- #184 Immune to Subdual [effect] is not in the PDF text word for word
+    app : Player is Immune to Subdual.
+    key: pdf:184:effect
+- #185 Immune to Death [effect] is not in the PDF text word for word
+    app : Player is Immune to Death.
+    key: pdf:185:effect
+- #188 Ancestral Armor [limitation] is not in the PDF text word for word
+    app : Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.
+    key: pdf:188:limitation
+- #188 Ancestral Armor [note] is not in the PDF text word for word
+    app : Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.
+    key: pdf:188:note
+- #189 Flame Blade [incantation] is not in the PDF text word for word
+    app : "The element of fire shall infuse your weapons" x3
+    key: pdf:189:incantation
+- #193 Enlightened Soul [effect] is not in the PDF text word for word
+    app : Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.
+    key: pdf:193:effect
+- #194 Missile Block [effect] is not in the PDF text word for word
+    app : Player may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
+    key: pdf:194:effect
+- #195 Protection from Magic [effect] is not in the PDF text word for word
+    app : Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.
+    key: pdf:195:effect
+- #199 Imbue Armor [effect] is not in the PDF text word for word
+    app : Armor worn by the bearer gains 1 Armor Point to its current and maximum rating in each location, up to the bearer's class maximum.
+    key: pdf:199:effect
+- #199 Imbue Armor [limitation] is not in the PDF text word for word
+    app : Does not apply to Magic Armor. A player may only benefit from one instance of Imbue Armor.
+    key: pdf:199:limitation
+- #199 Imbue Armor [note] is not in the PDF text word for word
+    app : When this enchantment is removed, the bearer loses 1 current and maximum Armor Point in each location.
+    key: pdf:199:note
+- #200 Phoenix Tears [effect] is not in the PDF text word for word
+    app : Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. When the Frozen State is ended, the bearer is affected as follows: 1. All wounds are removed. 2. All States that would be removed by death or Respawning are removed. 3. All Ongoing Effects with a timer expire. 4. All of their carried equipment is fully repaired. 5. All non-persistent enchantments, other than Phoenix Tears, are removed. Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
+    key: pdf:200:effect
+- #200 Phoenix Tears [limitation] is not in the PDF text word for word
+    app : Phoenix Tears is removed when the last strip is removed. If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.
+    key: pdf:200:limitation
+
+== Where the markdown differs from the PDF, the PDF is used (4)
+- Artificer [limitation]
+    pdf : Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    md  : Rather than the normal amount of Specialty Arrows for an Archer, gain: Pinning Arrow 3 Arrows / Unlimited (ex) Phase Arrow 2 Arrows / Unlimited (ex) Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+- Circle of Protection [effect]
+    pdf : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: - May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish. - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. - May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+    md  : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish. May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+- Hunter [effect]
+    pdf : May wield Great weapons and Javelins. Pick one: -Hold Person becomes 1/Life Charge x3 (m). -Pinning Arrow becomes 2 Arrows / Unlimited (ex)
+    md  : May wield Great weapons and Javelins. Pick one: Hold Person becomes 1/Life Charge x3 (m). Pinning Arrow becomes 2 Arrows / Unlimited (ex)
+- Void Touched [incantation]
+    pdf : "Embrace the old ones and surrender thyself" x3
+    md  : "Embrace the old ones and surrender thyself " x3

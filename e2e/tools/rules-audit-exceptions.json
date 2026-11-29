@@ -1,0 +1,3 @@
+{
+  "_about": "Differences between the app and the rulebook that are intended. Each key is a key printed by rules-audit.mjs, and each value says why the app differs. Keys that start with an underscore are ignored."
+}
