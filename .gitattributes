@@ -1,0 +1,4 @@
+# The snapshot tests compare their files character for character, so the files
+# keep the line endings they were recorded with (LF) on every computer. Without
+# this, Git for Windows checks them out with CRLF and every snapshot test fails.
+e2e/golden/** text eol=lf
