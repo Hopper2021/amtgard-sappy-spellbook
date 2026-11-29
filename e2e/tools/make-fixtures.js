@@ -1,16 +1,29 @@
 // Builds saved-list fixtures by driving a served build of the app, so the
 // fixtures are exactly what that build wrote to storage.
-// Usage: node e2e/tools/make-fixtures.js <baseUrl> <outFile> [label]
+// Usage: node e2e/tools/make-fixtures.js <baseUrl> <outFile> [label] [--migration]
 // The fixtures in e2e/fixtures were made from these commits:
 //   legacy-unversioned.json  fbd0a88 (last commit before lists carried a version)
 //   v8.6.4.json              25ed9c0 (last commit whose new lists were V8.6.4)
 //   v8.7.json                46f4789 (main when the suite was written)
+//   v8.7-migration.json      46f4789, with --migration: lists that hit each case
+//                            the V8.08 migration handles (src/migrateLists.ts)
 const { chromium } = require('@playwright/test')
 const fs = require('fs')
 
-const [baseUrl, outFile, label = ''] = process.argv.slice(2)
+const migration = process.argv.includes('--migration')
+const [baseUrl, outFile, label = ''] = process.argv.slice(2).filter(a => a !== '--migration')
 const CLASSES = ['Bard', 'Druid', 'Healer', 'Wizard', 'Anti-Paladin', 'Archer', 'Assassin', 'Barbarian', 'Monk', 'Paladin', 'Scout', 'Warrior']
 const CASTERS = ['Bard', 'Druid', 'Healer', 'Wizard']
+
+// Caster lists for the V8.08 migration: [level, spell, how many], bought in this order.
+const MIGRATION_LISTS = [
+  { name: 'Wizard Ward Self and limits', className: 'Wizard', level: 6, lookThePart: false, buys: [[4, 'Icy Blast', 6], [4, 'Shatter', 5], [5, 'Ward Self', 2]] },
+  { name: 'Wizard Warlock', className: 'Wizard', level: 6, lookThePart: false, buys: [[6, 'Warlock', 1], [1, 'Force Bolt', 3], [3, 'Lightning Bolt', 1], [4, 'Fireball', 1]] },
+  { name: 'Healer Necromancer full', className: 'Healer', level: 6, lookThePart: false, buys: [[6, 'Necromancer', 1], [6, 'Stun', 4]] },
+  { name: 'Healer Necromancer with room', className: 'Healer', level: 6, lookThePart: true, buys: [[6, 'Necromancer', 1], [6, 'Stun', 4]] },
+  { name: 'Healer limits and renames', className: 'Healer', level: 6, lookThePart: false, buys: [[4, 'Blessing Against Harm', 3], [5, 'Blessed Aura', 3], [4, 'Imbue Shield', 1]] },
+  { name: 'Druid Avatar of Nature full', className: 'Druid', level: 6, lookThePart: false, buys: [[6, 'Avatar of Nature', 1], [6, 'Imbue Weapon', 4], [1, 'Imbue Armor', 1]] },
+]
 
 ;(async () => {
   const browser = await chromium.launch({ channel: process.env.E2E_CHANNEL || 'chrome' })
@@ -45,6 +58,41 @@ const CASTERS = ['Bard', 'Druid', 'Healer', 'Wizard']
       await settle()
       clicks++
     }
+  }
+
+  if (migration) {
+    const problems = []
+    for (const spec of MIGRATION_LISTS) {
+      const id = await create(`${label}${spec.name}`, spec.className, spec.level, spec.lookThePart)
+      await page.goto(`${baseUrl}#/editList/${id}`); await page.reload()
+      for (const [level, name, times] of spec.buys) {
+        // Buttons read "Icy Blast (cost: 1)", and "Icy Blast x1(cost: 1)" once bought. Each level is one accordion item.
+        const button = page.locator('.accordion-item').nth(level - 1).locator('.accordion-body button')
+          .filter({ hasText: new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}( x\\d+)? ?\\(cost`) })
+        if (await button.count() !== 1) { problems.push(`${spec.name}: no single button for ${name} at level ${level}`); continue }
+        for (let k = 0; k < times; k++) {
+          await button.evaluate(el => el.click())
+          await settle()
+        }
+      }
+      const saved = (await lists()).find(l => l.id === id)
+      for (const [level, name, times] of spec.buys) {
+        const spellId = await page.evaluate(n => {
+          const buttons = [...document.querySelectorAll('.accordion-body button')]
+          return buttons.some(b => b.textContent.startsWith(n + ' (cost') || b.textContent.startsWith(n + ' x')) ? n : null
+        }, name)
+        const held = saved.levels.find(l => l.level === level)?.spells || []
+        const total = held.reduce((sum, s) => sum + (s.purchased || 0), 0)
+        if (!spellId || total < times) problems.push(`${spec.name}: wanted ${times} ${name} at level ${level}, level holds ${total} purchases`)
+      }
+    }
+    const saved = await lists()
+    fs.writeFileSync(outFile, JSON.stringify(saved, null, 1) + '\n')
+    console.log(`${outFile}: ${saved.length} lists, page errors: ${errors.length}`)
+    if (problems.length) console.log(problems.join('\n'))
+    if (errors.length) console.log(errors.slice(0, 5))
+    await browser.close()
+    return
   }
 
   let n = 0

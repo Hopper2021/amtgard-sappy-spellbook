@@ -1,8 +1,8 @@
-Rules audit of src/appConstants.js (V8.7 "Soupy") against the PDF amtgard_8_08_spongy.pdf ("July 25, 2026 - V8.08 "Spongy""), cross-checked with the markdown at 3f0cbd6
-446 differences: 446 open, 0 listed as intended in rules-audit-exceptions.json.
+Rules audit of src/appConstants.js at fix/phase-1-points (2c898f6) (V8.7 "Soupy") against the PDF amtgard_8_08_spongy.pdf ("July 25, 2026 - V8.08 "Spongy""), cross-checked with the markdown at 3f0cbd6
+438 differences: 438 open, 0 listed as intended in none.json.
 Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the book's ability list.
 
-== Abilities (224)
+== Abilities (216)
 - #1 Abeyance [effect] (Healer 5)
     app : Target is Stunned for 60 seconds. Ignores armor.
     book: This Magic Ball ignores armor. Player hit is Stunned for 60 seconds.
@@ -78,7 +78,7 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
 - #17 Attuned [range] (Druid 3)
     app : null
     book: Other
-    key: ability:17:range
+    key: ability:17:range@Druid
 - #17 Attuned [limitation] (Druid 3)
     app : This ability may not be used in conjunction with any other similar ability.
     book: This ability may not be used in conjunction with itself or any other similar abilities.
@@ -95,6 +95,8 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated.
     book: If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect.
     key: ability:20:note
+- #21 Berserk: no class table uses it
+    key: ability:21:unused
 - #22 Berserker [limitation] (Barbarian 6)
     app : May not wear Armor, and loses all instances of Blood and Thunder.
     book: May not wear Armor, and lose all instances of Blood and Thunder.
@@ -107,11 +109,6 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the player.
     book: Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the bearer.
     key: ability:25:effect
-- #26 Blessing Against Wounds [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Healer 1)
-    book: Touch  (Monk Medium)
-    key: ability:26:range:shared
 - #26 Blessing Against Wounds [effect] (Healer 1, Monk Medium)
     app : Resistant to wounds. Does not count towards a players Enchantment limit.
     book: Bearer is resistant to wounds. Does not count towards the bearer's Enchantment limit.
@@ -204,10 +201,18 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Neutral
     book: Trait
     key: ability:49:type
+- #49 Equipment: Armor, 1 Point [school] (Bard 2)
+    app : null
+    book: Neutral
+    key: ability:49:school
 - #50 Equipment: Shield, Medium [type] (Bard 5, Healer 3)
     app : Neutral
     book: Trait
     key: ability:50:type
+- #50 Equipment: Shield, Medium [school] (Bard 5, Healer 3)
+    app : null
+    book: Neutral
+    key: ability:50:school
 - #50 Equipment: Shield, Medium [effect] (Bard 5, Healer 3)
     app : May wield up to a Medium shield.
     book: May wield up to a Medium shield (but may carry extras).
@@ -216,6 +221,10 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Neutral
     book: Trait
     key: ability:51:type
+- #51 Equipment: Shield, Small [school] (Bard 3, Druid 2, Healer 1)
+    app : null
+    book: Neutral
+    key: ability:51:school
 - #51 Equipment: Shield, Small [effect] (Bard 3, Druid 2, Healer 1)
     app : May wield a Small shield.
     book: May wield a Small shield (but may carry extras).
@@ -224,6 +233,10 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Neutral
     book: Trait
     key: ability:52:type
+- #52 Equipment: Weapon, Short [school] (Bard 1, Druid 1, Healer 1, Wizard 1)
+    app : null
+    book: Neutral
+    key: ability:52:school
 - #53 Essence Graft [limitation] (Druid 5)
     app : Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with any other similar abilities.
     book: Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with itself or any other similar abilities.
@@ -236,6 +249,8 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : null
     book: May not purchase Verbals with a range of 20' or 50'.
     key: ability:54:limitation
+- #55 Evolution: no class table uses it
+    key: ability:55:unused
 - #56 Experienced [type] (Bard 1, Druid 1, Healer 1, Wizard 1)
     app : Neutral
     book: Trait
@@ -274,16 +289,15 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : A caster may only have a single Golem Enchantment at a time.
     book: A caster may only have a single Golem Enchantment at a time and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.
     key: ability:68:limitation
-- #69 Greater Harden [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Healer 3)
-    book: Self  (Warrior Juggernaut)
-    key: ability:69:range:shared
 - #69 Greater Harden [effect]: one app entry is shared by classes the book treats differently
     app : Shields and weapons wielded by the player are affected as per Harden.
     book: Shields and weapons wielded by the bearer are affected as per Harden.  (Healer 3)
     book: Shields and weapons wielded by the player are affected as per Harden.  (Warrior Juggernaut)
     key: ability:69:effect:shared
+- #71 Greater Mend [range] (Archer Artificer), from the class table entry
+    app : null
+    book: Touch
+    key: ability:71:range@Archer
 - #71 Greater Mend [effect] (Druid 3, Wizard 3, Archer Artificer)
     app : Will restore all armor points in one location or repair a damaged or broken item.
     book: Will restore all armor points in one location, repair one armor point in each location, or repair a damaged or broken item.
@@ -330,8 +344,8 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Target player becomes Frozen for 60 seconds. Engulfing.
     book: Player struck is Frozen for 60 seconds. Engulfing.
     key: ability:82:effect
-- #84 Imbue Armor: not in the book (not used by any class table)
-    key: ability:84:not-in-book
+- #84 Imbue Armor: no class table uses it, and it is not in the book
+    key: ability:84:unused
 - #85 Infernal [limitation] (Anti-Paladin 6)
     app : May not wield shields. Lose all instances of Steal Life Essence.
     book: May not wield shields and lose all instances of Steal Life Essence.
@@ -385,26 +399,22 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     book: Destroyed or damaged item is repaired, or one point of armor in one location is repaired.  (Bard 2, Druid 1, Healer 3, Wizard 1)
     book: Destroyed or damaged item is repaired. One point of armor in one location is repaired.  (Archer 2, Archer Sniper, Scout Apex)
     key: ability:98:effect:shared
-- #99 Missile Block [effect] (not used by any class table)
-    app : Player may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
-    book: Bearer may block projectiles, including Magic Balls, with their hands and with wielded melee or thrown weapons. Any projectile touched in this way is nullified.
-    key: ability:99:effect
-- #100 Momentum [school]: one app entry is shared by classes the book treats differently
-    app : Sorcery
-    book: Sorcery  (Archer Sniper, Barbarian Berserker)
-    book: Sorcery R:Self  (Warrior Marauder)
-    key: ability:100:school:shared
-- #100 Momentum [range]: one app entry is shared by classes the book treats differently
-    app : Self
-    book: Self  (Archer Sniper, Barbarian Berserker)
-    book: null  (Warrior Marauder)
-    key: ability:100:range:shared
+- #99 Missile Block: no class table uses it
+    key: ability:99:unused
+- #100 Momentum [range] (Archer Sniper), from the class table entry
+    app : null
+    book: Self
+    key: ability:100:range@Archer
+- #100 Momentum [range] (Barbarian Berserker), from the class table entry
+    app : null
+    book: Self
+    key: ability:100:range@Barbarian
 - #100 Momentum [limitation] (Archer Sniper, Barbarian Berserker, Warrior Marauder)
     app : Kill trigger.
     book: Kill Trigger
     key: ability:100:limitation
-- #101 Mutation: not in the book (not used by any class table)
-    key: ability:101:not-in-book
+- #101 Mutation: no class table uses it, and it is not in the book
+    key: ability:101:unused
 - #102 Mystic [effect] (Monk 6)
     app : Gain Force Bolt 4 Balls / Unlimited (m). Gain Suppression Bolt 2 Balls / Unlimited (m).
     book: Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).
@@ -461,11 +471,10 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : "My power closes the aether to you" x3
     book: "My power closes the aether to thee" x3
     key: ability:110:incantation
-- #111 Poison [range]: one app entry is shared by classes the book treats differently
+- #111 Poison [range] (Druid 2)
     app : Self
-    book: Other  (Druid 2)
-    book: Self  (Anti-Paladin 2, Assassin 2, Assassin Look The Part)
-    key: ability:111:range:shared
+    book: Other
+    key: ability:111:range@Druid
 - #111 Poison [effect]: one app entry is shared by classes the book treats differently
     app : The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.
     book: The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.  (Druid 2, Anti-Paladin 2)
@@ -506,7 +515,7 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
 - #120 Raise Dead [range] (Healer 3)
     app : Touch
     book: Other
-    key: ability:120:range
+    key: ability:120:range@Healer
 - #120 Raise Dead [effect] (Healer 3)
     app : Target dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
     book: Target willing dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.
@@ -580,11 +589,6 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : null
     book: This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.
     key: ability:134:note
-- #136 Sleight of Mind [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Bard 4)
-    book: Self  (Scout Apex)
-    key: ability:136:range:shared
 - #137 Snaring Vines [incantation] (Druid 6)
     app : "The hands of the earth rise to your bidding" x3
     book: "The hands of the earth rise to thy bidding" x3
@@ -685,6 +689,8 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : null
     book: This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.
     key: ability:162:note
+- #164 Trickery: no class table uses it
+    key: ability:164:unused
 - #165 Troll Blood [effect] (Druid 5)
     app : Enchanted player does not die as normal. When the player would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.
     book: Bearer does not die as normal. When the bearer would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.
@@ -717,17 +723,12 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Player gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.
     book: Bearer gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.
     key: ability:168:effect
-- #169 Void Touched [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Wizard 5)
-    book: Self  (Anti-Paladin Corruptor)
-    key: ability:169:range:shared
 - #169 Void Touched [effect] (Wizard 5, Anti-Paladin Corruptor)
     app : Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. May still benefit from their own Steal Life Essence. Player is Cursed.
     book: Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. Bearer is Cursed.
     key: ability:169:effect
-- #170 Ward Self: not in the book (not used by any class table)
-    key: ability:170:not-in-book
+- #170 Ward Self: no class table uses it, and it is not in the book
+    key: ability:170:unused
 - #172 Warlock [effect] (Wizard 6)
     app : Each Verbal purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.
     book: Verbals and Magic Balls purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.
@@ -744,16 +745,28 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Neutral
     book: Trait
     key: ability:175:type
+- #175 Equipment: Weapon, Long [school] (Bard 4, Druid 4, Wizard 5)
+    app : null
+    book: Neutral
+    key: ability:175:school
 - #176 Equipment: Weapon, Hinged [type] (Healer 2)
     app : Neutral
     book: Trait
     key: ability:176:type
+- #176 Equipment: Weapon, Hinged [school] (Healer 2)
+    app : null
+    book: Neutral
+    key: ability:176:school
 - #177 Equipment: Weapon, Great [type] (Druid 5)
     app : Neutral
     book: Trait
     key: ability:177:type
-- #180 Imbue Weapon: not in the book (not used by any class table)
-    key: ability:180:not-in-book
+- #177 Equipment: Weapon, Great [school] (Druid 5)
+    app : null
+    book: Neutral
+    key: ability:177:school
+- #180 Imbue Weapon: no class table uses it, and it is not in the book
+    key: ability:180:unused
 - #181 Rogue [effect] (Assassin 6)
     app : Regain a use of Coup de Grace upon killing a player with a thrown weapon.
     book: Regain a use of Coup de Grace upon killing an enemy with a thrown weapon.
@@ -774,6 +787,10 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Neutral
     book: Trait
     key: ability:186:type
+- #186 Equipment: Armor, 1 Point [school] (Bard 6)
+    app : null
+    book: Neutral
+    key: ability:186:school
 - #188 Ancestral Armor [limitation] (Warrior 6)
     app : Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.
     book: null
@@ -790,58 +807,10 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.
     book: If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.
     key: ability:190:note
-- #191 Trickery [type] (Assassin 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:191:type
-- #191 Trickery [school] (Assassin 1)
-    app : null
-    book: Sorcery
-    key: ability:191:school
-- #191 Trickery [range] (Assassin 1)
-    app : null
-    book: Self
-    key: ability:191:range
-- #192 Berserk [type] (Barbarian 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:192:type
-- #192 Berserk [school] (Barbarian 1)
-    app : null
-    book: Sorcery
-    key: ability:192:school
-- #192 Berserk [range] (Barbarian 1)
-    app : null
-    book: Self
-    key: ability:192:range
-- #193 Enlightened Soul [type] (Monk 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:193:type
-- #193 Enlightened Soul [school] (Monk 1)
-    app : null
-    book: Protection
-    key: ability:193:school
-- #193 Enlightened Soul [range] (Monk 1)
-    app : null
-    book: Self
-    key: ability:193:range
 - #193 Enlightened Soul [effect] (Monk 1)
     app : Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.
     book: Bearer is unaffected by Verbal Magical abilities used at a Range greater than Touch.
     key: ability:193:effect
-- #194 Missile Block [type] (Monk 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:194:type
-- #194 Missile Block [school] (Monk 1)
-    app : null
-    book: Protection
-    key: ability:194:school
-- #194 Missile Block [range] (Monk 1)
-    app : null
-    book: Self
-    key: ability:194:range
 - #194 Missile Block [effect] (Monk 1)
     app : Player may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
     book: Bearer may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.
@@ -850,22 +819,6 @@ Abilities checked: 192 used by a class, 200 in the app's master list, 179 in the
     app : Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.
     book: Bearer is unaffected by Magical abilities from any school. Upon death the bearer is Cursed.
     key: ability:195:effect
-- #196 Evolution [type] (Scout 5)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:196:type
-- #196 Evolution [school] (Scout 5)
-    app : null
-    book: Sorcery
-    key: ability:196:school
-- #196 Evolution [range] (Scout 5)
-    app : null
-    book: Self
-    key: ability:196:range
-- #198 Harden [range] (Warrior 1)
-    app : Self
-    book: Other
-    key: ability:198:range
 - #199 Imbue Armor: not in the book (Warrior Juggernaut)
     key: ability:199:not-in-book
 - #200 Phoenix Tears [incantation] (Warrior Juggernaut)

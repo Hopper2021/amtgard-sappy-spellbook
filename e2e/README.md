@@ -35,7 +35,8 @@ The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-
 
 - `flows-*.spec.ts`: what a player does. Creating, renaming, modifying and deleting lists for all 12 classes, buying and removing spells, the three refusal messages, the long-press pop-up, Experienced, martial choices, tips, patch notes, bug reporting, the back arrow, direct links, and lists saved by old versions.
 - `snapshots-*.spec.ts`: records of what the app shows and of the rules tables. The files are in `e2e/golden`. A snapshot test fails when the output changes, and the change shows as a text diff.
-- `saved-lists.spec.ts`: 78 lists saved by three generations of the app (before versions were tracked, V8.6.4, V8.7), opened in the current build. The lists are in `e2e/fixtures` and were made by `tools/make-fixtures.js` from real builds of those commits.
+- `saved-lists.spec.ts`: 78 lists saved by three generations of the app (before versions were tracked, V8.6.4, V8.7), opened in the current build, plus six V8.7 lists (`fixtures/v8.7-migration.json`, made with `make-fixtures.js --migration`) that each hold something V8.08 no longer allows. The V8.7 and V8.6.4 lists are brought up to V8.08 at start-up, and the tests check the warnings, the refunds and the Got it button. The lists are in `e2e/fixtures` and were made by `tools/make-fixtures.js` from real builds of those commits.
+- `src/migrateLists.test.js` (Jest): the V8.08 migration on its own, with hand-built lists for each rule and every real V8.7 and V8.6.4 fixture.
 - `invariants-caster.spec.ts`: random sequences of adds and removes, checked after every step against the point rules in `helpers/caster-run.ts`. `helpers/model.ts` holds the reference calculation the app is compared with.
 - `invariants-martial.spec.ts`: random presses on martial choices.
 - `archetype-consistency.spec.ts`: for every caster archetype, the greyed-out spells, the spells removed from a list and the refusal message have to agree.
@@ -63,6 +64,8 @@ node e2e/tools/rules-audit.mjs --pdf <rulebook.pdf> --rop <amtgard-rop checkout>
 ```
 
 The official PDF is the authority. It is read with `pdftotext`, which comes with Git for Windows (set `PDFTOTEXT` to use another copy), and every text field in the app also has to be found in the PDF word for word. `--rop` points at a checkout of https://github.com/baltinerdist/amtgard-rop, the markdown conversion of the rulebook. Next to the PDF it is a cross-check, and the report lists where the two disagree. On its own it is the source, which is how the app was checked against V8.7 (commit `55842d4` of that repo). Differences the app keeps on purpose are listed in `tools/rules-audit-exceptions.json` with the reason. The script exits with 1 while anything is left that is neither fixed nor listed.
+
+After a rulebook update, `node e2e/tools/check-golden-diff.mjs --before <ref> --out <report>` reads the snapshot diff against `<ref>` and ties each changed line to an ability, table or equipment entry whose data changed. It lists the lines it cannot tie, for a person to review. The phase 2 report and its review are in `reports/phase-2`.
 
 ## When a random sequence fails
 

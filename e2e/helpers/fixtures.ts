@@ -5,7 +5,7 @@ import type { SavedList } from './model'
 const dir = path.resolve(__dirname, '..', 'fixtures')
 
 /** Lists exactly as older builds of the app saved them. See e2e/tools/make-fixtures.js. */
-export function loadFixture(name: 'legacy-unversioned' | 'v8.6.4' | 'v8.7'): SavedList[] {
+export function loadFixture(name: 'legacy-unversioned' | 'v8.6.4' | 'v8.7' | 'v8.7-migration'): SavedList[] {
   return JSON.parse(fs.readFileSync(path.join(dir, `${name}.json`), 'utf8'))
 }
 

@@ -1,8 +1,8 @@
-Rules audit of src/appConstants.js (V8.7 "Soupy") against the markdown rulebook at 55842d4
-144 differences: 144 open, 0 listed as intended in rules-audit-exceptions.json.
+Rules audit of src/appConstants.js at fix/phase-1-points (2c898f6) (V8.7 "Soupy") against the markdown rulebook at 55842d4
+136 differences: 136 open, 0 listed as intended in none.json.
 Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the book's ability list.
 
-== Abilities (119)
+== Abilities (111)
 - #4 Adrenaline [incantation] (Barbarian 3)
     app : null
     book: "Adrenaline"
@@ -46,7 +46,7 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
 - #17 Attuned [range] (Druid 3)
     app : null
     book: Other
-    key: ability:17:range
+    key: ability:17:range@Druid
 - #20 Awe [effect] (Bard 3, Paladin 5, Paladin Look The Part)
     app : Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another ability. Lasts 30 seconds.
     book: Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.
@@ -55,15 +55,12 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated.
     book: If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect.
     key: ability:20:note
+- #21 Berserk: no class table uses it
+    key: ability:21:unused
 - #22 Berserker [limitation] (Barbarian 6)
     app : May not wear Armor, and loses all instances of Blood and Thunder.
     book: May not wear Armor, and lose all instances of Blood and Thunder.
     key: ability:22:limitation
-- #26 Blessing Against Wounds [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Healer 1)
-    book: Touch  (Monk Medium)
-    key: ability:26:range:shared
 - #27 Blink [limitation] (Assassin 3)
     app : Caster may not end State within 10' of a living enemy.
     book: Caster may not end State within 10' of a living enemy. Blink fails if the caster is Stopped.
@@ -71,7 +68,7 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
 - #28 Circle of Protection [range] (Healer 4)
     app : Touch
     book: Self
-    key: ability:28:range
+    key: ability:28:range@Healer
 - #28 Circle of Protection [effect] (Healer 4)
     app : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: - May not move from their starting location, and are unaffected by abilities that allow or require the player to move. - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. - May end this Insubstantial State at any time by using the exit incantation for Insubstantial. The caster may end Circle of Protection for all targets at any time by using the exit incantation for Insubstantial. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
     book: The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: May not move from their starting location, and are unaffected by Blink and by Forced Movement effects. May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
@@ -104,14 +101,32 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : null
     book: Does not allow a player to have more than their maximum uses of an ability.
     key: ability:46:note
+- #49 Equipment: Armor, 1 Point [school] (Bard 2)
+    app : null
+    book: Neutral
+    key: ability:49:school
+- #50 Equipment: Shield, Medium [school] (Bard 5, Healer 3)
+    app : null
+    book: Neutral
+    key: ability:50:school
 - #50 Equipment: Shield, Medium [effect] (Bard 5, Healer 3)
     app : May wield up to a Medium shield.
     book: May wield up to a Medium shield (but may carry extras).
     key: ability:50:effect
+- #51 Equipment: Shield, Small [school] (Bard 3, Druid 2, Healer 1)
+    app : null
+    book: Neutral
+    key: ability:51:school
 - #51 Equipment: Shield, Small [effect] (Bard 3, Druid 2, Healer 1)
     app : May wield a Small shield.
     book: May wield a Small shield (but may carry extras).
     key: ability:51:effect
+- #52 Equipment: Weapon, Short [school] (Bard 1, Druid 1, Healer 1, Wizard 1)
+    app : null
+    book: Neutral
+    key: ability:52:school
+- #55 Evolution: no class table uses it
+    key: ability:55:unused
 - #57 Extend Immunities [limitation] (Paladin 3)
     app : Type of ability must be chosen at the time of casting and may not be changed. The caster may only have one instance of Extend Immunities at a time.
     book: Type of Ability must be chosen at the time of casting and may not be changed. The caster may only have one instance of Extend Immunities at a time.
@@ -129,11 +144,10 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : null
     book: Red strip and white strip
     key: ability:64:materials
-- #69 Greater Harden [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Healer 3)
-    book: Self  (Warrior Juggernaut)
-    key: ability:69:range:shared
+- #71 Greater Mend [range] (Archer Artificer), from the class table entry
+    app : null
+    book: Touch
+    key: ability:71:range@Archer
 - #73 Guardian [limitation] (Paladin 6)
     app : Loses all instances of Protection from Magic and Extend Immunities. May only have one instance of Imbue Shield active at a time.
     book: Lose all instances of Extend Immunities and Protection from Magic. May only have one instance of Imbue Shield at a time.
@@ -150,11 +164,6 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : You only gain the benefit of an option if you already have that ability.
     book: Gain the benefit of an option only if that ability was chosen at level 4.
     key: ability:80:note
-- #81 Imbue Shield [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Healer 4)
-    book: Touch  (Paladin Guardian)
-    key: ability:81:range:shared
 - #81 Imbue Shield [incantation]: one app entry is shared by classes the book treats differently
     app : "This Shield shall neither bend nor break" x3
     book: "This Shield shall neither bend nor break" x3  (Healer 4)
@@ -183,7 +192,7 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
 - #91 Legend [range] (Bard 6)
     app : null
     book: Self
-    key: ability:91:range
+    key: ability:91:range@Bard
 - #93 Lost [note] (Bard 5)
     app : If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.
     book: If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.
@@ -197,12 +206,22 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     book: Destroyed or damaged item is repaired, or one point of armor in one location is repaired.  (Bard 2, Druid 1, Healer 3, Wizard 1)
     book: Destroyed or damaged item is repaired. One point of armor in one location is repaired.  (Archer 2, Archer Sniper, Scout Apex)
     key: ability:98:effect:shared
+- #99 Missile Block: no class table uses it
+    key: ability:99:unused
+- #100 Momentum [range] (Archer Sniper), from the class table entry
+    app : null
+    book: Self
+    key: ability:100:range@Archer
+- #100 Momentum [range] (Barbarian Berserker), from the class table entry
+    app : null
+    book: Self
+    key: ability:100:range@Barbarian
 - #100 Momentum [limitation] (Archer Sniper, Barbarian Berserker, Warrior Marauder)
     app : Kill trigger.
     book: Kill Trigger
     key: ability:100:limitation
-- #101 Mutation: not in the book (not used by any class table)
-    key: ability:101:not-in-book
+- #101 Mutation: no class table uses it, and it is not in the book
+    key: ability:101:unused
 - #103 Naturalize Magic [effect] (Druid 6)
     app : Bearer may cast Dispel Magic (m) by incanting "<player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
     book: Bearer may cast Dispel Magic (m) by incanting"<Player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
@@ -247,11 +266,10 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : Arrow with yellow head cover labeled 'Pinning'
     book: Arrow with yellow head cover labeled 'Pinning'.
     key: ability:109:materials
-- #111 Poison [range]: one app entry is shared by classes the book treats differently
+- #111 Poison [range] (Druid 2)
     app : Self
-    book: Other  (Druid 2)
-    book: Self  (Anti-Paladin 2, Assassin 2, Assassin Look The Part)
-    key: ability:111:range:shared
+    book: Other
+    key: ability:111:range@Druid
 - #111 Poison [effect]: one app entry is shared by classes the book treats differently
     app : The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.
     book: The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.  (Druid 2, Anti-Paladin 2)
@@ -272,7 +290,7 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
 - #120 Raise Dead [range] (Healer 3)
     app : Touch
     book: Other
-    key: ability:120:range
+    key: ability:120:range@Healer
 - #127 Resurrect [incantation]: one app entry is shared by classes the book treats differently
     app : "Sword Cut, spear stab, mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee."
     book: "Sword Cut, spear stab, mace smash, arrow jab, Let the white light of healing descend on thee. Let the white light of healing stop thy spilling blood. Let the white light of healing mend thy bones. Let the white light of healing close thy wounds. Let the white light of healing restore thy vigor. The white light of healing hath resurrected thee."  (Druid 5, Healer 3)
@@ -295,11 +313,6 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : null
     book: This is a Forced Movement effect.
     key: ability:134:note
-- #136 Sleight of Mind [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Bard 4)
-    book: Self  (Scout Apex)
-    key: ability:136:range:shared
 - #137 Snaring Vines [effect] (Druid 6)
     app : Bearer may cast Hold Person (m) by incanting "<player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
     book: Bearer may cast Hold Person (m) by incanting "<Player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.
@@ -348,6 +361,8 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : null
     book: This is a Forced Movement effect.
     key: ability:162:note
+- #164 Trickery: no class table uses it
+    key: ability:164:unused
 - #166 True Grit [incantation] (Warrior 3)
     app : "The wicked flee when I pursue"
     book: "The wicked flee when I pursue" immediately after dying
@@ -360,16 +375,23 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : Bearer is Cursed and cannot respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) white can only be cast with the bearer as the target and ignores the requirement for the bearer to have not movedd from where they died. For the duration of the Enchantment, the bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. This Enchantment is Persistent, and remains active while the bearer is dead.
     book: Bearer is Cursed and cannot Respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) which can only be cast with the bearer as the target, and ignores the requirement for the bearer to have not moved from where they died. For the duration of the Enchantment, the bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. This enchantment is Persistent, and remains active while the bearer is dead.
     key: ability:167:effect
-- #169 Void Touched [range]: one app entry is shared by classes the book treats differently
-    app : Other
-    book: Other  (Wizard 5)
-    book: Self  (Anti-Paladin Corruptor)
-    key: ability:169:range:shared
 - #169 Void Touched [incantation]: one app entry is shared by classes the book treats differently
     app : "Embrace the old ones and surrender thyself" x3
     book: "Embrace the old ones and surrender thyself " x3  (Wizard 5)
     book: "Embrace the old ones and surrender thyself" x3  (Anti-Paladin Corruptor)
     key: ability:169:incantation:shared
+- #175 Equipment: Weapon, Long [school] (Bard 4, Druid 4, Wizard 5)
+    app : null
+    book: Neutral
+    key: ability:175:school
+- #176 Equipment: Weapon, Hinged [school] (Healer 2)
+    app : null
+    book: Neutral
+    key: ability:176:school
+- #177 Equipment: Weapon, Great [school] (Druid 5)
+    app : null
+    book: Neutral
+    key: ability:177:school
 - #182 Immune to Command: not in the book (Anti-Paladin 1, Barbarian 1, Paladin 1)
     key: ability:182:not-in-book
 - #183 Immune to Flame: not in the book (Anti-Paladin 1)
@@ -378,6 +400,10 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     key: ability:184:not-in-book
 - #185 Immune to Death: not in the book (Paladin 1)
     key: ability:185:not-in-book
+- #186 Equipment: Armor, 1 Point [school] (Bard 6)
+    app : null
+    book: Neutral
+    key: ability:186:school
 - #188 Ancestral Armor [limitation] (Warrior 6)
     app : Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.
     book: null
@@ -386,66 +412,6 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.
     book: Engulfing Effects that do not strike the bearer's armor, abilities that ignore armor entirely, and abilities that have been entirely negated due to Ability Order do not trigger Ancestral Armor. Phasing equipment interacts with armor worn by the bearer as though Ancestral Armor was not present.
     key: ability:188:note
-- #191 Trickery [type] (Assassin 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:191:type
-- #191 Trickery [school] (Assassin 1)
-    app : null
-    book: Sorcery
-    key: ability:191:school
-- #191 Trickery [range] (Assassin 1)
-    app : null
-    book: Self
-    key: ability:191:range
-- #192 Berserk [type] (Barbarian 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:192:type
-- #192 Berserk [school] (Barbarian 1)
-    app : null
-    book: Sorcery
-    key: ability:192:school
-- #192 Berserk [range] (Barbarian 1)
-    app : null
-    book: Self
-    key: ability:192:range
-- #193 Enlightened Soul [type] (Monk 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:193:type
-- #193 Enlightened Soul [school] (Monk 1)
-    app : null
-    book: Protection
-    key: ability:193:school
-- #193 Enlightened Soul [range] (Monk 1)
-    app : null
-    book: Self
-    key: ability:193:range
-- #194 Missile Block [type] (Monk 1)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:194:type
-- #194 Missile Block [school] (Monk 1)
-    app : null
-    book: Protection
-    key: ability:194:school
-- #194 Missile Block [range] (Monk 1)
-    app : null
-    book: Self
-    key: ability:194:range
-- #196 Evolution [type] (Scout 5)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:196:type
-- #196 Evolution [school] (Scout 5)
-    app : null
-    book: Sorcery
-    key: ability:196:school
-- #196 Evolution [range] (Scout 5)
-    app : null
-    book: Self
-    key: ability:196:range
 - #198 Harden [incantation] (Warrior 1)
     app : "I enchant thee with Harden" x3
     book: "I enchant thee with harden" x3
@@ -454,18 +420,6 @@ Abilities checked: 195 used by a class, 200 in the app's master list, 180 in the
     app : Bearer's wielded weapons or shield may only be destroyed or damaged by Magic Balls/Verbals which destroy objects e.g. Fireball or Pyrotechnics.
     book: Bearer's wielded weapons or shield may only be destroyed by Magic Balls/Verbals which destroy objects, e.g. Fireball or Pyrotechnics.
     key: ability:198:effect
-- #199 Imbue Armor [type] (Warrior Juggernaut)
-    app : Trait
-    book: Granted as a Trait
-    key: ability:199:type
-- #199 Imbue Armor [school] (Warrior Juggernaut)
-    app : null
-    book: Protection
-    key: ability:199:school
-- #199 Imbue Armor [range] (Warrior Juggernaut)
-    app : null
-    book: Self
-    key: ability:199:range
 - #200 Phoenix Tears [effect] (Warrior Juggernaut)
     app : Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. When the Frozen State is ended, the bearer is affected as follows: 1. All wounds are removed. 2. All States that would be removed by death or Respawning are removed. 3. All Ongoing Effects with a timer expire. 4. All of their carried equipment is fully repaired. 5. All non-persistent enchantments, other than Phoenix Tears, are removed. Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.
     book: Enchanted player does not die as normal. When the player would otherwise die they instead become Frozen for 30 seconds. If the player is still enchanted when the Frozen State elapses or is removed: 1. Remove all wounds. 2. Remove all States that would be removed by death or respawning. 3. Remove all Ongoing Effects with a timer. 4. Repair all carried equipment. 5. Remove all non-persistent enchantments other than Phoenix Tears. 6. Remove a strip. Additionally, Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.

@@ -10,6 +10,10 @@
 // level. That leaves the higher levels, whose points can buy the most, as full
 // as possible.
 
+// Only the version tag of a new list comes from the app, so a seeded list is
+// a current one and the start-up migration leaves it alone.
+import { CURRENT_AMTGARD_VERSION } from './rules'
+
 export type SavedSpell = { id: number; purchased: number; rolledDown?: Record<string, number>; experienced?: number }
 export type SavedLevel = { level: number; points: number; spells: SavedSpell[] }
 export type SavedList = {
@@ -40,7 +44,7 @@ export function canonicalRemaining(start: number[], demand: number[]): { remaini
   return { remaining, feasible: carry === 0, shortfall: carry }
 }
 
-export function emptyCasterList(id: number, className: string, maxLevel: number, lookThePart: boolean, name?: string, version: string | null = 'V8.7'): SavedList {
+export function emptyCasterList(id: number, className: string, maxLevel: number, lookThePart: boolean, name?: string, version: string | null = CURRENT_AMTGARD_VERSION): SavedList {
   const list: SavedList = {
     id,
     version: version ?? undefined,

@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { MARTIAL_CLASS_SPELL_LISTS } from './rules'
+import { CURRENT_AMTGARD_VERSION, MARTIAL_CLASS_SPELL_LISTS } from './rules'
 import type { SavedList } from './model'
 
 export type MartialItem =
@@ -14,7 +14,7 @@ export function newMartialList(id: number, className: string, maxLevel: number, 
   const table = JSON.parse(JSON.stringify(MARTIAL_CLASS_SPELL_LISTS[className]))
   return {
     id,
-    version: 'V8.7',
+    version: CURRENT_AMTGARD_VERSION,
     name: name ?? `${className} L${maxLevel}${lookThePart ? ' LTP' : ''}`,
     class: className,
     maxLevel,

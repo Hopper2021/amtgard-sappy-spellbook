@@ -4,6 +4,7 @@
 // Usage:
 //   node e2e/tools/rules-audit.mjs --pdf <rulebook.pdf> [--rop <amtgard-rop checkout>] [--out <report.txt>]
 //   node e2e/tools/rules-audit.mjs --rop <amtgard-rop checkout> [--out <report.txt>]
+//   --app <file> --app-label <text> checks another copy of the data, --exceptions <file> another exceptions list.
 //
 // Sources:
 //   --pdf  The official rulebook PDF. Read with `pdftotext -raw` (it ships with
@@ -53,6 +54,7 @@ const ropDir = opt('--rop')
 const outPath = opt('--out')
 const jsonPath = opt('--json')
 const appPath = opt('--app') || path.join(repo, 'src', 'appConstants.js')
+const appLabel = opt('--app-label') || 'src/appConstants.js'
 const exceptionsPath = opt('--exceptions') || path.join(here, 'rules-audit-exceptions.json')
 if (!pdfPath && !ropDir) {
   console.error('Give --pdf <rulebook.pdf>, --rop <amtgard-rop checkout>, or both.')
@@ -685,7 +687,7 @@ const out = []
 const sourceLine = book.kind === 'pdf'
   ? `PDF ${path.basename(book.file)} ("${book.version}")${secondary ? `, cross-checked with the markdown at ${secondary.commit}` : ''}`
   : `markdown rulebook at ${book.commit || book.dir}`
-out.push(`Rules audit of src/appConstants.js (${app.CURRENT_AMTGARD_VERSION_NAME}) against the ${sourceLine}`)
+out.push(`Rules audit of ${appLabel} (${app.CURRENT_AMTGARD_VERSION_NAME}) against the ${sourceLine}`)
 out.push(`${findings.length} differences: ${open.length} open, ${excepted.length} listed as intended in ${path.basename(exceptionsPath)}${stale.length ? `, ${stale.length} stale exceptions` : ''}.`)
 out.push(`Abilities checked: ${usages.size} used by a class, ${app.ALL_SPELLS.length} in the app's master list, ${book.master.size} in the book's ability list.`)
 const sections = ['Abilities', 'Caster tables', 'Martial tables', 'Archetypes', 'Equipment', 'Found in the PDF']
