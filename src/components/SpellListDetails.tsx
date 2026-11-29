@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { Container, Row, Button, Col, Form } from 'react-bootstrap'
+import { Alert, Container, Row, Button, Col, Form } from 'react-bootstrap'
 import { useNavigate, useParams } from 'react-router-dom'
 import {
   ALL_SPELLS,
@@ -61,6 +61,7 @@ interface SpellList {
   lookThePart: boolean
   lookThePartSpells?: any[]
   levels: SpellLevel[]
+  migrationWarnings?: string[]
 }
 
 interface EquipmentByClass {
@@ -1404,8 +1405,30 @@ const SpellListDetails = () => {
     return <Container><p>Spell list not found.</p></Container>
   }
 
+  // Set by the V8.08 migration (src/migrateLists.ts) when it removed something from this list.
+  const migrationWarnings: string[] = Array.isArray(spellList.migrationWarnings) ? spellList.migrationWarnings : []
+  const dismissMigrationWarnings = () => {
+    const lists = JSON.parse(localStorage.getItem('allSpellLists') || '[]')
+    const updated = lists.map((list: SpellList) => {
+      if (list.id !== spellList.id) return list
+      const { migrationWarnings: _dismissed, ...rest } = list
+      return rest
+    })
+    localStorage.setItem('allSpellLists', JSON.stringify(updated))
+    setRefreshKey(prev => prev + 1)
+  }
+
   return (
     <Container key={refreshKey} className="p-3 pb-5">
+      {migrationWarnings.length > 0 && (
+        <Alert variant="warning" className="mb-3" data-testid="migration-warnings">
+          <p>This list was updated to the V8.08 rulebook. Some spells no longer fit, so they were removed and their points refunded.</p>
+          {migrationWarnings.map((warning, index) => (
+            <p key={index} className="mb-1">{warning}</p>
+          ))}
+          <Button variant="outline-dark" size="sm" className="mt-2" onClick={dismissMigrationWarnings}>Got it</Button>
+        </Alert>
+      )}
       <Row className="d-flex">
         <Col xs="auto" className="pe-0">
           <h4>Overview</h4>

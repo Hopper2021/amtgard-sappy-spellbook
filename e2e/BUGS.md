@@ -99,8 +99,16 @@ The first phone runs built the app with `IS_APK = false`, the website setting. T
 
 Tests: two in `device/device.spec.ts` (phone only): the header buttons start below the status bar, and a tap near the top of the back arrow goes back. Both fail with either setting.
 
+## BUG-012: Juggernaut does not take away the Warrior's Harden
+
+Found in phase 2, while the V8.08 migration was being tested. Juggernaut reads "Replace Harden with Greater Harden (Self) (ex) at the same frequency", and the app adds Greater Harden, but Harden stays on the list as if nothing replaced it. True Grit and Ancestral Armor, which Juggernaut also takes away, are marked correctly.
+
+The martial edit screen finds the abilities an archetype takes away by name, and two entries are called Harden: the caster entry (#74) and the Warrior's own (#198). The lookup found #74, which no Warrior list holds. Ancestral Armor had the same problem and was already looked up by its Warrior id (#188) first, so Harden now is too (`src/martialRules.ts`).
+
+Saved Warrior lists with Juggernaut get the right marking when the V8.08 migration rebuilds them. Fixed in phase 2. Test: "a Juggernaut keeps the archetype and loses Harden, Ancestral Armor and True Grit" in `src/migrateLists.test.js`.
+
 ## Checked and found consistent
 
-Warlock was a suspect, because the pass that removes forbidden spells lists more schools (Protection, Neutral) than the greyed-out list does (Spirit, Sorcery, Command). With the V8.7 tables there is no Wizard Verbal in Protection or Neutral, so the two agree on every spell, and both match the Warlock text ("no Verbals outside Death and Flame"). `archetype-consistency.spec.ts` checks this for every caster archetype and all of them pass. The extra schools in the code will matter if a rulebook update adds such a spell.
+Warlock was a suspect, because the pass that removes forbidden spells listed more schools (Protection, Neutral) than the greyed-out list did (Spirit, Sorcery, Command). With the V8.7 tables there was no Wizard Verbal in Protection or Neutral, so the two agreed on every spell. Phase 1 moved both onto `src/casterRules.ts`. V8.08 widened the rule to "Verbals or Magic Balls from any School other than the Death and Flame Schools", and both now use that one check (`isWarlockForbidden`). `archetype-consistency.spec.ts` checks that they agree for every caster archetype.
 
 On the martial edit screen, a choice that an archetype overrides stays saved and is shown as restricted (Artificer replaces an Archer's arrow picks, for example). The details page shows "-" for it and the pick comes back when the archetype is cleared. The code handles this case on purpose, so the random martial test does not flag it.

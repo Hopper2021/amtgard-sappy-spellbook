@@ -18,6 +18,7 @@ export const KNOWN_BUGS: Record<string, { title: string; fixedIn?: string }> = {
   'BUG-009': { title: 'Opening a V8.6.4 martial list drops its Look The Part choices', fixedIn: 'phase 1' },
   'BUG-006': { title: 'Pressing the Add or Remove button that is already active switches to the other mode', fixedIn: 'phase 1' },
   'BUG-011': { title: 'Android 15 and newer: the top of the header buttons sits under the status bar and ignores taps' },
+  'BUG-012': { title: 'Juggernaut does not take away the Warrior\'s Harden', fixedIn: 'phase 2' },
 }
 
 /** Archetype checks in archetype-consistency.spec.ts that fail today, by `${archetype}:${check}`. */

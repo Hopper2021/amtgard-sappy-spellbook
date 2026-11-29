@@ -32,28 +32,6 @@ const App = () => {
   
   const allSpellLists = JSON.parse(localStorage.getItem('allSpellLists') || '[]')
 
-  const updateLocalStorage = (modifiedSpellList) => {
-    const updatedAllSpellLists = allSpellLists.map((list) =>
-      list.id === modifiedSpellList.id ? modifiedSpellList : list
-    )
-		localStorage.setItem('allSpellLists', JSON.stringify(updatedAllSpellLists))
-	}
-
-  const updateOldVersionedSpellList = (clickedSpellList) => {
-    const newlyVersionsClickedList = {
-        id: parseInt(clickedSpellList.id || '0'),
-        version: "V8.7",
-        name: clickedSpellList?.name || 'My SpellBook',
-        class: clickedSpellList?.class || 'Bard',
-        maxLevel: clickedSpellList?.maxLevel || 1,
-        lookThePart: clickedSpellList?.lookThePart || false,
-        levels: clickedSpellList?.levels || [],
-        // Martial lists keep their Look The Part abilities and the choice made among them.
-        ...(Array.isArray(clickedSpellList?.lookThePartSpells) ? { lookThePartSpells: clickedSpellList.lookThePartSpells } : {}),
-      }
-    updateLocalStorage(newlyVersionsClickedList)
-  }
-
   const handleClose = () => {
     setOpenModal(false)
     setDeleteToggleModal(false)
@@ -152,10 +130,9 @@ const App = () => {
                 onTouchStart={() => handleLongPressStart(spellList)}
                 onTouchEnd={handleLongPressEnd}
                 onClick={() => {
-                  if (spellList.version === "V8.6.4") {
-                    updateOldVersionedSpellList(spellList)
-                  }
-                  spellList.version && (spellList.version === CURRENT_AMTGARD_VERSION || spellList.version === "V8.6.4") // needs this when updating 8.6.4 to 8.7.
+                  // V8.7 and V8.6.4 lists were brought up to the current rulebook at start-up
+                  // (src/savedLists.ts). Lists from before versions were tracked open read-only.
+                  spellList.version === CURRENT_AMTGARD_VERSION
                   ? navigate(`/listDetails/${spellList.id}`)
                   : navigate(`/legacyListDetails/${spellList.id}`)
                 }}
