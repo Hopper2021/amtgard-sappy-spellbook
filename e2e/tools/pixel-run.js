@@ -11,9 +11,6 @@
 // The test build is installed as com.swiftgard.app.e2e, next to the Play Store
 // app. The Play Store app and its saved lists are never touched.
 //
-// The web part is built the way the Play Store release is: with IS_APK set to
-// true in src/appConstants.js (release commit 24a4e2a differs from main in that
-// line only). The file is put back as soon as the web build ends.
 // Everything printed here is also written to run.log in the report folder.
 
 const { spawn, spawnSync } = require('child_process')
@@ -33,14 +30,6 @@ const outDir = path.join(repo, reportDir)
 const SUFFIX = '.e2e'
 const PACKAGE = `com.swiftgard.app${SUFFIX}`
 const APK = path.join(repo, 'android', 'app', 'build', 'outputs', 'apk', 'debug', 'app-debug.apk')
-const CONSTANTS = path.join(repo, 'src', 'appConstants.js')
-const AS_WEBSITE = 'export const IS_APK = false'
-const AS_APP = 'export const IS_APK = true'
-// Set while src/appConstants.js holds the app setting, so that it is put back
-// however this script ends.
-let restoreConstants = () => {}
-process.on('exit', () => restoreConstants())
-process.on('SIGINT', () => process.exit(130))
 
 fs.mkdirSync(outDir, { recursive: true })
 const logFile = path.join(outDir, 'run.log')
@@ -165,21 +154,8 @@ function findJavaHome() {
     if (!fs.existsSync(path.join(repo, 'node_modules', '@playwright', 'test'))) {
       if (await run('Install packages', 'npm ci --no-audit --no-fund')) stop('npm ci failed. See the output above.')
     }
-    const constants = fs.readFileSync(CONSTANTS, 'utf8')
-    if (constants.includes(AS_WEBSITE)) {
-      restoreConstants = () => {
-        fs.writeFileSync(CONSTANTS, constants)
-        restoreConstants = () => {}
-      }
-      fs.writeFileSync(CONSTANTS, constants.replace(AS_WEBSITE, AS_APP))
-      environment.build = 'IS_APK true for the web build, as in the Play Store release'
-    } else {
-      environment.build = constants.includes(AS_APP) ? 'IS_APK was already true' : 'src/appConstants.js has no IS_APK line, built as it is'
-    }
-    log(`App setting: ${environment.build}\n`)
-    const webBuild = await run('Build the web app', 'npm run build', { env: buildEnv })
-    restoreConstants()
-    if (webBuild) stop('The web build failed.')
+    environment.build = 'new test build from the working tree'
+    if (await run('Build the web app', 'npm run build', { env: buildEnv })) stop('The web build failed.')
     if (await run('Copy the web app into the Android project', 'npx cap sync android', { env: buildEnv })) stop('cap sync failed.')
     // Named with its folder: cmd.exe does not look in the current folder when
     // NoDefaultCurrentDirectoryInExePath is set.
