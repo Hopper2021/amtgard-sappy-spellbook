@@ -22,12 +22,14 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# end-to-end test output (the baseline report in e2e/reports/baseline is kept)
+# end-to-end test output (the summaries of the reports listed here are kept)
 /e2e/reports/*
 !/e2e/reports/baseline
 !/e2e/reports/phase-1
+!/e2e/reports/pixel-phase-1
 /e2e/reports/baseline/*
 /e2e/reports/phase-1/*
+/e2e/reports/pixel-phase-1/*
 !/e2e/reports/*/summary.md
 !/e2e/reports/*/outcomes.json
 !/e2e/reports/*/compare-with-baseline.txt

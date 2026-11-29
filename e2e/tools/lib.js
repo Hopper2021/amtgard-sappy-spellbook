@@ -34,7 +34,9 @@ function readRows(file) {
     }
     for (const child of suite.suites || []) walk(child, [...path, child.title], fileName)
   }
-  for (const suite of report.suites) walk(suite, [], suite.title)
+  // File names in a subfolder carry the OS's separator. Written with / so that
+  // runs from Windows and from other systems compare.
+  for (const suite of report.suites) walk(suite, [], suite.title.replace(/\\/g, '/'))
   return { rows, stats: report.stats, config: report.config }
 }
 
