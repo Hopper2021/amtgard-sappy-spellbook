@@ -21,6 +21,13 @@ Environment variables:
 
 The whole suite takes about 20 minutes on two CPU cores. The random sequences are most of that.
 
+## On an Android phone
+
+```
+node e2e/tools/pixel-run.js <label>
+```
+
+Plug in one phone with USB debugging on. The script builds the app as a test build, installs it as `com.swiftgard.app.e2e` next to the Play Store app (which it never touches), and runs the player flows and the checks in `e2e/device` inside the app's WebView. It needs Node.js, the Android SDK and a JDK 17 or newer (it uses the one that ships with Android Studio if `JAVA_HOME` is not set). The report, the log and the screenshots go to `e2e/reports/pixel-<label>`. `--skip-build` reuses the test build already on the phone, and `--check` only reports on the tools and the phone.
 ## What is covered
 
 - `flows-*.spec.ts`: what a player does. Creating, renaming, modifying and deleting lists for all 12 classes, buying and removing spells, the three refusal messages, the long-press pop-up, Experienced, martial choices, tips, patch notes, bug reporting, the back arrow, direct links, and lists saved by old versions.
@@ -32,6 +39,7 @@ The whole suite takes about 20 minutes on two CPU cores. The random sequences ar
 - `bugs-points.spec.ts`: the shortest known steps for the point bugs.
 - `points-repair.spec.ts`: lists saved with wrong point totals are put right, a list that holds more than it can pay for is flagged, and archetypes that change prices reprice what the list holds.
 - `src/points.test.js` (Jest): the point calculation on its own.
+- `e2e/device/device.spec.ts` (phone only): cold start, lists surviving an app restart, the system back button, the header buttons against the status bar (with real screen taps), and screenshots of the main screens.
 
 ## Logged bugs
 

@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/test'
-import { listRow, longPress, mainText, open, savedLists, seedAndOpen, trackErrors } from '../helpers/app'
+import { test, expect } from '../helpers/test'
+import { appUrl, listRow, longPress, mainText, open, savedLists, seedAndOpen, trackErrors } from '../helpers/app'
 import { emptyCasterList } from '../helpers/model'
 import { newMartialList } from '../helpers/martial'
 import { knownBug } from '../helpers/known-bugs'
@@ -134,7 +134,7 @@ test.describe('navigation', () => {
     test(`a link to a list that does not exist (${route}) does not blank the app`, async ({ page }) => {
       if (blanksToday) knownBug('BUG-008')
       await seedAndOpen(page, [emptyCasterList(1, 'Healer', 3, false)])
-      await page.goto(`./#${route}`)
+      await page.goto(appUrl(`./#${route}`))
       await page.reload()
       await expect(page.locator('nav.navbar')).toBeVisible()
     })

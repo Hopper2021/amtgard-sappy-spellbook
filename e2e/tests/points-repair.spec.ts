@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { addSpell, mainText, open, readEdit, removeSpell, savedList, seedAndOpen, toastText, trackErrors } from '../helpers/app'
 import { canonicalRemaining, emptyCasterList, SavedList, startingPoints } from '../helpers/model'
 import { newMartialList } from '../helpers/martial'

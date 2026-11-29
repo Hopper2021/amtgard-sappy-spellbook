@@ -1,4 +1,5 @@
-import { test, expect, Page } from '@playwright/test'
+import { Page } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { addSpell, EditView, mainText, open, readEdit, savedList, seedAndOpen, trackErrors } from '../helpers/app'
 import { emptyCasterList, SavedList } from '../helpers/model'
 import { CASTER_ARCHETYPES, CASTER_CLASSES, casterEntries, casterSpellId, EXPERIENCED_ID, spellById } from '../helpers/rules'

@@ -1,5 +1,5 @@
-import { test, expect } from '@playwright/test'
-import { createListViaUi, listRow, longPress, mainText, open, savedLists, seedAndOpen, trackErrors } from '../helpers/app'
+import { test, expect } from '../helpers/test'
+import { appUrl, createListViaUi, listRow, longPress, mainText, open, savedLists, seedAndOpen, trackErrors } from '../helpers/app'
 import { emptyCasterList, startingPoints } from '../helpers/model'
 import { knownBug } from '../helpers/known-bugs'
 import { ALL_CLASSES, CASTER_CLASSES, CURRENT_AMTGARD_VERSION, CURRENT_AMTGARD_VERSION_NAME, MARTIAL_CLASS_SPELL_LISTS } from '../helpers/rules'
@@ -7,7 +7,7 @@ import { ALL_CLASSES, CASTER_CLASSES, CURRENT_AMTGARD_VERSION, CURRENT_AMTGARD_V
 test.describe('home screen', () => {
   test('first visit shows the empty state and turns tips on', async ({ page }) => {
     const errors = trackErrors(page)
-    await page.goto('./')
+    await page.goto(appUrl('./'))
     await expect(page.getByText('No Spell Books Found')).toBeVisible()
     await expect(page.getByText('Long press on a spell book to modify its base data or delete it.')).toBeVisible()
     expect(await page.evaluate(() => localStorage.getItem('enableTips'))).toBe('true')

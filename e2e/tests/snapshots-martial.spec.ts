@@ -1,4 +1,5 @@
-import { test, expect, Page } from '@playwright/test'
+import { Page } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { mainText, open, seedAndOpen, settle, trackErrors } from '../helpers/app'
 import { martialButtons, martialEditText, newMartialList, readMartialEdit } from '../helpers/martial'
 import { MARTIAL_CLASSES, MARTIAL_CLASS_SPELL_LISTS, spellName } from '../helpers/rules'

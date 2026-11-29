@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { Action, CasterRun, formatViolations } from '../helpers/caster-run'
 import { knownBug } from '../helpers/known-bugs'
 import { casterEntries, casterSpellId, EXPERIENCED_ID, spellById, spellName, TableEntry } from '../helpers/rules'

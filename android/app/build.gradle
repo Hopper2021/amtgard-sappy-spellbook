@@ -17,6 +17,13 @@ android {
         }
     }
     buildTypes {
+        debug {
+            // Lets a test build sit next to the Play Store app on the same phone:
+            // gradlew assembleDebug -Pe2eSuffix=.e2e
+            if (project.hasProperty('e2eSuffix')) {
+                applicationIdSuffix project.property('e2eSuffix')
+            }
+        }
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'

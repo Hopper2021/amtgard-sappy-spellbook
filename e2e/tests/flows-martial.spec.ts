@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { longPress, mainText, open, savedList, seedAndOpen, settle, trackErrors } from '../helpers/app'
 import { choiceGroups, martialButtons, newMartialList, readMartialEdit } from '../helpers/martial'
 import { RAW, spellName } from '../helpers/rules'

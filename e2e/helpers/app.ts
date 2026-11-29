@@ -6,6 +6,10 @@ export type EditSpellRow = { name: string; purchased: number; cost: number | nul
 export type EditLevel = { level: number; points: number; available: number; spells: EditSpellRow[] }
 export type EditView = { mode: 'Add' | 'Remove'; heading: string; levels: EditLevel[] }
 
+// On a device the app is not served from a base URL the runner knows, so the
+// full address comes from E2E_APP_URL (https://localhost/ inside the Capacitor WebView).
+export const appUrl = (path: string) => (process.env.E2E_APP_URL ? new URL(path, process.env.E2E_APP_URL).toString() : path)
+
 /** Collects uncaught errors and console errors so a test can assert the page stayed healthy. */
 export function trackErrors(page: Page): string[] {
   const errors: string[] = []
@@ -27,7 +31,7 @@ export async function settle(page: Page) {
  * focused on the content under test.
  */
 export async function seedAndOpen(page: Page, lists: SavedList[] | null, route = '/', options: { tips?: boolean } = {}) {
-  await page.goto('./')
+  await page.goto(appUrl('./'))
   await page.evaluate(
     ({ lists, tips }) => {
       localStorage.clear()
@@ -41,7 +45,7 @@ export async function seedAndOpen(page: Page, lists: SavedList[] | null, route =
 
 /** Opens a hash route with a full reload, so components read storage fresh. */
 export async function open(page: Page, route: string) {
-  await page.goto(`./#${route}`)
+  await page.goto(appUrl(`./#${route}`))
   await page.reload()
   await page.locator('nav.navbar').waitFor()
 }

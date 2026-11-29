@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from '../helpers/test'
 import { addSpell, expandAllLevels, readEdit, savedList, seedAndOpen, settle, toastText, trackErrors } from '../helpers/app'
 import { emptyCasterList, SavedList } from '../helpers/model'
 import { ARCHETYPE_BUGS, knownBug } from '../helpers/known-bugs'
