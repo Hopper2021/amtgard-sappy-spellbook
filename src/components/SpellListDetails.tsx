@@ -44,6 +44,7 @@ import {
   RAIDER_LOOKTHEPART_SPELL,
   ARTIFICER_LOOKTHEPART_SPELL,
 } from '../appConstants'
+import { isWarlockDoubled } from '../casterRules.ts'
 import { IoIosWarning } from 'react-icons/io'
 
 interface SpellLevel {
@@ -605,11 +606,11 @@ const SpellListDetails = () => {
     ) {
       archetypeMultiplier *= 2
     }
+    // Warlock (V8.08): Verbals and Magic Balls in the Death and Flame Schools give double the uses.
     if (
       isWarlock &&
       allSpell &&
-      allSpell.type === 'Verbal' &&
-      (allSpell.school === 'Death' || allSpell.school === 'Flame')
+      isWarlockDoubled(allSpell)
     ) {
       archetypeMultiplier *= 2
     }

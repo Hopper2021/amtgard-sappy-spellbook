@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { Alert, Container, Row, Accordion, Button, CardHeader, Modal } from 'react-bootstrap'
 import { ALL_SPELLS, DRUID_SPELLS, CURRENT_AMTGARD_VERSION } from '../appConstants'
-import { adjustedSpellsFor } from '../casterRules.ts'
+import { adjustedSpellsFor, isWarlockForbidden } from '../casterRules.ts'
 import { computePoints } from '../points.js'
 import { useNavigate, useParams } from 'react-router-dom'
 import { Toast, ToastContainer } from 'react-bootstrap'
@@ -628,8 +628,7 @@ const EditSpells = () => {
                       warlockArchetype && modifiedSpellList.levels.some(level =>
                         level.spells.some(s => s.id === warlockArchetype.id)
                       ) &&
-                      spell?.type === 'Verbal' &&
-                      ['Spirit', 'Sorcery', 'Command'].includes(spell?.school || '')
+                      spell && isWarlockForbidden(spell)
                     ) archetypes.push('Warlock')
                     if (
                       battleMageArchetype &&

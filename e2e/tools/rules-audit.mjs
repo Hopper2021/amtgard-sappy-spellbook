@@ -51,6 +51,7 @@ const opt = name => {
 const pdfPath = opt('--pdf')
 const ropDir = opt('--rop')
 const outPath = opt('--out')
+const jsonPath = opt('--json')
 const appPath = opt('--app') || path.join(repo, 'src', 'appConstants.js')
 const exceptionsPath = opt('--exceptions') || path.join(here, 'rules-audit-exceptions.json')
 if (!pdfPath && !ropDir) {
@@ -180,7 +181,8 @@ function readPdf(file) {
     for (let i = from; i < to; i++) {
       if (!isBlockStart(i)) continue
       const header = lines[i]
-      const t = lines[i + 1].match(/^T: (.+?)(?: S: (.+?))?(?: R: (.+))?$/)
+      // "T: Verbal S: Sorcery R: Self". One V8.08 line has no space after "R:".
+      const t = lines[i + 1].match(/^T:\s*(.+?)(?:\s+S:\s*(.+?))?(?:\s+R:\s*(.+))?$/)
       if (!t || t[1] === 'Type') continue
       // "Fireball Wi 4, Ap 6". One header in V8.08 ends in a stray comma ("Momentum Ar 6, Bn 6, Wa 6,").
       const codes = header.match(new RegExp(`\\s((?:(?:${CODE_RE}) \\d,? ?)+)$`))
@@ -439,13 +441,13 @@ const tagText = tags => [...tags].sort((a, b) => TAG_ORDER.indexOf(a) - TAG_ORDE
 const entryText = (e, joiner = '') => [e.name, e.range ? `(${e.range})` : null, joiner || null, e.frequency ? frequencyText(e.frequency) : null, ...tagText(e.tags)].filter(Boolean).join(' ')
 
 const findings = []
-const add = (section, key, message, details = []) => findings.push({ section, key, message, details })
+const add = (section, key, message, details = [], data = null) => findings.push({ section, key, message, details, data })
 
 // Which ability entries each class uses, and what the book says for that class.
 const usages = new Map() // id -> [{ cls, where, block, range }]
-const use = (id, cls, where, range) => {
+const use = (id, cls, where, range, appRange, trait = false, school = null) => {
   if (!usages.has(id)) usages.set(id, [])
-  usages.get(id).push({ cls, where, range })
+  usages.get(id).push({ cls, where, range, appRange, trait: Boolean(trait), school })
 }
 
 // Caster tables
@@ -476,7 +478,7 @@ for (const [cls, table] of Object.entries(CASTER_TABLES)) {
         add('Caster tables', `caster:${cls}:${s.id}:level`, `${where}: ${s.name} (#${s.id}) is not on the book's ${cls} ${level.level} list${elsewhere ? `, the book has it at ${elsewhere.level}` : ''}`)
         continue
       }
-      use(s.id, cls, where, b.range === '-' ? null : b.range)
+      use(s.id, cls, where, b.range === '-' ? null : b.range, undefined, false, b.school === '-' ? null : b.school)
       if (s.cost !== b.cost) add('Caster tables', `caster:${cls}:${s.id}:cost`, `${where}: ${s.name} costs ${s.cost}, book ${b.cost}`)
       if ((s.max ?? null) !== b.max) add('Caster tables', `caster:${cls}:${s.id}:max`, `${where}: ${s.name} max ${s.max ?? '-'}, book ${b.max ?? '-'}`)
       if (!sameFrequency(appFrequency(s.frequency), b.frequency)) add('Caster tables', `caster:${cls}:${s.id}:frequency`, `${where}: ${s.name} frequency ${frequencyText(appFrequency(s.frequency))}, book ${frequencyText(b.frequency)}`)
@@ -527,7 +529,11 @@ for (const cls of app.MARTIAL_CLASSES) {
         if (!Array.isArray(entries) || !(key in GROUPS)) continue
         const k = key === 'pickOneOfTwo' ? 'pickOne' : key
         appGroups[k] = [...(appGroups[k] || []), ...entries.map(appEntry)]
-        for (const e of entries) use(e.id, cls, `${cls} ${level.level}`, null)
+        for (const e of entries) {
+          // "Harden (Self) 1/Life (ex)": a range in the class table is that class's range.
+          const b = (bookGroups[k] || []).find(x => x.name && lower(x.name) === lower(nameOf(e.id)))
+          use(e.id, cls, `${cls} ${level.level}`, b?.range ?? null, e.range, e.trait)
+        }
       }
     }
     for (const k of new Set([...Object.keys(bookGroups), ...Object.keys(appGroups)])) {
@@ -548,7 +554,10 @@ for (const cls of app.MARTIAL_CLASSES) {
     : shared
       ? shared[1].split(/,\s*/).map(n => parseEntry(`${n} ${shared[2]}`))
       : bk.ltp ? [parseEntry(bk.ltp)] : []
-  for (const e of list.lookThePartSpells || []) use(e.id, cls, `${cls} Look The Part`, null)
+  for (const e of list.lookThePartSpells || []) {
+    const b = ltpBook.find(x => x.name && lower(x.name) === lower(nameOf(e.id)))
+    use(e.id, cls, `${cls} Look The Part`, b?.range ?? null, e.range, e.trait)
+  }
   compareEntries(`${cls} Look The Part`, `ltp:${cls}`, (list.lookThePartSpells || []).map(appEntry), ltpBook)
 
   // Equipment
@@ -569,7 +578,10 @@ for (const cls of app.MARTIAL_CLASSES) {
           const granted = app[`${constName(name)}${suffix}`]
           if (!Array.isArray(granted)) continue
           for (const e of granted.filter(x => x && typeof x.id === 'number')) {
-            use(e.id, cls, `${cls} ${name}`, null)
+            // "Gain Bear Strength (Self) 1/Life (ex)": a range in the archetype text is the range it grants.
+            const escaped = nameOf(e.id).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+            const tag = clean([block?.effect, block?.limitation].filter(Boolean).join(' '))?.match(new RegExp(`${escaped} \\((Self|Other|Touch|20'|50')\\)`))
+            use(e.id, cls, `${cls} ${name}`, tag ? tag[1] : null, e.range, e.trait)
             const a = appEntry(e)
             // "Gain Momentum Unlimited (ex)", or "Hold Person becomes 1/Life Charge x3 (m)".
             const variants = [entryText(a), entryText({ ...a, range: null }), entryText({ ...a, range: null }, 'becomes')]
@@ -585,34 +597,55 @@ for (const cls of app.MARTIAL_CLASSES) {
 for (const spell of app.ALL_SPELLS) {
   const uses = usages.get(spell.id) || []
   const master = book.master.get(keyOfName(spell.name))
-  const targets = uses.length ? uses : [{ cls: null, where: 'not used by any class table', range: null }]
+  if (!uses.length) {
+    // Entries no class table uses are only drawn for lists saved before versions were tracked.
+    add('Abilities', `ability:${spell.id}:unused`, `#${spell.id} ${spell.name}: no class table uses it${master ? '' : ', and it is not in the book'}`)
+    continue
+  }
   const expected = {}
-  for (const u of targets) {
+  const ranges = {}
+  for (const u of uses) {
     const block = (u.cls && book.classBlocks[u.cls]?.get(keyOfName(spell.name))) || master
     if (!block) continue
-    const range = u.range ?? rangeFor(block.range, u.cls)
-    const want = { name: block.name, type: block.type === 'Magic-Ball' ? 'Magic Ball' : block.type, school: block.school, range, incantation: block.incantation, materials: block.materials, effect: block.effect, limitation: block.limitation, note: block.note }
+    const want = { name: block.name, type: block.type === 'Magic-Ball' ? 'Magic Ball' : block.type, school: block.school ?? u.school ?? null, incantation: block.incantation, materials: block.materials, effect: block.effect, limitation: block.limitation, note: block.note }
+    // A class that has the ability as a Trait (T) has it always on. The book: "Traits are always on,
+    // and thus ignore any incantation requirement listed in an ability." The app shows these as type
+    // Trait with no school, range, incantation or materials, so only the rules text is compared.
+    if (u.trait) {
+      for (const k of ['type', 'school', 'incantation', 'materials']) delete want[k]
+    }
     for (const [k, v] of Object.entries(want)) {
       const key = JSON.stringify(v ?? null)
       expected[k] ||= {}
       expected[k][key] ||= []
       expected[k][key].push(u.where)
     }
+    // Martial and archetype entries carry their own range; caster tables print the range per class.
+    const wantRange = u.range ?? rangeFor(block.range, u.cls)
+    const haveRange = u.appRange !== undefined ? clean(u.appRange) : clean(spell.range)
+    if (!u.trait && (haveRange ?? null) !== (wantRange ?? null)) {
+      const k = `${u.cls}|${haveRange}|${wantRange}`
+      ranges[k] ||= { cls: u.cls, have: haveRange, want: wantRange, where: [], own: u.appRange !== undefined }
+      ranges[k].where.push(u.where)
+    }
   }
   if (!Object.keys(expected).length) {
-    add('Abilities', `ability:${spell.id}:not-in-book`, `#${spell.id} ${spell.name}: not in the book (${targets.map(t => t.where).join(', ')})`)
+    add('Abilities', `ability:${spell.id}:not-in-book`, `#${spell.id} ${spell.name}: not in the book (${uses.map(t => t.where).join(', ')})`)
     continue
+  }
+  for (const r of Object.values(ranges)) {
+    add('Abilities', `ability:${spell.id}:range@${r.cls}`, `#${spell.id} ${spell.name} [range] (${r.where.join(', ')})${r.own ? ', from the class table entry' : ''}`, [`app : ${r.have}`, `book: ${r.want}`], { id: spell.id, field: 'range', value: r.want, where: r.where, own: r.own })
   }
   for (const [field, options] of Object.entries(expected)) {
     const appValue = field === 'name' ? clean(spell.name) : appText(spell[field])
     const entries = Object.entries(options)
     if (entries.length > 1) {
-      add('Abilities', `ability:${spell.id}:${field}:shared`, `#${spell.id} ${spell.name} [${field}]: one app entry is shared by classes the book treats differently`, [`app : ${appValue}`, ...entries.map(([v, w]) => `book: ${JSON.parse(v)}  (${w.join(', ')})`)])
+      add('Abilities', `ability:${spell.id}:${field}:shared`, `#${spell.id} ${spell.name} [${field}]: one app entry is shared by classes the book treats differently`, [`app : ${appValue}`, ...entries.map(([v, w]) => `book: ${JSON.parse(v)}  (${w.join(', ')})`)], { id: spell.id, field, options: entries.map(([v, w]) => ({ value: JSON.parse(v), where: w })) })
       continue
     }
     const want = JSON.parse(entries[0][0])
     const ok = field === 'name' ? squash(appValue) === squash(want) : (appValue ?? null) === (want ?? null)
-    if (!ok) add('Abilities', `ability:${spell.id}:${field}`, `#${spell.id} ${spell.name} [${field}] (${entries[0][1].join(', ')})`, [`app : ${appValue}`, `book: ${want}`])
+    if (!ok) add('Abilities', `ability:${spell.id}:${field}`, `#${spell.id} ${spell.name} [${field}] (${entries[0][1].join(', ')})`, [`app : ${appValue}`, `book: ${want}`], { id: spell.id, field, value: want, where: entries[0][1] })
   }
 }
 
@@ -673,6 +706,7 @@ if (excepted.length) {
 if (stale.length) out.push('', `== Exceptions that no longer match anything (${stale.length})`, ...stale.map(k => `- ${k}`))
 if (secondary) out.push('', `== Where the markdown differs from the PDF, the PDF is used (${sourceNotes.length})`, ...sourceNotes.map(n => `- ${n}`))
 const report = out.join('\n') + '\n'
+if (jsonPath) fs.writeFileSync(jsonPath, JSON.stringify({ findings: open }, null, 1))
 if (outPath) {
   fs.mkdirSync(path.dirname(path.resolve(outPath)), { recursive: true })
   fs.writeFileSync(outPath, report)

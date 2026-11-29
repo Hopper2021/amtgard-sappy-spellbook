@@ -47,6 +47,14 @@ export const getAdjustedHealerSpells = (baseHealerSpells, spellList) => {
   }))
 }
 
+/** A Verbal or Magic Ball outside the Death and Flame Schools, which a Warlock may not buy. */
+export const isWarlockForbidden = (spell: { type?: string | null, school?: string | null }) =>
+  (spell.type === 'Verbal' || spell.type === 'Magic Ball') && !['Death', 'Flame'].includes(spell.school || '')
+
+/** A Verbal or Magic Ball in the Death or Flame School, whose uses a Warlock doubles. */
+export const isWarlockDoubled = (spell: { type?: string | null, school?: string | null }) =>
+  (spell.type === 'Verbal' || spell.type === 'Magic Ball') && ['Death', 'Flame'].includes(spell.school || '')
+
 // Wizard Archetype list adjustments
 export const getAdjustedWizardSpells = (baseWizardSpells, spellList) => {
   const evokerArchetype = ALL_SPELLS.find(spell => spell.name === 'Evoker')
@@ -98,13 +106,13 @@ export const getAdjustedWizardSpells = (baseWizardSpells, spellList) => {
         restricted = true
       }
 
-      // Warlock: restrict Verbals in Spirit, Sorcery, or Command schools
+      // Warlock (V8.08): "Player may not purchase Verbals or Magic Balls from any School other
+      // than the Death and Flame Schools." V8.7 covered Verbals only, and the app listed three
+      // Schools (Spirit, Sorcery, Command) where the rule says every School but Death and Flame.
       if (
         warlockPresent &&
         allSpell &&
-        allSpell.type === 'Verbal' &&
-        allSpell.school !== null &&
-        ['Spirit', 'Sorcery', 'Command'].includes(allSpell.school)
+        isWarlockForbidden(allSpell)
       ) {
         restricted = true
       }

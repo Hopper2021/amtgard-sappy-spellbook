@@ -4,8 +4,8 @@ import { Capacitor } from '@capacitor/core'
 // both, so nothing has to be changed by hand for an Android release.
 export const IS_APK = Capacitor.isNativePlatform()
 
-export const CURRENT_AMTGARD_VERSION = 'V8.7'
-export const CURRENT_AMTGARD_VERSION_NAME = 'V8.7 "Soupy"'
+export const CURRENT_AMTGARD_VERSION = 'V8.08'
+export const CURRENT_AMTGARD_VERSION_NAME = 'V8.08 "Spongy"'
 
 export const CASTER_CLASSES = ['Bard', 'Druid', 'Healer', 'Wizard']
 export const ALL_CLASSES = [
@@ -29,7 +29,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'Green Magic Ball',
     incantation: '"The strength of aether is mine to evoke" x3',
-    effect: 'Target is Stunned for 60 seconds. Ignores armor.',
+    effect: 'This Magic Ball ignores armor. Player hit is Stunned for 60 seconds.',
     limitation: null,
     note: null
   },
@@ -41,7 +41,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip',
     incantation: '"I enchant thee with this blessing" x3',
-    effect: 'Bearer becomes Resistant to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting. Does not count towards a players Enchantment limit.',
+    effect: "Bearer becomes Resistant to one of the following Schools: Death, Flame, Subdual, Command, Sorcery. School is chosen at the time of casting. Does not count towards the bearer's Enchantment limit.",
     limitation: 'May not be worn with any other Enchantments from the Protection School unless the other Enchantment is (ex).',
     note: null
   },
@@ -64,8 +64,8 @@ export const ALL_SPELLS = [
     school: 'Spirit',
     range: 'Self',
     materials: null,
-    incantation: null,
-    effect: 'Player heals a wound.',
+    incantation: '"Adrenaline"',
+    effect: 'Caster heals a wound.',
     limitation: 'Kill Trigger.',
     note: null
   },
@@ -89,8 +89,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: '"Ambulant"',
-    effect: 'An incantation may be said while moving.',
-    limitation: 'May not be used on the Charge Incantation.',
+    effect: 'The next Enchantment, Magic Ball, or Verbal may be cast while moving.',
+    limitation: null,
     note: 'Using Ambulant allows both the target indication and Ambulant to be said while moving, but not other Meta-Magics.'
   },
   {
@@ -100,15 +100,10 @@ export const ALL_SPELLS = [
     school: 'Protection',
     range: 'Other',
     materials: 'White strip',
-    incantation: `
-      "May this armor protect thee from all forms of harm. 
-      May the flames of the fire not burn thee.
-      May the bolts from the heavens not strike thee.
-      May the arrows of your enemies not pierce thee.
-      May this armor protect thee from all forms of harm."`,
+    incantation: '"May this armor protect thee from all forms of harm" x3',
     effect: 'The effects of a Magic Ball, projectile weapon, or melee weapon which just struck armor worn by the player are ignored, even if the object would not otherwise affect the armor. The armor loses one point of value in the location struck. This effect will not trigger if the armor has no points left in the location struck. Ancestral Armor is not expended after use and will continue to provide protection until removed with Dispel Magic or similar abilities.',
-    limitation: 'Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.',
-    note: 'Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.'
+    limitation: null,
+    note: "Engulfing Effects that do not strike the bearer's armor, abilities that ignore armor entirely, and abilities that have been entirely negated due to Ability Order do not trigger Ancestral Armor. Phasing equipment interacts with armor worn by the bearer as though Ancestral Armor was not present."
   },
   {
     id: 8,
@@ -118,9 +113,9 @@ export const ALL_SPELLS = [
     range: "20'",
     materials: null,
     incantation: '"I command thee to be alone" x3',
-    effect: "Target must remain at least 20' away from all other living players unless forced there by another ability. Lasts 30 seconds.",
+    effect: "Target must remain at least 20' away from all other living players unless forced there by another Forced Movement effect. Lasts 30 seconds.",
     limitation: null,
-    note: null
+    note: 'This is a Forced Movement effect.'
   },
   {
     id: 9,
@@ -130,8 +125,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex)',
-    limitation: 'Loses all instances of Evolution, Hold Person, Pinning Arrow.',
+    effect: 'Gain Mend 1/Life (ex) and Sleight of Mind (Self) 1/Life (ex).',
+    limitation: 'Lose all instances of Evolution, Hold Person, and Pinning Arrow.',
     note: null
   },
   {
@@ -143,7 +138,7 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: null,
     effect: 'May wield a Small shield. Gain Greater Mend 2/Refresh Charge x10 (ex). Mend becomes 2/Life Charge x3 (ex). Casting Mend on weapons or shields does not consume a use of Mend.',
-    limitation: 'Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 1 Arrow / Unlimited (ex) - Suppression Arrow 1 Arrow/ Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.',
+    limitation: 'Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.',
     note: 'Player must still have a use of Mend remaining to cast on weapons or shields.'
   },
   {
@@ -178,9 +173,9 @@ export const ALL_SPELLS = [
     range: "20'",
     materials: null,
     incantation: '"The spirits banish thee from this place" x3',
-    effect: 'Target Insubstantial player must return to their base where their Insubstantial State immediately ends.',
+    effect: 'Target Insubstantial player must return to their base. Upon arrival, they must immediately end the effect as per Insubstantial.',
     limitation: null,
-    note: "The target's Insubstantial State is replaced with a new Insubstantial State from Banish. If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Banish is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial."
+    note: "The target's Insubstantial State is replaced with a new Insubstantial State from Banish. If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Banish is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect."
   },
   {
     id: 14,
@@ -200,9 +195,9 @@ export const ALL_SPELLS = [
     type: 'Enchantment',
     school: 'Spirit',
     range: 'Touch',
-    materials: null,
+    materials: 'Three yellow strips',
     incantation: '"Be a bastion of healing" x3',
-    effect: 'Bearer may cast Heal (m) by incanting “<Player> thou art made whole” and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
+    effect: 'Bearer may cast Heal (m) by incanting "Thou art made whole" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
     limitation: null,
     note: null
   },
@@ -211,11 +206,11 @@ export const ALL_SPELLS = [
     name: 'Attuned',
     type: 'Enchantment',
     school: 'Sorcery',
-    range: null,
+    range: 'Other',
     materials: 'Yellow strip',
     incantation: '"I enchant thee with attune" x3',
     effect: "May wear an additional Enchantment. Attuned does not count towards the bearer's Enchantment limit.",
-    limitation: 'This ability may not be used in conjunction with any other similar ability.',
+    limitation: 'This ability may not be used in conjunction with itself or any other similar abilities.',
     note: 'If Attuned is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.'
   },
   {
@@ -238,7 +233,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'All the casters Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.',
+    effect: "All the caster's Enchantments of level 4 and below are now range Self instead of their previous range. Does not apply to Golem.",
     limitation: null,
     note: null
   },
@@ -250,9 +245,9 @@ export const ALL_SPELLS = [
     range: "20'",
     materials: null,
     incantation: '"I command thee awed" x3',
-    effect: "Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another ability. Lasts 30 seconds.",
+    effect: "Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 20' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.",
     limitation: null,
-    note: "If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated."
+    note: "If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect."
   },
   {
     id: 21,
@@ -275,7 +270,7 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: null,
     effect: 'Gain Momentum Unlimited (ex) (Ambulant).',
-    limitation: 'May not wear Armor, and loses all instances of Blood and Thunder.',
+    limitation: 'May not wear Armor, and lose all instances of Blood and Thunder.',
     note: null
   },
   {
@@ -286,7 +281,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip',
     incantation: '"I enchant thy person, arms, and armor" x3',
-    effect: 'Resistant to all effects from the next source which would inflict a wound, death, State, or negatively affect them or their carried equipment. Does not trigger against effects cast by the player.',
+    effect: 'Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or negatively affect them or their carried equipment. Does not trigger against effects cast by the bearer.',
     limitation: null,
     note: null
   },
@@ -310,7 +305,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip',
     incantation: '"I enchant thee against all harm" x3',
-    effect: 'Resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the player.',
+    effect: 'Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the bearer.',
     limitation: null,
     note: null
   },
@@ -322,7 +317,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip',
     incantation: '"I enchant thee against wounds" x3',
-    effect: 'Resistant to wounds. Does not count towards a players Enchantment limit.',
+    effect: "Bearer is resistant to wounds. Does not count towards the bearer's Enchantment limit.",
     limitation: 'May not be worn with any other Enchantments from the Protection School unless the other Enchantment is (ex).',
     note: null
   },
@@ -334,10 +329,8 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: null,
     incantation: '"I vanish from sight"',
-    effect: `Player becomes Insubstantial. While Insubstantial in this
-      way, player can move as they wish as long as they remain
-      within 50' from their starting point.`,
-    limitation: "Caster may not end State within 10' of a living enemy.",
+    effect: "Caster becomes Insubstantial. While Insubstantial in this way, caster can move as they wish as long as they remain within 50' from their starting point.",
+    limitation: "Caster may not end State within 10' of a living enemy. Blink fails if the caster is Stopped.",
     note: `If the Insubstantial State is ended, the rest of the effect
       is ended as well. Caster may end this Insubstantial State
       at any time by using the exit incantation for Insubstantial.`
@@ -350,13 +343,7 @@ export const ALL_SPELLS = [
     range: 'Touch',
     materials: null,
     incantation: '"Circle of Protection" x3',
-    effect: `The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial.
-      \n>>All targets:
-      \n>> - May not move from their starting location, and are unaffected by abilities that allow or require the player to move.
-      \n>> - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial.
-      \n>> - May end this Insubstantial State at any time by using the exit incantation for Insubstantial.
-      The caster may end Circle of Protection for all targets at any time by using the exit incantation for Insubstantial.
-      If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.`,
+    effect: "The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial.\n>>All targets:\n>> - May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish.\n>> - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial.\n>> - May end this Insubstantial State at any time by using the exit incantation for Insubstantial.\nIf the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets.\nIf the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.",
     limitation: null,
     note: 'If a player is prevented from becoming Insubstantial, they are unaffected by Circle of Protection.'
   },
@@ -368,7 +355,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: "Does not require an empty hand to cast abilities",
+    effect: 'Does not require an empty hand to cast abilities.',
     limitation: null,
     note: null
   },
@@ -380,9 +367,9 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: null,
     incantation: '"Blood and Thunder!"',
-    effect: 'Player gains Blessing Against Wounds (ex).',
+    effect: 'Caster gains Blessing Against Wounds (ex).',
     limitation: 'Kill Trigger.',
-    note: 'Player must still wear a white strip to denote Blessing Against Wounds.'
+    note: 'Caster must still wear a white strip to denote Blessing Against Wounds.'
   },
   {
     id: 31,
@@ -404,7 +391,7 @@ export const ALL_SPELLS = [
     range: 'Unlimited',
     materials: null,
     incantation: '"And stay down!"',
-    effect: 'Target is Cursed. Target is also Suppressed for 30 seconds.',
+    effect: 'Target player is Cursed indefinitely. Target player is also Suppressed for 30 seconds.',
     limitation: 'Wound Trigger.',
     note: 'Brutal Strike targets the wounded or dead player and does not require verbal targeting.'
   },
@@ -440,7 +427,7 @@ export const ALL_SPELLS = [
     range: 'Touch',
     materials: 'Three red strips',
     incantation: '"The mists of corrosion surround thee" x3',
-    effect: 'Bearer may cast Destroy Armor (m) by incanting "<player> the mists of corrosion destroy your <armor location> armor" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
+    effect: 'Bearer may cast Destroy Armor (m) by incanting "<Player> the mists of corrosion destroy thine <armor location> armor" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
     limitation: null,
     note: null
   },
@@ -453,7 +440,7 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: null,
     effect: 'Gain Void Touched (Self) 2/Refresh (m). All uses of Terror become 1/Life Charge x10 (m).',
-    limitation: 'May not wield Great Weapons or Javelins and loses all instances of Flame Blade.',
+    limitation: 'May not wield Great Weapons or Javelins and lose all instances of Flame Blade.',
     note: null
   },
   {
@@ -462,7 +449,7 @@ export const ALL_SPELLS = [
     type: 'Specialty Arrow',
     school: 'Sorcery',
     range: null,
-    materials: "Arrow with red head cover labeled 'Destruction'",
+    materials: "Arrow with red head cover labeled 'Destruction'.",
     incantation: '"Destruction Arrow"',
     effect: 'This arrow is Armor Destroying and Shield Destroying. Armor Destroying and Shield Destroying are applied after the normal effect of being hit with an arrow is applied.',
     limitation: null,
@@ -476,7 +463,7 @@ export const ALL_SPELLS = [
     range: "20'",
     materials: null,
     incantation: '"The power of the aether consumes thee" x3',
-    effect: 'Target insubstantial player dies.',
+    effect: 'Target Insubstantial player dies.',
     limitation: null,
     note: null
   },
@@ -514,7 +501,7 @@ export const ALL_SPELLS = [
     incantation: '"Death destroys thy [hit location] armor" x3',
     effect: 'Remove all armor points from target hit location.',
     limitation: null,
-    note: 'Destroy Armor targets the player but affects the Hit Location. Visibility can be drawn to any part of the player, not just the desired Hit Location. Immunities, resistances, and other protections will only protect the armor from Destroy Armor if they specifically extend to the armor, such as Blessed Aura. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Death) do not extend to armor and thus cannot protect against Destroy Armor. Ancestral Armor does not protect against verbal magic and thus cannot protect against Destroy Armor.'
+    note: 'Destroy Armor targets the player but affects the hit location. Visibility can be drawn to any part of the player, not just the desired hit location. Immunities, resistances, and other protections will only protect the armor from Destroy Armor if they specifically extend to the armor, such as Blessed Aura. Abilities like Enlightened Soul, Protection from Magic, and Adaptive Protection (Death) do not extend to armor and thus cannot protect against Destroy Armor. Ancestral Armor does not protect against verbal magic and thus cannot protect against Destroy Armor.'
   },
   {
     id: 42,
@@ -535,10 +522,10 @@ export const ALL_SPELLS = [
     school: 'Sorcery',
     range: "20'",
     materials: null,
-    incantation: '"By my power I dispel that magic" x3',
-    effect: 'All Enchantments on target are removed.',
+    incantation: '"By my power I dispel thy magic" x3',
+    effect: "All Enchantments on target are removed. Will always remove Enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments (except Sleight of Mind).",
     limitation: null,
-    note: 'Will always remove Enchantments if successfully cast on a valid target, regardless of the player\'s Traits, States, Immunities, Ongoing Effects, or Enchantments (except Sleight of Mind).'
+    note: 'Does not affect Invulnerable players.'
   },
   {
     id: 44,
@@ -560,11 +547,10 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: null,
     incantation: '"I am filled with the power of magic"',
-    effect: `Caster may use Magic Balls they are currently carrying by stating the name of the Magic Ball immediately prior to throwing the ball in place of the incantation.`,
+    effect: 'Caster may use Magic Balls they are currently carrying by declaring the name of the Magic Ball immediately prior to throwing the ball in place of the incantation.',
     limitation: `This magic ends if the caster picks up any additional
       Magic Balls or begins casting any new Magical abilities.`,
-    note: `The effect is not an incantation, and so is not stopped
-      by being Suppressed, and may be used while moving, etc.`
+    note: 'The declaration is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.'
   },
   {
     id: 46,
@@ -575,8 +561,8 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: '"I empower thee"',
     effect: 'Target player regains one use of any per-life ability they have expended.',
-    limitation: null,
-    note: null
+    limitation: 'Does not function on Empower, Confidence, or Restoration.',
+    note: 'Does not allow a player to have more than their maximum uses of an ability.'
   },
   {
     id: 47,
@@ -586,7 +572,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip',
     incantation: '"A distant magic has no hold upon thy now enlightened soul" x3',
-    effect: 'Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.',
+    effect: 'Bearer is unaffected by Verbal Magical abilities used at a Range greater than Touch.',
     limitation: 'Affects beneficial as well as harmful Magical abilities.',
     note: 'Does not affect (ex) abilities, abilities with a Range of Touch, nor abilities whose Range is greater than Touch but are used at a Range of Touch anyway.'
   },
@@ -598,15 +584,15 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'Brown Magic Ball',
     incantation: '"The strength of earth is mine to evoke" x3',
-    effect: 'Target is Stopped for 60 seconds. Engulfing.',
+    effect: 'Player struck is Stopped for 60 seconds. Engulfing.',
     limitation: null,
     note: null
   },
   {
     id: 49,
     name: 'Equipment: Armor, 1 Point',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
@@ -617,32 +603,32 @@ export const ALL_SPELLS = [
   {
     id: 50,
     name: 'Equipment: Shield, Medium',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
-    effect: 'May wield up to a Medium shield.',
+    effect: 'May wield up to a Medium shield (but may carry extras).',
     limitation: null,
     note: null
   },
   {
     id: 51,
     name: 'Equipment: Shield, Small',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
-    effect: 'May wield a Small shield.',
+    effect: 'May wield a Small shield (but may carry extras).',
     limitation: null,
     note: null
   },
   {
     id: 52,
     name: 'Equipment: Weapon, Short',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
@@ -659,7 +645,7 @@ export const ALL_SPELLS = [
     materials: 'Yellow strip',
     incantation: '"I enchant thee with essence graft" x3',
     effect: 'Bearer may wear up to three additional Enchantments. Essence Graft does not count towards the bearer\'s Enchantment limit.',
-    limitation: 'Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with any other similar abilities.',
+    limitation: 'Bearer may only wear (m) Enchantments from the caster of Essence Graft. This ability may not be used in conjunction with itself or any other similar abilities.',
     note: 'If Essence Graft is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.'
   },
   {
@@ -670,8 +656,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: "May not purchase Verbals with a range of 20' or 50'. Elemental Barrage becomes Charge x10.",
-    limitation: null,
+    effect: 'Elemental Barrage becomes Charge x10.',
+    limitation: "May not purchase Verbals with a range of 20' or 50'.",
     note: 'Elemental Barrage must still be purchased.'
   },
   {
@@ -689,7 +675,7 @@ export const ALL_SPELLS = [
   {
     id: 56,
     name: 'Experienced',
-    type: 'Neutral',
+    type: 'Trait',
     school: 'Neutral',
     range: null,
     materials: null,
@@ -700,14 +686,14 @@ export const ALL_SPELLS = [
   },
   {
     id: 57,
-    name: 'Extend Immunities',
+    name: 'Protection from Evil',
     type: 'Enchantment',
     school: 'Protection',
     range: 'Other',
     materials: 'White strip',
     incantation: '"May the blessing of my god protect thee" x3',
-    effect: 'The target player gains either Immune to Command or Immune to Death.',
-    limitation: 'Type of ability must be chosen at the time of casting and may not be changed. The caster may only have one instance of Extend Immunities at a time.',
+    effect: 'Bearer is Immune to the Death School. This enchantment is Persistent and remains active while the bearer is dead.',
+    limitation: 'The caster may only have one instance of Protection from Evil active at a time',
     note: null
   },
   {
@@ -742,11 +728,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'Red Magic Ball',
     incantation: '"The flame of fire is mine to evoke" x3',
-    effect: `Fireball will have one of the following effects on the object first struck:
-    \n>> 1. A weapon hit is destroyed
-    \n>> 2. A Shield hit is subject to Shield Destroying
-    \n>> 3. Armor hit with Armor Points remaining is subject to Armor Destroying.
-    \n>> 4. A player hit dies.`,
+    effect: 'This Magic Ball is Weapon Destroying, Armor Destroying, and Shield Destroying. Player hit dies.',
     limitation: null,
     note: null
   },
@@ -758,10 +740,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'Blue Magic Ball',
     incantation: '"Forcebolt" x3',
-    effect: `Force Bolt will have one of the following effects on the object first struck:
-    \n>> 1. A weapon hit is destroyed
-    \n>> 2. Armor hit with Armor Points remaining is subject to Armor Breaking.
-    \n>> 3. A player hit receives a wound to that hit location.`,
+    effect: 'This Magic Ball is Weapon Destroying and Armor Breaking. Player hit receives a wound to that hit location.',
     limitation: null,
     note: null
   },
@@ -773,7 +752,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip',
     incantation: '"I grant thee a gift of the air" x3',
-    effect: 'The effects of any weapon or ammunition which just struck the bearer are ignored, instead the bearer declares "Gift of Air" and becomes Insubstantial. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Bearer may choose to return directly to their base immediately after Gift of Air activates. Melee weapons with the Siege, Armor Breaking, Armor Destroying, Shield Crushing, or Shield Destroying Special Effects will affect the bearer as normal and do not trigger Gift of Air.',
+    effect: "The effects of any weapon or arrow which just struck the bearer are ignored, instead the bearer declares \"Gift of Air\" and becomes Insubstantial. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Immediately after Gift of Air activates, bearer must choose one of the following:\n>> 1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial.\n>> 2. Bearer becomes Insubstantial and must return to their base as a Forced Movement effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base\nMelee weapons with the Siege, Armor Breaking, Armor Destroying, Shield Crushing, or Shield Destroying Special Effects will affect the bearer as normal and do not trigger Gift of Air.",
     limitation: 'Bearer may not wield weapons or Shields.',
     note: 'If the Insubstantial State is ended, the player is not required to continue returning to base. Bearer may end this Insubstantial State at any time by using the exit incantation for Insubstantial.'
   },
@@ -795,7 +774,7 @@ export const ALL_SPELLS = [
     type: 'Enchantment',
     school: 'Flame',
     range: 'Other',
-    materials: null,
+    materials: 'Red strip and white strip',
     incantation: '"I grant thee a gift of the fire" x3',
     effect: 'Bearer gains Heat Weapon 1/Refresh Charge x3 (m) and is Immune to Flame.',
     limitation: null,
@@ -808,7 +787,7 @@ export const ALL_SPELLS = [
     school: 'Flame',
     range: 'Other',
     materials: 'Red strip and white strip',
-    incantation: '"The element of fire shall infuse your weapons" x3',
+    incantation: '"The element of fire shall infuse thy weapons" x3',
     effect: "Bearer's wielded melee weapons are Armor Breaking and Shield Crushing. Bearer and their wielded weapons are Immune to Flame.",
     limitation: null,
     note: null
@@ -821,7 +800,7 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: null,
     incantation: '"I shall not be harmed"',
-    effect: 'Player is Frozen for 10 seconds.',
+    effect: 'Caster is Frozen for 10 seconds.',
     limitation: null,
     note: null
   },
@@ -845,8 +824,8 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'White strip and yellow strip',
     incantation: '"From earth and clay I form thee" x3',
-    effect: 'Bearer is Immune to Death. Bearer is Cursed. Bearer can remove a wound via Mend. Bearer may use the caster as an alternate respawn point while the caster is alive. Bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. Non-magical armor worn affected as per Imbue Armor. All Enchantments worn by the Bearer, including Golem, are Persistent while Golem is worn.',
-    limitation: 'A caster may only have a single Golem Enchantment at a time.',
+    effect: 'Bearer is Immune to Death. Bearer is Cursed. Bearer can remove a wound via Mend. Bearer may use the caster as an alternate respawn point while the caster is alive. Bearer may treat the caster as an Alternate Base. All Enchantments worn by the Bearer, including Golem, are Persistent while Golem is worn. Golem remains active while the bearer is dead.',
+    limitation: 'A caster may only have a single Golem Enchantment at a time and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.',
     note: 'Greater Mend and Word of Mending will not remove a wound.'
   },
   {
@@ -881,7 +860,7 @@ export const ALL_SPELLS = [
     range: 'Touch',
     materials: null,
     incantation: '"Return this <object name> to its former glory" x5',
-    effect: 'Will restore all armor points in one location or repair a damaged or broken item.',
+    effect: 'Will restore all armor points in one location, repair one armor point in each location, or repair a damaged or broken item.',
     limitation: null,
     note: null
   },
@@ -893,7 +872,7 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: null,
     incantation: '"By the grace of the divine thou art resurrected" x5',
-    effect: "Target dead player who has not moved more than 5' from where they died is returned to life. Any wounds on the player are healed. Works regardless of any States on the target, and removes Cursed if present.",
+    effect: "Target willing dead player who has not moved more than 5' from where they died is returned to life. Any wounds on the player are healed. Works regardless of any States on the target, and removes Cursed if present.",
     limitation: null,
     note: 'Enchantments on the player are retained.'
   },
@@ -905,8 +884,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Gain Imbue Shield (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).',
-    limitation: 'Loses all instances of Protection from Magic and Extend Immunities. May only have one instance of Imbue Shield active at a time.',
+    effect: 'Gain Imbue (Touch) 1/Life (m) and Martyr (Other) 2/Life Charge x3 (ex).',
+    limitation: 'Lose all instances of Protection from Evil and Protection from Magic. May only have one instance of Imbue at a time.',
     note: null
   },
   {
@@ -953,8 +932,8 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: 'Yellow strip',
     incantation: '"Let all those who oppose the hive feel the wrath of the swarm" x3',
-    effect: 'Bearer is Stopped. Any player on the bearer\'s team may use the bearer as their respawn point as per the normal game rules. Players respawning at the caster do so by announcing "My life for the swarm." Players on the bearer\'s team may treat the bearer as a base for the purposes of the effects which require the teammate to go to their base.',
-    limitation: 'Players cannot respawn at the bearer if there are living enemy players or a game objective within 20\' of the bearer.',
+    effect: 'Bearer is Stopped. Friendly players may use the bearer as their respawn point as per the normal game rules. Players respawning at the caster do so by declaring "My life for the swarm." Friendly players may treat the caster as an Alternate Base.',
+    limitation: "Players cannot respawn at the bearer if there are living enemy players or game objectives within 20' of the bearer.",
     note: null
   },
   {
@@ -964,7 +943,7 @@ export const ALL_SPELLS = [
     school: 'Flame',
     range: "20'",
     materials: null,
-    incantation: '"I call upon flame to heat that [type of weapon]" x3',
+    incantation: '"I call upon flame to heat thy weapon" x3',
     effect: 'Target weapon may not be wielded for 30 seconds. Players who are Immune to Flame may continue to wield the weapon.',
     limitation: null,
     note: 'The equipment, not the person, is the target of Heat Weapon. The equipment is the only thing required to be within range and visible for this ability to affect it.'
@@ -989,19 +968,19 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'May wield Great weapons and Javelins. Pick one: -Hold Person becomes 1/Life Charge x3 (m). -Pinning Arrow becomes 2 Arrows / Unlimited (ex)',
-    limitation: 'May not wield shields. Loses all instances of Release and Evolution.',
-    note: 'You only gain the benefit of an option if you already have that ability.'
+    effect: 'May wield Great Weapons and Javelins. Pick one: -Hold Person becomes 1/Life Charge x3 (m). -Pinning Arrow becomes 2 Arrows / Unlimited (ex)',
+    limitation: 'May not wield shields. Lose all instances of Release and Evolution.',
+    note: 'Gain the benefit of an option only if that ability was chosen at level 4.'
   },
   {
     id: 81,
-    name: 'Imbue Shield',
+    name: 'Imbue',
     type: 'Enchantment',
     school: 'Protection',
     range: 'Other',
     materials: 'White strip',
-    incantation: '"This Shield shall neither bend nor break" x3',
-    effect: 'Shield wielded by the player cannot be destroyed nor damaged. Engulfing effects hitting the wielded shield are ignored.',
+    incantation: '"This item shall neither bend nor break" x3',
+    effect: 'Bearer chooses either shield or weapons. Wielded equipment of the chosen type cannot be destroyed nor damaged. Engulfing effects hitting wielded equipment of the chosen type are ignored.',
     limitation: null,
     note: null
   },
@@ -1013,7 +992,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'White Magic Ball',
     incantation: '"The strength of ice is mine to evoke" x3',
-    effect: 'Target player becomes Frozen for 60 seconds. Engulfing.',
+    effect: 'Player struck is Frozen for 60 seconds. Engulfing.',
     limitation: null,
     note: null
   },
@@ -1031,15 +1010,15 @@ export const ALL_SPELLS = [
   },
   {
     id: 84,
-    name: 'Imbue Armor',
+    name: 'Harden Armor',
     type: 'Enchantment',
     school: 'Protection',
     range: 'Other',
     materials: 'White strip',
-    incantation: '"I enchant thee with Imbued Armor" x3',
-    effect: 'Armor worn by the bearer gains 1 Armor Point to its current and maximum rating in each location, up to the bearer\'s class maximum.',
-    limitation: 'Does not apply to Magic Armor. A player may only benefit from one instance of Imbue Armor.',
-    note: 'When this enchantment is removed, the bearer loses 1 current and maximum Armor Point in each location.'
+    incantation: '"I enchant thee with harden armor" x3',
+    effect: "Armor Breaking strikes to the bearer's armor are treated as regular strikes.",
+    limitation: 'Does not apply to Magic Armor.',
+    note: null
   },
   {
     id: 85,
@@ -1050,7 +1029,7 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: null,
     effect: 'Gain Fireball 2 Balls / Unlimited (m). Flame Blade becomes (Self) 2/Refresh Charge x5.',
-    limitation: 'May not wield shields. Lose all instances of Steal Life Essence.',
+    limitation: 'May not wield shields and lose all instances of Steal Life Essence.',
     note: null
   },
   {
@@ -1073,8 +1052,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Gain Sacred Blades (Self) 1/Life (ex)',
-    limitation: 'Player loses all instances of Greater Resurrect.',
+    effect: 'Gain Sacred Blades (Self) 1/Life (ex).',
+    limitation: 'Lose all instances of Greater Resurrect.',
     note: null
   },
   {
@@ -1109,8 +1088,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Replace Harden with Greater Harden (Self) (ex) at the same frequency. Gain Phoenix Tears (Self) 3/Refresh (ex) (Swift) and Imbue Armor (T).',
-    limitation: 'Loses all instances of Ancestral Armor and True Grit.',
+    effect: 'Gain Harden Armor (Self) 1/Life (ex) and Phoenix Tears (Self) 3/Refresh (ex) (Swift). Replace Harden with Greater Harden (Self) (ex) at the same frequency.',
+    limitation: 'Lose all instances of Ancestral Armor and True Grit.',
     note: null
   },
   {
@@ -1133,10 +1112,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'Yellow Magic Ball',
     incantation: '"The flame of storms is mine to evoke" x3',
-    effect: `A player struck is subject to an Engulfing Stopped effect for 60 seconds. In addition Lightning Bolt will have one of the following effects on the object first struck:
-    \n>> 1. A weapon hit is destroyed
-    \n>> 2. Armor hit with Armor Points remaining is subject to Armor Breaking.
-    \n>> 3. A player hit receives a wound in that hit location.`,
+    effect: 'This Magic Ball is Weapon Destroying and Armor Breaking. Player hit receives a wound to that hit location. Player struck is Stopped for 60 seconds. Engulfing.',
     limitation: null,
     note: null
   },
@@ -1148,9 +1124,9 @@ export const ALL_SPELLS = [
     range: "20'",
     materials: null,
     incantation: '"I command thee to be lost" x3',
-    effect: 'Player becomes Insubstantial and must move directly to their base. Player must end their Insubstantial State as per normal once they reach their base.',
+    effect: 'Target player becomes Insubstantial, must move directly to their base. Upon arrival, they must immediately end the effect as per Insubstantial.',
     limitation: null,
-    note: 'If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.'
+    note: 'If the Insubstantial State is ended before reaching the base, the rest of the effect is ended as well. If Lost is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect.'
   },
   {
     id: 94,
@@ -1159,7 +1135,7 @@ export const ALL_SPELLS = [
     school: 'Death',
     range: 'Other',
     materials: 'White strip and red strip',
-    incantation: '"I enchant thee with Lycanthopy" x3',
+    incantation: '"I enchant thee with Lycanthropy" x3',
     effect: "Bearer gains two points of magic armor. Bearer's wielded melee weapons are Shield Crushing. Bearer is Immune to Command.",
     limitation: null,
     note: null
@@ -1184,9 +1160,9 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: 'Five yellow strips',
     incantation: '"Let the powers of healing flow through me" x3',
-    effect: 'Caster may Heal (m) a player at Touch by stating "I grant thee healing" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
+    effect: 'Caster may Heal (m) a player at Touch by declaring "I grant thee healing" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
     limitation: null,
-    note: 'The effect is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.'
+    note: 'The declaration is not an incantation, and so is not stopped by being Suppressed, and may be used while moving, etc.'
   },
   {
     id: 97,
@@ -1197,7 +1173,7 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: null,
     effect: 'Gain Blessing Against Wounds (Touch) 1/Life (ex), Sever Spirit 1/Life Charge x3 (ex), and Swift 2/Life (ex). Abilities in the Spirit school become Charge x3.',
-    limitation: 'May not wear Armor and may not wield Great weapons.',
+    limitation: 'May not wear Armor nor wield Great weapons.',
     note: null
   },
   {
@@ -1233,7 +1209,7 @@ export const ALL_SPELLS = [
     materials: null,
     incantation: '"Momentum"',
     effect: 'May be used to instantly Charge a single ability by stating its name.',
-    limitation: 'Kill trigger.',
+    limitation: 'Kill Trigger',
     note: null
   },
   {
@@ -1256,7 +1232,7 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Gain Force Bolt 4 Balls / Unlimited (m). Gain Suppression Bolt 2 Balls / Unlimited (m).',
+    effect: 'Gain Force Bolt 3 Balls / Unlimited (m), Phase Bolt 1 Ball / Unlimited (m), and Suppression Bolt 2 Balls / Unlimited (m).',
     limitation: 'May not wield Heavy Thrown. Lose all instances of Resurrect.',
     note: null
   },
@@ -1268,7 +1244,7 @@ export const ALL_SPELLS = [
     range: 'Self',
     materials: 'Three red strips',
     incantation: '"I shall restore the balance" x3',
-    effect: 'Bearer may cast Dispel Magic (m) by incanting "<player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
+    effect: 'Bearer may cast Dispel Magic (m) by incanting"<Player> thou art dispelled" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
     limitation: null,
     note: null
   },
@@ -1280,8 +1256,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: null,
     incantation: null,
-    effect: 'All abilities purchased in the Death School become Charge x3. You may have a combined total of five Undead Minion Enchantments.',
-    limitation: 'You may not purchase any abilities from the Protection School.',
+    effect: 'All abilities purchased in the Death School become Charge x3. Bearer may have a combined total of five Undead Minion Enchantments.',
+    limitation: 'Bearer may not purchase any abilities from the Protection School.',
     note: null
   },
   {
@@ -1302,10 +1278,10 @@ export const ALL_SPELLS = [
     type: 'Specialty Arrow',
     school: 'Sorcery',
     range: null,
-    materials: "Arrow with gray cover labeled 'Phase'",
+    materials: "Arrow with gray cover labeled 'Phase'.",
     incantation: '"Phase Arrow"',
-    effect: "This arrow does not interact with other ongoing abilities nor Traits. Example: This arrow is not stopped by Stoneskin, Protection from Projectiles, and does not trigger the effects of Gift of Air, Troll Blood, Missile Block, or similar abilities.",
-    limitation: "This arrow does not supercede the Frozen, Insubstantial, or Invulnerable States.",
+    effect: 'This arrow is Phasing.',
+    limitation: null,
     note: null
   },
   {
@@ -1316,12 +1292,8 @@ export const ALL_SPELLS = [
     range: null,
     materials: 'Gray Magic Ball',
     incantation: '"The power of sorcery is mine to evoke" x3',
-    effect: `This Magic Ball does not interact with other ongoing abilities nor Traits. Example: This Magic Ball is not stopped by Stoneskin, Protection from Projectiles, and does not trigger the effects of Gift of Air, Troll Blood, Missile Block, or similar abilities.
-    \n>>Will have one of the following effects:
-    \n>> 1. A weapon hit is destroyed
-    \n>> 2. Armor hit with Armor Points remaining is subject to Armor Breaking.
-    \n>> 3. A player hit receives a wound in that hit location.`,
-    limitation: "Does not supercede the Frozen, Insubstantial, or Invulnerable States.",
+    effect: 'This Magic Ball is Phasing, Weapon Destroying, and Armor Breaking. Player hit receives a wound to that hit location.',
+    limitation: null,
     note: null
   },
   {
@@ -1332,16 +1304,9 @@ export const ALL_SPELLS = [
     range: 'Other',
     materials: 'Two white strips',
     incantation: '"May the tears of the phoenix wash over thee" x3',
-    effect: `Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. 
-    \n>>When the Frozen State is ended, the bearer is affected as follows:
-    \n>> 1. All wounds are removed.
-    \n>> 2. All States that would be removed by death or Respawning are removed.
-    \n>> 3. All Ongoing Effects with a timer expire.
-    \n>> 4. All of their carried equipment is fully repaired.
-    \n>> 5. All non-persistent enchantments, other than Phoenix Tears, are removed.
-Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.`,
-    limitation: 'Phoenix Tears is removed when the last strip is removed. If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.',
-    note: null
+    effect: "Bearer does not die as normal. When the bearer would otherwise die they instead remove all wounds and become Frozen for 30 seconds. If the bearer is still enchanted when the Frozen State elapses or is removed:\n>> 1. Remove the Cursed state, if Cursed\n>> 2. Repair all carried equipment.\n>> 3. Remove all non-persistent enchantments other than Phoenix Tears.\n>> 4. Remove a strip.\nAdditionally, Phoenix Tears allows the bearer to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.",
+    limitation: 'May not be worn with Attuned or Essence Graft.',
+    note: 'Phoenix Tears is removed when the last strip is removed If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.'
   },
   {
     id: 109,
@@ -1349,7 +1314,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     type: 'Specialty Arrow',
     school: 'Sorcery',
     range: null,
-    materials: "Arrow with yellow head cover labeled 'Pinning'",
+    materials: "Arrow with yellow head cover labeled 'Pinning'.",
     incantation: '"Pinning Arrow"',
     effect: 'A player struck by this arrow is Stopped for 30 seconds. Engulfing.',
     limitation: null,
@@ -1362,7 +1327,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Sorcery',
     range: "20'",
     materials: null,
-    incantation: '"My power closes the aether to you" x3',
+    incantation: '"My power closes the aether to thee" x3',
     effect: 'Target player has their Insubstantial State removed and may not become Insubstantial for 30 seconds. May be cast on players who are not currently Insubstantial.',
     limitation: null,
     note: 'Planar Grounding causes Enchantments that automatically render their bearer Insubstantial, such as Gift of Air, to fail and be removed if they activate while Planar Grounding is in effect.'
@@ -1372,7 +1337,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     name: 'Poison',
     type: 'Enchantment',
     school: 'Death',
-    range: 'Self',
+    range: 'Other',
     materials: 'Red strip',
     incantation: '"I coat these weapons with a deadly poison" x2',
     effect: 'The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.',
@@ -1385,7 +1350,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     type: 'Specialty Arrow',
     school: 'Death',
     range: null,
-    materials: "Arrow with green head cover labeled 'Poison'",
+    materials: "Arrow with green head cover labeled 'Poison'.",
     incantation: '"Poison Arrow"',
     effect: 'This arrow is Wounds Kill.',
     limitation: null,
@@ -1398,7 +1363,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Death',
     range: 'Other',
     materials: 'Red strip',
-    incantation: '"Thou shalt secrete poison from thy venemous glands" x3',
+    incantation: '"Thou shalt secrete poison from thy venomous glands" x3',
     effect: 'Bearer gains Poison (Self) 1/Refresh Charge x3 (ex).',
     limitation: null,
     note: null
@@ -1435,7 +1400,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I am filled with rage!"',
-    effect: "Caster is unaffected by Verbal abilities and their wielded melee weapons are Shield Crushing and Armor Breaking for seven seconds. Caster must count this time out loud, audible to 50'; failure to count ends the effect.",
+    effect: "Caster is unaffected by Verbal abilities and their wielded melee weapons are Shield Crushing and Armor Breaking for seven seconds. Caster must count this time out loud, audible to 50'. Failure to count or starting an Incantation ends the effect.",
     limitation: null,
     note: null
   },
@@ -1447,8 +1412,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Gain Bear Strength (Self) 1/Life (ex). Look the part becomes an additional use of Brutal Strike.',
-    limitation: 'Loses all instances of Rage.',
+    effect: 'Gain Bear Strength (Self) 1/Life (ex). Look the Part becomes an additional use of Brutal Strike.',
+    limitation: 'Lose all instances of Rage.',
     note: null
   },
   {
@@ -1459,7 +1424,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Other',
     materials: 'White strip',
     incantation: '"I enchant thee with protection from magic" x3',
-    effect: 'Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.',
+    effect: 'Bearer is unaffected by Magical abilities from any school. Upon death the bearer is Cursed.',
     limitation: null,
     note: 'This effect does not interact with other Enchantments worn by the bearer.'
   },
@@ -1471,19 +1436,19 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Other',
     materials: 'White strip',
     incantation: '"I enchant thee with Protection from Projectiles" x3',
-    effect: 'Bearer is unaffected by ammunition, thrown javelins, rocks, and thrown weapons. Engulfing effects from those objects, such as Pinning Arrow, do not affect the player.',
+    effect: 'Bearer is unaffected by projectiles other than Magic Balls. Engulfing effects from those projectiles, such as Pinning Arrow, do not affect the bearer.',
     limitation: null,
-    note: "Equipment can still be affected by the above. Does not protect bearer against Magic Balls."
+    note: 'Equipment can still be affected by the above.'
   },
   {
     id: 120,
     name: 'Raise Dead',
     type: 'Verbal',
     school: 'Death',
-    range: 'Touch',
+    range: 'Other',
     materials: null,
     incantation: '"Rise and fight again" x5',
-    effect: "Target dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.",
+    effect: "Target willing dead player who has not moved more than 5' from where they died is returned to life and is Cursed. Target is also Suppressed for 30 seconds. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.",
     limitation: null,
     note: null
   },
@@ -1543,9 +1508,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload." x3',
-    effect: 'Player becomes Invulnerable and may move about the field retrieving their arrows. The player may remove their Invulnerable State in the location they started or at base by stating, "I return with a full quiver" x3.',
-    limitation: 'Must stay at least 10\' away from other players at all times. A player may not exit Reload at an alternate base location, such as Heart of the Swarm, in this way.',
-    note: 'May ask reeve for assistance in retrieving arrows that are within 10\' of other players.'
+    effect: 'Caster becomes Invulnerable and may move about the field retrieving their arrows. Caster may remove their Invulnerable State in the location they started or at base by declaring, "I return with a full quiver" x3.',
+    limitation: "Must stay at least 10' away from combat at all times.",
+    note: "A player may not exit Reload at an Alternate Base. May ask reeve for assistance in retrieving arrows that are within 10' of other players."
   },
   {
     id: 126,
@@ -1555,7 +1520,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Other',
     materials: null,
     incantation: '"I restore thee to thy full potency"',
-    effect: 'Player has all uses of their per-life abilities restored.',
+    effect: 'Target player has all uses of their per-life abilities restored.',
     limitation: 'Does not function on Empower, Confidence, or Restoration.',
     note: null
   },
@@ -1574,7 +1539,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
       Let the white light of healing close thy wounds. 
       Let the white light of healing restore thy vigor. 
       The white light of healing hath resurrected thee."`,
-    effect: "Target dead player who has not moved more than 5' from where they died is returned to life. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.",
+    effect: "Target willing dead player who has not moved more than 5' from where they died is returned to life. Non-Persistent Enchantments on the player are removed before the player returns to life. Any wounds on the player are healed.",
     limitation: null,
     note: null
   },
@@ -1586,8 +1551,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"Sanctuary"',
-    effect: 'Player and their carried equipment are unaffected by hostile actions originating from within 20\'. Must Chant "sanctuary". Player may end Sanctuary at any time by ceasing to chant and declaring "No longer in sanctuary" or by picking up a weapon with their hand.',
-    limitation: 'If the player is voluntarily touching (other than blocking) or carrying weapons in any fashion (tucked under arms, tied to thongs, etc) at any point during Sanctuary then they may only voluntarily end Sanctuary within 20\' of a friendly base, and must continue chanting until there. Player may not cast this ability while they have any weapons in hand. Cannot interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. May not come within 20\' of a non-friendly base.',
+    effect: "Caster and their carried equipment are unaffected by hostile actions originating from within 20'. Must Chant \"sanctuary\". Caster may end Sanctuary at any time by ceasing to chant and declaring \"No longer in sanctuary\".",
+    limitation: "Caster may not come within 20' of an unfriendly base, interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. If the caster voluntarily carries or touches a weapon in any fashion (other than blocking) at any point during Sanctuary, they may only voluntarily end Sanctuary at base and must continue chanting until there.",
     note: 'The exit declaration must be audible out to 20 feet.'
   },
   {
@@ -1598,7 +1563,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"Scavenge"',
-    effect: 'Destroyed or damaged item is repaired, or one point of armor in one location is repaired.',
+    effect: "A destroyed or damaged item carried by the caster is repaired, or one point of armor in one of the caster's hit locations is repaired.",
     limitation: 'Kill Trigger.',
     note: null
   },
@@ -1610,9 +1575,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: "20'",
     materials: null,
     incantation: '"The spirits lay a curse on thee." x3',
-    effect: 'May only target dead players. Player is Cursed. Any Enchantments on the player are removed.',
-    limitation: null,
-    note: 'Will always remove enchantments if successfully cast on a valid target, regardless of the player\'s Traits, States, Immunities, Ongoing Effects, or Enchantments.'
+    effect: "Target dead player is Cursed. Any Enchantments on the player are removed. Will always remove enchantments if successfully cast on a valid target, regardless of the player's Traits, States, Immunities, Ongoing Effects, or Enchantments.",
+    limitation: 'Target must be dead when the caster begins the Incantation.',
+    note: null
   },
   {
     id: 131,
@@ -1622,7 +1587,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I step into the shadows"',
-    effect: 'Player becomes Insubstantial. Shadow Step may be cast while moving.',
+    effect: 'Caster becomes Insubstantial. Shadow Step may be cast while moving.',
     limitation: null,
     note: 'Caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.'
   },
@@ -1634,9 +1599,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I shall overcome"',
-    effect: '10 seconds after casting Shake It Off the player may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the player is alive, even while the player would otherwise be prevented from casting abilities by Stunned, Suppressed, or similar.',
+    effect: '10 seconds after casting Shake It Off the caster may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the caster is alive, even while the caster would otherwise be prevented from casting abilities by Stunned, Suppressed, or similar.',
     limitation: null,
-    note: null
+    note: 'Immunity to Shake It Off only matters when the ability is cast, not after 10 seconds.'
   },
   {
     id: 133,
@@ -1658,9 +1623,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: "20'",
     materials: null,
     incantation: '"My power shoves thee" x3',
-    effect: "Target player is moved back 20' in a straight line away from the caster. Works on Stopped players. If the caster is the target, the caster may choose the direction they move.",
+    effect: "Target player is moved back 20' in a straight line away from the caster. Works on Stopped and Stunned players. If the caster is the target, the caster may choose the direction they move.",
     limitation: null,
-    note: null
+    note: 'This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.'
   },
   {
     id: 135,
@@ -1693,8 +1658,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Command',
     range: 'Self',
     materials: 'Three red strips',
-    incantation: '"The hands of the earth rise to your bidding" x3',
-    effect: 'Bearer may cast Hold Person (m) by incanting "<player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
+    incantation: '"The hands of the earth rise to thy bidding" x3',
+    effect: 'Bearer may cast Hold Person (m) by incanting "<Player> stop at my command" and removing an enchantment strip. Enchantment is removed when the last strip is removed.',
     limitation: null,
     note: null
   },
@@ -1705,7 +1670,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Sorcery',
     range: "20'",
     materials: null,
-    incantation: '"My power destroys thy [type of weapon]" x3',
+    incantation: '"My power destroys thy weapon" x3',
     effect: 'Target weapon is destroyed.',
     limitation: null,
     note: 'The equipment, not the person, is the target of Shatter Weapon. The equipment is the only thing required to be within range and visible for this ability to affect it.'
@@ -1718,7 +1683,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: null,
     incantation: null,
-    effect: `May physically carry any number of Specialty Arrows of each type. The frequency of each type of Specialty Arrow ability becomes 1 Arrow/Life Charge x3. Gain Momentum Unlimited (ex) (Ambulant). Look the part becomes Mend 1/Life.`,
+    effect: 'May physically carry any number of Specialty Arrows of each type. The frequency of each type of Specialty Arrow ability becomes 1 Arrow/Life Charge x3. Gain Momentum Unlimited (ex) (Ambulant). Look the Part becomes Mend 1/Life (ex).',
     limitation: 'May not fire normal arrows.',
     note: null
   },
@@ -1742,9 +1707,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I sing of my nimble acrobatics"',
-    effect: `Bearer is unaffected by ammunition, thrown Javelins, Rocks, and thrown weapons. Engulfing effects from those objects, such as Pinning Arrow, do not affect the player. Bearer must Chant “Song of Deflection” or sing a song of their acrobatic prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.`,
+    effect: 'Bearer is unaffected by projectiles other than Magic Balls. Engulfing effects from those projectiles, such as Pinning Arrow, do not affect the bearer. Bearer must Chant "Song of Deflection" or sing a song of their acrobatic prowess. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.',
     limitation: null,
-    note: 'Does not protect the bearer against Magic Balls.'
+    note: 'Equipment can still be affected by the above.'
   },
   {
     id: 142,
@@ -1790,8 +1755,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I sing to inspire my comrades-in-arms"',
-    effect: `Friendly players within 20' of the bearer have their Charging Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is Stopped. Bearer must Chant “Song of Power” or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.`,
-    limitation: 'Players can only benefit from one instance of Song of Power at a time.',
+    effect: "Friendly players within 20' of the bearer have their Charge Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is Stopped. Bearer must Chant \"Song of Power\" or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
+    limitation: 'Players can only benefit from one instance of Song of Power at a time. Song of Power ends if the bearer moves from their starting location.',
     note: null
   },
   {
@@ -1802,7 +1767,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I sing of my numerous close calls"',
-    effect: `When the bearer would otherwise die, they instead declare “Song of Survival” and become Insubstantial. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Bearer may choose to return directly to their base immediately after Song of Survival activates. Bearer must Chant “Song of Survival” or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.`,
+    effect: "When the bearer would otherwise die, they instead declare \"Song of Survival\" and become Insubstantial. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Immediately after Song of Survival activates, bearer must choose one of the following:\n>> 1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial.\n>> 2. Bearer becomes Insubstantial and must return to their base as a Forced Movement effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base.\nBearer must Chant \"Song of Survival\" or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules.",
     limitation: `Once Song of Survival has activated to protect the bearer it may not be cast nor activated again on the same life.`,
     note: `Bearer may end the Insubstantial State caused by Song of Survival at any time with the standard incantation. If the Insubstantial State is ended by any means before reaching the base, the rest of the effect is ended as well.`
   },
@@ -1814,9 +1779,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Self',
     materials: null,
     incantation: '"I sing to entertain friend and foe" x3',
-    effect: `Bearer cannot be wounded and is Immune to all Schools. Bearer is Stopped. Bearer must Chant “Song of Visit” or sing a song regarding their general good nature and friendly disposition. Singing in place of the normal Chant is still a Chant and must follow all Chant rules. When Song of Visit is removed player becomes Insubstantial and must immediately move directly to their base. Upon arrival, they must immediately end the effect as per Insubstantial.'`,
-    limitation: 'Bearer may not wield weapons, interact with game objects, impede play, gain further Enchantments, or target any player.',
-    note: 'This Enchantment can be removed by Dispel Magic and similar abilities. If the Insubstantial State is ended, the rest of the effect is ended as well.',
+    effect: 'Bearer is Stopped and Invulnerable. Bearer must Chant "Song of Visit" or sing a song regarding their general good nature and friendly disposition. Singing in place of the normal Chant is still a Chant and must follow all Chant rules. Immediately when Song of Visit is removed, the bearer becomes Invulnerable and must move directly to their base as a Forced Movement effect. Upon arrival, bearer must declare "I return from my visit," at which point the Invulnerable state is removed and the Forced Movement effect ends.',
+    limitation: 'Bearer may not impede play.',
+    note: null,
   },
   {
     id: 148,
@@ -1838,12 +1803,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: 'Black Magic Ball',
     incantation: '"The power of void is mine to evoke" x3',
-    effect: `Sphere of Annihilation ignores armor and enchantments and will have one of the following effects on the object first struck:
-    \n>> 1. A weapon struck is destroyed
-    \n>> 2. A shield struck is subject to Shield Destroying.
-    \n>> 3. A player struck dies and is Cursed.`,
+    effect: 'This Magic Ball is Weapon Destroying, Shield Destroying, and ignores armor and Enchantments. Player hit dies and is Cursed.',
     limitation: null,
-    note: 'Does not ignore Traits, such as Missile Block.'
+    note: 'Because Sphere of Annihilation ignores Enchantments, a player enchanted with Phoenix Tears would remain dead after being killed, and an Imbued Shield would still be destroyed.'
   },
   {
     id: 150,
@@ -1865,9 +1827,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Touch',
     materials: null,
     incantation: '"Steal life"',
-    effect: 'Caster may heal a wound or instantly Charge an ability. May only be used on a dead player. That player is Cursed.',
-    limitation: 'Does not work on Cursed players. The caster does not gain the effect if the dead player is unaffected.',
-    note: 'In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation.'
+    effect: 'Target dead player is Cursed. Caster may heal a wound or instantly Charge an ability.',
+    limitation: 'Does not work on Cursed players.',
+    note: "Caster will always benefit if successfully cast on a valid target, regardless of the caster's Traits, States, Immunities, Ongoing Effects, or Enchantments. In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation."
   },
   {
     id: 152,
@@ -1914,7 +1876,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     materials: null,
     incantation: null,
     effect: 'Each Enchantment purchased gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.',
-    limitation: 'May not purchase Verbals with a range other than Touch or Self. May not purchase equipment beyond 2nd level.',
+    limitation: "May not purchase Verbals with a range of 20' or 50'. May not purchase equipment beyond 2nd level.",
     note: null
   },
   {
@@ -1935,7 +1897,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     type: 'Specialty Arrow',
     school: 'Sorcery',
     range: null,
-    materials: "Arrow with purple head cover labeled 'Suppression'",
+    materials: "Arrow with purple head cover labeled 'Suppression'.",
     incantation: '"Suppression Arrow"',
     effect: 'A player struck by this arrow is Suppressed for 30 seconds. Engulfing.',
     limitation: null,
@@ -1949,7 +1911,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: 'Purple Magic Ball',
     incantation: '"The strength of suppression is mine to evoke" x3',
-    effect: 'Target is Suppressed for 60 seconds. Engulfing.',
+    effect: 'Player struck is Suppressed for 60 seconds. Engulfing.',
     limitation: null,
     note: null
   },
@@ -1975,7 +1937,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     incantation: '"I travel through the aether" x5',
     effect: 'Target willing player becomes Insubstantial and moves directly to a chosen location chosen by the caster at the time of casting. This must be a fixed location (not relative to a player or to a moveable object). Upon arrival, they must immediately end the effect as per Insubstantial.',
     limitation: null,
-    note: 'If the player\'s Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.'
+    note: "If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect."
   },
   {
     id: 161,
@@ -1985,9 +1947,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: "20'",
     materials: null,
     incantation: '"Death makes thee terrified" x3',
-    effect: 'Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 50\' away from the caster unless forced there by another ability. Lasts 30 seconds.',
+    effect: "Target may not attack or cast Magical abilities at the caster or their carried equipment. Target must remain at least 50' away from the caster unless forced there by another Forced Movement effect. Lasts 30 seconds.",
     limitation: null,
-    note: 'If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability\'s effect is negated.'
+    note: "If the caster attacks the target, begins casting another Magical ability at the target or their carried equipment, or dies, this ability's effect is negated. This is a Forced Movement effect."
   },
   {
     id: 162,
@@ -1997,9 +1959,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: "20'",
     materials: null,
     incantation: '"My power throws thee" x3',
-    effect: 'Target player is moved 50\' in a straight line away from the caster. Works on Stopped players. If the caster is the target, the caster may choose the direction they move.',
+    effect: "Target player is moved back 50' in a straight line away from the caster. Works on Stopped and Stunned players. If the caster is the target, the caster may choose the direction they move.",
     limitation: null,
-    note: null
+    note: 'This is a Forced Movement effect. This effect is ended if the target is affected by another Forced Movement effect or becomes Frozen, Insubstantial, Invulnerable, or Stunned.'
   },
   {
     id: 163,
@@ -2033,7 +1995,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Other',
     materials: 'Three white strips',
     incantation: '"The blood of the trolls sustains thee" x3',
-    effect: `Enchanted player does not die as normal. When the player would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.`,
+    effect: 'Bearer does not die as normal. When the bearer would otherwise die they instead ignore the triggering effect as though it had not occurred, remove a strip, and become Frozen for 30 seconds. The bearer is treated as though they have the effects of Regeneration in addition to the above.',
     limitation: null,
     note: 'Troll Blood is removed when the last strip is removed.'
   },
@@ -2044,10 +2006,10 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Spirit',
     range: 'Self',
     materials: null,
-    incantation: '"The wicked flee when I pursue"',
-    effect: 'Player returns to life with their wounds healed and is immediately Frozen for 30 seconds',
+    incantation: '"The wicked flee when I pursue" immediately after dying',
+    effect: 'Caster returns to life with their wounds healed and is immediately Frozen for 30 seconds.',
     limitation: null,
-    note: 'Enchantments on the player are retained.'
+    note: 'Enchantments on the caster are retained.'
   },
   {
     id: 167,
@@ -2056,10 +2018,9 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Death',
     range: 'Other',
     materials: 'Yellow strip',
-    incantation: `
-      "By the power of my will, arise my minion!" x5`,
-    effect: `Bearer is Cursed and cannot respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) white can only be cast with the bearer as the target and ignores the requirement for the bearer to have not movedd from where they died. For the duration of the Enchantment, the bearer may treat the caster as a base for the purposes of the effects which require the bearer to go to their base. This Enchantment is Persistent, and remains active while the bearer is dead.`,
-    limitation: 'The caster may not have more than three Undead Minion Enchantments.',
+    incantation: '"Cheat thy death and arise, my undead minion!" x5',
+    effect: 'Bearer is Cursed and cannot Respawn. While the bearer is enchanted, the caster gains Raise Dead (Unlimited) (m) which can only be cast with the bearer as the target, and ignores the requirement for the bearer to have not moved from where they died. Bearer may treat the caster as an Alternate Base. This enchantment is Persistent, and remains active while the bearer is dead.',
+    limitation: 'The caster may not have more than three Undead Minion Enchantments and may not use Alternate Bases. Bearer may not be treated as an Alternate Base.',
     note: null
   },
   {
@@ -2070,7 +2031,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Other',
     materials: 'Yellow strip and white strip',
     incantation: '"Thy hunger can never be sated" x3',
-    effect: 'Player gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer\'s Adrenaline ability will work through their Cursed State.',
+    effect: "Bearer gains Adrenaline Unlimited (ex), is Immune to Death, and is Cursed. Bearer's Adrenaline ability will work through their Cursed State.",
     limitation: null,
     note: null
   },
@@ -2082,7 +2043,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Other',
     materials: 'Red strip and white strip',
     incantation: '"Embrace the old ones and surrender thyself" x3',
-    effect: `Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. May still benefit from their own Steal Life Essence. Player is Cursed.`,
+    effect: "Bearer's wielded melee weapons are Armor Breaking. Bearer gains Shadow Step 1/Refresh Charge x30 (ex), Steal Life Essence Unlimited (ex), and is unaffected by Magical abilities from the Sorcery, Spirit, and Death Schools. Bearer is Cursed.",
     limitation: null,
     note: 'This effect does not interact with other Enchantments worn by the bearer.'
   },
@@ -2118,8 +2079,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Each Verbal purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.',
-    limitation: 'Player may not purchase Verbals from any School other than the Death and Flame Schools.',
+    effect: 'Verbals and Magic Balls purchased in the Death and Flame Schools gives double the uses. Example: 1/Life Charge x3 becomes 2/Life Charge x3, 2/Life becomes 4/Life.',
+    limitation: 'Player may not purchase Verbals or Magic Balls from any School other than the Death and Flame Schools.',
     note: null
   },
   {
@@ -2144,13 +2105,13 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     incantation: '"Death strikes off thy [left/right] [arm/leg]" x3',
     effect: 'Target hit location on target player is wounded.',
     limitation: 'Has no effect on players already wounded.',
-    note: 'Wounding targets the player but affects the Hit Location. Visibility can be drawn to any part of the player, not just the desired Hit Location.'
+    note: 'Wounding targets the player but affects the hit location. Visibility can be drawn to any part of the player, not just the desired hit location.'
   },
   {
     id: 175,
     name: 'Equipment: Weapon, Long',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
@@ -2161,8 +2122,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
   {
     id: 176,
     name: 'Equipment: Weapon, Hinged',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
@@ -2173,8 +2134,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
   {
     id: 177,
     name: 'Equipment: Weapon, Great',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
@@ -2208,7 +2169,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
   },
   {
     id: 180,
-    name: 'Imbue Weapon',
+    name: 'Toxic Blades',
     type: 'Enchantment',
     school: 'Death',
     range: 'Other',
@@ -2226,8 +2187,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: null,
     incantation: null,
-    effect: "Regain a use of Coup de Grace upon killing a player with a thrown weapon.",
-    limitation: 'May not wield Long weapons or Bows.',
+    effect: 'Regain a use of Coup de Grace upon killing an enemy with a thrown weapon.',
+    limitation: 'May not wield Bows nor Long weapons.',
     note: null,
   },
   {
@@ -2281,8 +2242,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
   {
     id: 186,
     name: 'Equipment: Armor, 1 Point',
-    type: 'Neutral',
-    school: null,
+    type: 'Trait',
+    school: 'Neutral',
     range: null,
     materials: null,
     incantation: null,
@@ -2311,8 +2272,8 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     materials: 'White strip',
     incantation: `"May this armor protect thee from all forms of harm"`,
     effect: 'The effects of a Magic Ball, projectile weapon, or melee weapon which just struck armor worn by the player are ignored, even if the object would not otherwise affect the armor. The armor loses one point of value in the location struck. This effect will not trigger if the armor has no points left in the location struck. Ancestral Armor is not expended after use and will continue to provide protection until removed with Dispel Magic or similar abilities.',
-    limitation: 'Phase Arrow and Phase Bolt interact with armor worn by the bearer as though Ancestral Armor was not present.',
-    note: 'Engulfing Effects that do not strike the bearers armor and abilities that ignore armor entirely do not trigger Ancestral Armor.'
+    limitation: null,
+    note: "Engulfing Effects that do not strike the bearer's armor, abilities that ignore armor entirely, and abilities that have been entirely negated due to Ability Order do not trigger Ancestral Armor. Phasing equipment interacts with armor worn by the bearer as though Ancestral Armor was not present."
   },
   {
     id: 189,
@@ -2321,7 +2282,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Flame',
     range: 'Self',  // Anti-paladin range
     materials: 'Red strip and white strip',
-    incantation: '"The element of fire shall infuse your weapons" x3',
+    incantation: '"The element of fire shall infuse thy weapons" x3',
     effect: "Bearer's wielded melee weapons are Armor Breaking and Shield Crushing. Bearer and their wielded weapons are Immune to Flame.",
     limitation: null,
     note: null
@@ -2336,7 +2297,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     incantation: '"I travel through the aether" x5',
     effect: 'Target willing player becomes Insubstantial and moves directly to a chosen location chosen by the caster at the time of casting. This must be a fixed location (not relative to a player or to a moveable object). Upon arrival, they must immediately end the effect as per Insubstantial.',
     limitation: null,
-    note: 'If the player\'s Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial.'
+    note: "If the player's Insubstantial State is removed before they have reached their destination, the effects of Teleport end. If Teleport is cast on self, the caster may end this Insubstantial State at any time by using the exit incantation for Insubstantial. This is a Forced Movement effect."
   },
   {
     id: 191,
@@ -2370,7 +2331,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Player is unaffected by Verbal Magical abilities used at a Range greater than Touch.',
+    effect: 'Bearer is unaffected by Verbal Magical abilities used at a Range greater than Touch.',
     limitation: 'Affects beneficial as well as harmful Magical abilities.',
     note: 'Does not affect (ex) abilities, abilities with a Range of Touch, nor abilities whose Range is greater than Touch but are used at a Range of Touch anyway.'
   },
@@ -2382,7 +2343,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: null,
     materials: null,
     incantation: null,
-    effect: 'Player may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.',
+    effect: 'Bearer may block arrows, projectile weapons, and Magic Balls with their hands and wielded melee or thrown weapons. Any arrow, projectile weapon or magic ball blocked is nullified.',
     limitation: null,
     note: null
   },
@@ -2394,7 +2355,7 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     range: 'Touch',
     materials: 'White strip',
     incantation: '"I enchant thee with protection from magic" x3',
-    effect: 'Bearer is unaffected by Magical abilities from any school. Upon death the player is Cursed.',
+    effect: 'Bearer is unaffected by Magical abilities from any school. Upon death the bearer is Cursed.',
     limitation: null,
     note: 'This effect does not interact with other Enchantments worn by the bearer.'
   },
@@ -2436,15 +2397,15 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
   },
   {
     id: 199,
-    name: 'Imbue Armor',
-    type: 'Trait', // Juggernaut Trait
-    school: null,
+    name: 'Harden Armor',
+    type: 'Enchantment', // Juggernaut Trait
+    school: 'Protection',
     range: null,
     materials: null,
-    incantation: null,
-    effect: 'Armor worn by the bearer gains 1 Armor Point to its current and maximum rating in each location, up to the bearer\'s class maximum.',
-    limitation: 'Does not apply to Magic Armor. A player may only benefit from one instance of Imbue Armor.',
-    note: 'When this enchantment is removed, the bearer loses 1 current and maximum Armor Point in each location.'
+    incantation: '"I enchant thee with harden armor" x3',
+    effect: "Armor Breaking strikes to the bearer's armor are treated as regular strikes.",
+    limitation: 'Does not apply to Magic Armor.',
+    note: null
   },
   {
     id: 200,
@@ -2453,17 +2414,10 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     school: 'Spirit',
     range: 'Self',
     materials: 'Two white strips',
-    incantation: '"May the tears of the phoenix wash over thee"',
-    effect: `Enchanted player does not die as normal. When the player would otherwise die they instead remove a strip and become Frozen for 30 seconds. 
-    \n>>When the Frozen State is ended, the bearer is affected as follows:
-    \n>> 1. All wounds are removed.
-    \n>> 2. All States that would be removed by death or Respawning are removed.
-    \n>> 3. All Ongoing Effects with a timer expire.
-    \n>> 4. All of their carried equipment is fully repaired.
-    \n>> 5. All non-persistent enchantments, other than Phoenix Tears, are removed.
-Additionally Phoenix Tears allows you to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.`,
-    limitation: 'Phoenix Tears is removed when the last strip is removed. If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.',
-    note: null
+    incantation: '"May the tears of the phoenix wash over thee" x3',
+    effect: "Bearer does not die as normal. When the bearer would otherwise die they instead remove all wounds and become Frozen for 30 seconds. If the bearer is still enchanted when the Frozen State elapses or is removed:\n>> 1. Remove the Cursed state, if Cursed\n>> 2. Repair all carried equipment.\n>> 3. Remove all non-persistent enchantments other than Phoenix Tears.\n>> 4. Remove a strip.\nAdditionally, Phoenix Tears allows the bearer to wear an extra Enchantment from the Protection School. This extra enchantment is considered Persistent as long as Phoenix Tears is present. The additional Enchantment is not removed once Phoenix Tears is removed.",
+    limitation: 'May not be worn with Attuned or Essence Graft.',
+    note: 'Phoenix Tears is removed when the last strip is removed If Phoenix Tears is removed, the bearer chooses which (m) Enchantments to lose to meet their new Enchantment limit, if necessary.'
   },
   {
     id: 201,
@@ -2471,11 +2425,35 @@ Additionally Phoenix Tears allows you to wear an extra Enchantment from the Prot
     type: 'Specialty Arrow',
     school: 'Death',
     range: null,
-    materials: "Arrow with green head cover labeled 'Poison'",
+    materials: "Arrow with green head cover labeled 'Poison'.",
     incantation: '"Poison Arrow"',
     effect: 'This arrow is Wounds Kill.',
     limitation: null,
     note: null
+  },
+  {
+    id: 202,
+    name: 'Blessing Against Harm', // Wizard Blessing Against Harm, range Self (V8.08)
+    type: 'Enchantment',
+    school: 'Protection',
+    range: 'Self',
+    materials: 'White strip',
+    incantation: '"I enchant thee against all harm" x3',
+    effect: 'Bearer is resistant to all effects from the next source which would inflict a wound, death, State, or other negative effect. Does not trigger against effects cast by the bearer.',
+    limitation: null,
+    note: null
+  },
+  {
+    id: 203,
+    name: 'Poison', // Anti-Paladin and Assassin Poison, range Self
+    type: 'Enchantment',
+    school: 'Death',
+    range: 'Self',
+    materials: 'Red strip',
+    incantation: '"I coat these weapons with a deadly poison" x2',
+    effect: 'The next wound dealt by the bearer with a wielded melee weapon is Wounds Kill.',
+    limitation: null,
+    note: 'If the target does not actually receive a wound, e.g. by a Resistance, Poison is not expended.'
   },
 ]
 
@@ -2605,7 +2583,7 @@ export const HEALER_SPELLS = {
   {
     level: 4,
     spells: [
-      { id: 25, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
+      { id: 25, cost: 1, max: 2, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
       { id: 28, cost: 1, max: 1, frequency: { amount: 1, per: 'Refresh', charge: 'Charge x10' }, restricted: false },
       { id: 43, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 70, cost: 1, max: null, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
@@ -2620,7 +2598,7 @@ export const HEALER_SPELLS = {
     spells: [
       { id: 1, cost: 1, max: 2, frequency: { amount: 1, per: 'Ball', charge: 'Unlimited' }, restricted: false },
       { id: 6, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
-      { id: 23, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
+      { id: 23, cost: 1, max: 2, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
       { id: 47, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 72, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 151, cost: 1, max: 2, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
@@ -2632,7 +2610,7 @@ export const HEALER_SPELLS = {
     spells: [
       { id: 7, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 96, cost: 1, max: 1, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
-      { id: 104, cost: 1, max: 1, frequency: null, restricted: false },
+      { id: 104, cost: 2, max: 1, frequency: null, restricted: false },
       { id: 105, cost: 1, max: null, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
       { id: 108, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 114, cost: 1, max: 1, frequency: null, restricted: false },
@@ -2693,8 +2671,8 @@ export const WIZARD_SPELLS = {
       { id: 41, cost: 1, max: null, frequency: { amount: 2, per: 'Refresh', charge: null }, restricted: false },
       { id: 38, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 60, cost: 1, max: 4, frequency: { amount: 1, per: 'Ball', charge: 'Unlimited' }, restricted: false },
-      { id: 83, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
-      { id: 133, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
+      { id: 83, cost: 1, max: 4, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
+      { id: 133, cost: 1, max: 4, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 156, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 159, cost: 1, max: 2, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
       { id: 168, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
@@ -2705,13 +2683,13 @@ export const WIZARD_SPELLS = {
     level: 5,
     spells: [
       { id: 6, cost: 1, max: 2, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
+      { id: 202, cost: 1, max: 2, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 34, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 175, cost: 4, max: 1, frequency: null, restricted: false },
       { id: 107, cost: 1, max: 4, frequency: { amount: 1, per: 'Ball', charge: 'Unlimited' }, restricted: false },
       { id: 115, cost: 1, max: 2, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 151, cost: 1, max: 2, frequency: { amount: 1, per: 'Life', charge: null }, restricted: false },
       { id: 169, cost: 1, max: 2, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
-      { id: 170, cost: 1, max: 2, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
     ]
   },
   {
@@ -2803,7 +2781,7 @@ export const DRUID_SPELLS = {
   {
     level: 6,
     spells: [
-      { id: 19, cost: 1, max: 1, frequency: null, restricted: false },
+      { id: 19, cost: 2, max: 1, frequency: null, restricted: false },
       { id: 24, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 180, cost: 1, max: null, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
       { id: 103, cost: 1, max: 2, frequency: { amount: 1, per: 'Refresh', charge: null }, restricted: false },
@@ -2817,7 +2795,7 @@ export const DRUID_SPELLS = {
 }
 
 export const ANTIPALADIN_EQUIPMENT = {
-  lookThePart: 'Terror 1/Life',
+  lookThePart: 'Terror 1/Life (m)',
   armor: '4pts',
   shields: 'Large',
   weapons: 'All Melee, Javelins'
@@ -2844,7 +2822,7 @@ export const ANTIPALADIN_LIST = {
     spells: [
       { 
         base: [
-          { id: 111, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+          { id: 203, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
         ]
       }
     ]
@@ -2905,14 +2883,10 @@ export const CORRUPTOR_SPELLS = [
 ]
 
 export const ARCHER_EQUIPMENT = {
-  lookThePart: `Pick One:
-    Destruction Arrow
-    Poison Arrow
-    Pinning Arrow,
-    1 Arrow / Unlimited (ex)`,
+  lookThePart: 'Pick One Ability: Destruction Arrow, Poison Arrow, Pinning Arrow; 1 Arrow / Unlimited (ex)',
   armor: '2pts',
   shields: 'None',
-  weapons: 'Daggers, Short, Bow'
+  weapons: 'Dagger, Short, Bow'
 }
 
 export const ARCHER_LIST = {
@@ -2964,7 +2938,7 @@ export const ARCHER_LIST = {
     spells: [
       { 
         base: [
-          { id: 157, frequency: { amount: 1, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+          { id: 157, frequency: { amount: 2, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
         ]
       }
     ],
@@ -2986,7 +2960,7 @@ export const ARCHER_LIST = {
     spells: [
       { 
         base: [
-          { id: 106, frequency: { amount: 1, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+          { id: 106, frequency: { amount: 2, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
         ],
         optionalPickOne: [
           { id: 139, frequency: { amount: null, per: null, charge: null }, trait: false, extraordinary: false, magical: false, ambulant: false, restricted: false, chosen: false, },
@@ -2999,22 +2973,22 @@ export const ARCHER_LIST = {
 }
 
 export const SNIPER_SPELLS = [
-  { id: 100, frequency: { amount: null, per: null, charge: 'Unlimited' }, range: null, trait: false, extraordinary: true, magical: false, ambulant: true, restricted: false, chosen: false, },
+  { id: 100, frequency: { amount: null, per: null, charge: 'Unlimited' }, range: 'Self', trait: false, extraordinary: true, magical: false, ambulant: true, restricted: false, chosen: false, },
 ]
 
 export const SNIPER_LOOKTHEPART_SPELL = [{ id: 98, frequency: { amount: 1, per: 'Life', charge: null }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, }]
 
 export const ARTIFICER_SPELLS = [
-  { id: 71, frequency: { amount: 2, per: 'Refresh', charge: 'Charge x10' }, range: null, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
+  { id: 71, frequency: { amount: 2, per: 'Refresh', charge: 'Charge x10' }, range: 'Touch', trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
   { id: 109, frequency: { amount: 3, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
-  { id: 106, frequency: { amount: 1, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
-  { id: 157, frequency: { amount: 1, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
+  { id: 106, frequency: { amount: 2, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
+  { id: 157, frequency: { amount: 2, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
 ]
 
 export const ARTIFICER_LOOKTHEPART_SPELL = [{ id: 109, frequency: { amount: 1, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, }]
 
 export const ASSASSIN_EQUIPMENT = {
-  lookThePart: 'Pick One: Poison (Self) 1/Life Charge x3, Poison Arrow - 1 Arrow / Unlimited (ex)',
+  lookThePart: 'Pick one: Poison (Self) 1/Life Charge x3 (ex) Poison Arrow - 1 Arrow / Unlimited (ex)',
   armor: '2pts',
   shields: 'None',
   weapons: 'Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow',
@@ -3022,7 +2996,7 @@ export const ASSASSIN_EQUIPMENT = {
 
 export const ASSASSIN_LIST = {
   lookThePartSpells: [
-    { id: 111, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
+    { id: 203, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
     { id: 201, frequency: { amount: 1, per: 'Arrow', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
   ],
   levels: [  
@@ -3043,7 +3017,7 @@ export const ASSASSIN_LIST = {
       spells: [
         { 
           pickOne: [
-            { id: 111, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
+            { id: 203, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
             { id: 112, frequency: { amount: 2, per: 'Arrows', charge: 'Unlimited' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
           ]
         }
@@ -3101,7 +3075,7 @@ export const ROGUE_SPELLS = [{}]
 export const SPY_SPELLS = [{}]
 
 export const BARBARIAN_EQUIPMENT = {
-  lookThePart: 'Rage 1/Refresh Charge x10 (ex)',
+  lookThePart: 'Rage 1/Refresh Charge x10 (ex) (Ambulant)',
   armor: '3pts',
   shields: 'Medium',
   weapons: 'All Melee, Javelins, Rocks',
@@ -3188,7 +3162,7 @@ export const RAIDER_SPELLS = [
 export const RAIDER_LOOKTHEPART_SPELL = [{ id: 32, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: true, restricted: false, chosen: null, }]
 
 export const BERSERKER_SPELLS = [
-  { id: 100, frequency: { amount: null, per: null, charge: 'Unlimited' }, range: null, trait: false, extraordinary: true, magical: false, ambulant: true, restricted: false, chosen: false, },
+  { id: 100, frequency: { amount: null, per: null, charge: 'Unlimited' }, range: 'Self', trait: false, extraordinary: true, magical: false, ambulant: true, restricted: false, chosen: false, },
 ]
 
 export const MONK_EQUIPMENT = {
@@ -3219,7 +3193,7 @@ export const MONK_LIST = {
     spells: [
       { 
         base: [
-          { id: 13, frequency: { amount: 1, per: 'Life', charge: 'Charge x5' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+          { id: 13, frequency: { amount: 1, per: 'Life', charge: 'Charge x5' }, trait: false, extraordinary: false, magical: true, ambulant: false, restricted: false, chosen: null, },
         ]
       }
     ],
@@ -3259,7 +3233,7 @@ export const MONK_LIST = {
     spells: [
       { 
         base: [
-          { id: 86, frequency: { amount: 1, per: 'Life', charge: null }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, }
+          { id: 86, frequency: { amount: 2, per: 'Life', charge: null }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, }
         ],
         optionalPickOne: [
           { id: 97, frequency: { amount: null, per: null, charge: null }, trait: false, extraordinary: false, magical: false, ambulant: false, restricted: false, chosen: false, },
@@ -3278,7 +3252,8 @@ export const MEDIUM_SPELLS = [
 ]
 
 export const MYSTIC_SPELLS = [
-  { id: 61, frequency: { amount: 4, per: 'Balls', charge: 'Unlimited' }, range: null, trait: false, extraordinary: false, magical: true, ambulant: false, restricted: false, chosen: false, },
+  { id: 61, frequency: { amount: 3, per: 'Balls', charge: 'Unlimited' }, range: null, trait: false, extraordinary: false, magical: true, ambulant: false, restricted: false, chosen: false, },
+  { id: 107, frequency: { amount: 1, per: 'Ball', charge: 'Unlimited' }, range: null, trait: false, extraordinary: false, magical: true, ambulant: false, restricted: false, chosen: false, },
   { id: 158, frequency: { amount: 2, per: 'Balls', charge: 'Unlimited' }, range: null, trait: false, extraordinary: false, magical: true, ambulant: false, restricted: false, chosen: false, }
 ]
 
@@ -3356,7 +3331,7 @@ export const INQUISITOR_SPELLS = [
 ]
 
 export const SCOUT_EQUIPMENT = {
-  lookThePart: 'Heal 1/Life (ex)',
+  lookThePart: 'Heal 1/Life Charge x5 (ex)',
   armor: '3pts',
   shields: 'Small',
   weapons: 'Dagger, Short, Long, Heavy Thrown, Bow',
@@ -3364,7 +3339,7 @@ export const SCOUT_EQUIPMENT = {
 
 export const SCOUT_LIST = {
   lookThePartSpells: [
-    { id: 75, frequency: { amount: 1, per: 'Life', charge: null }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+    { id: 75, frequency: { amount: 1, per: 'Life', charge: 'Charge x5' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
   ],
   levels: [
   {
@@ -3373,6 +3348,7 @@ export const SCOUT_LIST = {
       { 
         base: [
           { id: 163, frequency: { amount: 2, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: true, restricted: false, chosen: null, },
+          { id: 196, frequency: { amount: null, per: null, charge: null }, trait: true, extraordinary: false, magical: false, ambulant: false, restricted: false, chosen: null, },
         ]
       }
     ],
@@ -3382,7 +3358,7 @@ export const SCOUT_LIST = {
     spells: [
       { 
         base: [
-          { id: 75, frequency: { amount: 1, per: 'Life', charge: null }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+          { id: 75, frequency: { amount: 1, per: 'Life', charge: 'Charge x5' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
           { id: 124, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
         ]
       }
@@ -3413,7 +3389,12 @@ export const SCOUT_LIST = {
   {
     level: 5,
     spells: [
-      { base: [{ id: 196, frequency: { amount: null, per: null, charge: null }, trait: true, extraordinary: false, magical: false, ambulant: false, restricted: false, chosen: null, },]}
+      {
+        base: [
+          { id: 75, frequency: { amount: 1, per: 'Life', charge: 'Charge x5' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+          { id: 124, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null, },
+        ]
+      }
     ],
   },
   {
@@ -3517,7 +3498,7 @@ export const WARRIOR_LIST = {
     spells: [
       { 
         base: [
-          { id: 132, frequency: { amount: 1, per: 'Refresh', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null }
+          { id: 132, frequency: { amount: 1, per: 'Life', charge: 'Charge x3' }, trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: null }
         ]
       }
     ],
@@ -3546,7 +3527,7 @@ export const MARAUDER_SPELLS = [
 export const JUGGERNAUT_SPELLS = [
   { id: 69, frequency: { amount: 1, per: 'Life', charge: null }, range: 'Self', trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
   { id: 200, frequency: { amount: 3, per: 'Refresh', charge: null }, swift: true, range: 'Self', trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
-  { id: 199, frequency: { amount: null, per: null, charge: null }, range: null, trait: true, extraordinary: false, magical: false, ambulant: false, restricted: false, chosen: false, },
+  { id: 199, frequency: { amount: 1, per: 'Life', charge: null }, range: 'Self', trait: false, extraordinary: true, magical: false, ambulant: false, restricted: false, chosen: false, },
 ]
 
 export const MARTIAL_CLASS_SPELL_LISTS = {

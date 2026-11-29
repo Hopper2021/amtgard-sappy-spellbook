@@ -1,0 +1,61 @@
+Rules audit of src/appConstants.js (V8.08 "Spongy") against the PDF amtgard_8_08_spongy.pdf ("July 25, 2026 - V8.08 "Spongy""), cross-checked with the markdown at 3f0cbd6
+21 differences: 0 open, 21 listed as intended in rules-audit-exceptions.json.
+Abilities checked: 196 used by a class, 202 in the app's master list, 179 in the book's ability list.
+
+== Intended differences (21)
+- Archer Artificer: app grants "Pinning Arrow 1 Arrow / Unlimited (ex)", not found in the book's Artificer text
+    reason: The book says "Look the Part becomes a fourth Pinning Arrow." The app shows that Look The Part as Pinning Arrow 1 Arrow / Unlimited (ex).
+- Barbarian Raider: app grants "Brutal Strike (Unlimited) 1/Life Charge x3 (ex) (Ambulant)", not found in the book's Raider text
+    reason: The book says "Look the Part becomes an additional use of Brutal Strike." The app shows that Look The Part as a second Brutal Strike with the frequency the Barbarian table gives it, 1/Life Charge x3 (ex) (Ambulant).
+- Warrior Juggernaut: app grants "Greater Harden (Self) 1/Life (ex)", not found in the book's Juggernaut text
+    reason: The book says "Replace Harden with Greater Harden (Self) (ex) at the same frequency." Harden is 1/Life in the Warrior table, so the app shows Greater Harden (Self) 1/Life (ex).
+- #21 Berserk: no class table uses it
+    reason: Berserk as a Barbarian ability before the Trait entry (#192) existed. SpellListDetails.tsx still maps old saved Barbarian lists from #21 to #192, so the entry stays.
+- #55 Evolution: no class table uses it
+    reason: Evolution before the Trait entry (#196) existed. SpellListDetails.tsx and EditMartialList.tsx still look it up for old saved Scout lists, so the entry stays.
+- #69 Greater Harden [effect]: one app entry is shared by classes the book treats differently
+    reason: The book disagrees with itself. The Magic and Abilities entry says "wielded by the bearer", the Warrior class page repeats it as "wielded by the player". The app follows the Magic and Abilities entry for every class.
+- #98 Mend [effect]: one app entry is shared by classes the book treats differently
+    reason: The book disagrees with itself. The Magic and Abilities entry says "repaired, or one point of armor in one location is repaired", the Archer and Scout class pages print "repaired. One point of armor in one location is repaired." The app follows the Magic and Abilities entry for every class.
+- #99 Missile Block: no class table uses it
+    reason: Missile Block before the Trait entry (#194) existed. SpellListDetails.tsx still maps old saved Monk lists from #99 to #194, so the entry stays.
+- #101 Mutation: no class table uses it, and it is not in the book
+    reason: Mutation is not in V8.7 or V8.08, and no table or code uses it. It is left in place rather than deleted in a rules update.
+- #127 Resurrect [incantation]: one app entry is shared by classes the book treats differently
+    reason: The book disagrees with itself. The Monk class page drops the comma after "spear stab". The app follows the Magic and Abilities entry for every class.
+- #164 Trickery: no class table uses it
+    reason: Trickery before the Trait entry (#191) existed. SpellListDetails.tsx still maps old saved Assassin lists from #164 to #191, so the entry stays.
+- #170 Ward Self: no class table uses it, and it is not in the book
+    reason: Ward Self was removed in V8.08. legacyAppConstants.js lists it for lists saved before versions were tracked, and the V8.08 migration names it in its warning, so the entry stays with its V8.7 text.
+- #182 Immune to Command: not in the book (Anti-Paladin 1, Barbarian 1, Paladin 1)
+    reason: The book lists Immune to Command (T) in the Anti-Paladin, Barbarian and Paladin tables and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.
+- #183 Immune to Flame: not in the book (Anti-Paladin 1)
+    reason: The book lists Immune to Flame (T) in the Anti-Paladin table and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.
+- #184 Immune to Subdual: not in the book (Barbarian 1)
+    reason: The book lists Immune to Subdual (T) in the Barbarian table and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.
+- #185 Immune to Death: not in the book (Paladin 1)
+    reason: The book lists Immune to Death (T) in the Paladin table and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.
+- #203 Poison [effect]: one app entry is shared by classes the book treats differently
+    reason: The book disagrees with itself. The Assassin class page prints "The next Wound dealt by the bearerwith" (capital W, missing space). The app follows the Magic and Abilities entry, which the Anti-Paladin page repeats correctly.
+- #182 Immune to Command [effect] is not in the PDF text word for word
+    reason: See ability:182:not-in-book. The sentence is the app's own.
+- #183 Immune to Flame [effect] is not in the PDF text word for word
+    reason: See ability:183:not-in-book. The sentence is the app's own.
+- #184 Immune to Subdual [effect] is not in the PDF text word for word
+    reason: See ability:184:not-in-book. The sentence is the app's own.
+- #185 Immune to Death [effect] is not in the PDF text word for word
+    reason: See ability:185:not-in-book. The sentence is the app's own.
+
+== Where the markdown differs from the PDF, the PDF is used (4)
+- Artificer [limitation]
+    pdf : Rather than the normal amount of Specialty Arrows for an Archer, gain: - Pinning Arrow 3 Arrows / Unlimited (ex) - Phase Arrow 2 Arrows / Unlimited (ex) - Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+    md  : Rather than the normal amount of Specialty Arrows for an Archer, gain: Pinning Arrow 3 Arrows / Unlimited (ex) Phase Arrow 2 Arrows / Unlimited (ex) Suppression Arrow 2 Arrows / Unlimited (ex) Look the Part becomes a fourth Pinning Arrow.
+- Circle of Protection [effect]
+    pdf : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: - May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish. - May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. - May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+    md  : The caster and up to five willing players within Touch range of the caster immediately have all States and Ongoing Effects removed and then become Insubstantial. All targets: May not move from their starting location, and are unaffected by Blink and by Forced Movement effects other than Banish. May use abilities on players and their carried equipment who became Insubstantial due to the same casting of Circle of Protection as though they were not Insubstantial. May end this Insubstantial State at any time by using the exit incantation for Insubstantial. If the caster ends Circle of Protection by using the exit incantation for Insubstantial, the effect ends for all targets. If the Insubstantial State is ended for a target, the Ongoing Effects of Circle of Protection no longer apply to that player.
+- Hunter [effect]
+    pdf : May wield Great weapons and Javelins. Pick one: -Hold Person becomes 1/Life Charge x3 (m). -Pinning Arrow becomes 2 Arrows / Unlimited (ex)
+    md  : May wield Great weapons and Javelins. Pick one: Hold Person becomes 1/Life Charge x3 (m). Pinning Arrow becomes 2 Arrows / Unlimited (ex)
+- Void Touched [incantation]
+    pdf : "Embrace the old ones and surrender thyself" x3
+    md  : "Embrace the old ones and surrender thyself " x3

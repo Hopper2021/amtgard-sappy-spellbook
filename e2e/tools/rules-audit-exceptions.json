@@ -1,3 +1,28 @@
 {
-  "_about": "Differences between the app and the rulebook that are intended. Each key is a key printed by rules-audit.mjs, and each value says why the app differs. Keys that start with an underscore are ignored."
+  "_about": "Differences between the app and the rulebook that are intended. Each key is a key printed by rules-audit.mjs, and each value says why the app differs. Keys that start with an underscore are ignored.",
+
+  "ability:21:unused": "Berserk as a Barbarian ability before the Trait entry (#192) existed. SpellListDetails.tsx still maps old saved Barbarian lists from #21 to #192, so the entry stays.",
+  "ability:55:unused": "Evolution before the Trait entry (#196) existed. SpellListDetails.tsx and EditMartialList.tsx still look it up for old saved Scout lists, so the entry stays.",
+  "ability:99:unused": "Missile Block before the Trait entry (#194) existed. SpellListDetails.tsx still maps old saved Monk lists from #99 to #194, so the entry stays.",
+  "ability:164:unused": "Trickery before the Trait entry (#191) existed. SpellListDetails.tsx still maps old saved Assassin lists from #164 to #191, so the entry stays.",
+  "ability:101:unused": "Mutation is not in V8.7 or V8.08, and no table or code uses it. It is left in place rather than deleted in a rules update.",
+  "ability:170:unused": "Ward Self was removed in V8.08. legacyAppConstants.js lists it for lists saved before versions were tracked, and the V8.08 migration names it in its warning, so the entry stays with its V8.7 text.",
+
+  "ability:182:not-in-book": "The book lists Immune to Command (T) in the Anti-Paladin, Barbarian and Paladin tables and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.",
+  "ability:183:not-in-book": "The book lists Immune to Flame (T) in the Anti-Paladin table and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.",
+  "ability:184:not-in-book": "The book lists Immune to Subdual (T) in the Barbarian table and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.",
+  "ability:185:not-in-book": "The book lists Immune to Death (T) in the Paladin table and defines Immune under States, with no ability entry of its own. The app's one-line effect says what the Trait does.",
+  "pdf:182:effect": "See ability:182:not-in-book. The sentence is the app's own.",
+  "pdf:183:effect": "See ability:183:not-in-book. The sentence is the app's own.",
+  "pdf:184:effect": "See ability:184:not-in-book. The sentence is the app's own.",
+  "pdf:185:effect": "See ability:185:not-in-book. The sentence is the app's own.",
+
+  "ability:69:effect:shared": "The book disagrees with itself. The Magic and Abilities entry says \"wielded by the bearer\", the Warrior class page repeats it as \"wielded by the player\". The app follows the Magic and Abilities entry for every class.",
+  "ability:98:effect:shared": "The book disagrees with itself. The Magic and Abilities entry says \"repaired, or one point of armor in one location is repaired\", the Archer and Scout class pages print \"repaired. One point of armor in one location is repaired.\" The app follows the Magic and Abilities entry for every class.",
+  "ability:127:incantation:shared": "The book disagrees with itself. The Monk class page drops the comma after \"spear stab\". The app follows the Magic and Abilities entry for every class.",
+  "ability:203:effect:shared": "The book disagrees with itself. The Assassin class page prints \"The next Wound dealt by the bearerwith\" (capital W, missing space). The app follows the Magic and Abilities entry, which the Anti-Paladin page repeats correctly.",
+
+  "archetype:Artificer:_LOOKTHEPART_SPELL:109": "The book says \"Look the Part becomes a fourth Pinning Arrow.\" The app shows that Look The Part as Pinning Arrow 1 Arrow / Unlimited (ex).",
+  "archetype:Raider:_LOOKTHEPART_SPELL:32": "The book says \"Look the Part becomes an additional use of Brutal Strike.\" The app shows that Look The Part as a second Brutal Strike with the frequency the Barbarian table gives it, 1/Life Charge x3 (ex) (Ambulant).",
+  "archetype:Juggernaut:_SPELLS:69": "The book says \"Replace Harden with Greater Harden (Self) (ex) at the same frequency.\" Harden is 1/Life in the Warrior table, so the app shows Greater Harden (Self) 1/Life (ex)."
 }

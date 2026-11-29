@@ -182,7 +182,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
     const rageId = ALL_SPELLS.find(spell => spell.name === 'Rage')?.id || 0
     const bloodAndThunderId = ALL_SPELLS.find(spell => spell.name === 'Blood and Thunder')?.id || 0
     const protectionFromMagicId = ALL_SPELLS.find(spell => spell.id === 195)?.id || ALL_SPELLS.find(spell => spell.id === 118)?.id || 0
-    const extendImmunitiesId = ALL_SPELLS.find(spell => spell.name === 'Extend Immunities')?.id || 0
+    const protectionFromEvilId = ALL_SPELLS.find(spell => spell.name === 'Protection from Evil')?.id || 0
     const greaterResurrectId = ALL_SPELLS.find(spell => spell.name === 'Greater Resurrect')?.id || 0
     const releaseId = ALL_SPELLS.find(spell => spell.name === 'Release')?.id || 0
     const evolutionId = ALL_SPELLS.find(spell => spell.id === 196)?.id || ALL_SPELLS.find(spell => spell.id === 55)?.id || 0
@@ -208,7 +208,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
     }else if (berserkerChosen) {
       restrictedSpellIds = [bloodAndThunderId]
     } else if (guardianChosen) {
-      restrictedSpellIds = [protectionFromMagicId, extendImmunitiesId]
+      restrictedSpellIds = [protectionFromMagicId, protectionFromEvilId]
     } else if (inquisitorChosen) {
       restrictedSpellIds = [greaterResurrectId]
     } else if (hunterChosen) {
@@ -695,7 +695,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                     ) archetypes.push('Berserker')
                     // Paladin
                     if (guardianArchetype && hasGuardian &&
-                      (spell?.name === 'Protection from Magic' || spell?.name === 'Extend Immunities')
+                      (spell?.name === 'Protection from Magic' || spell?.name === 'Protection from Evil')
                     ) archetypes.push('Guardian')
                     if (inquisitorArchetype && hasInquisitor &&
                       (spell?.name === 'Greater Resurrect')
