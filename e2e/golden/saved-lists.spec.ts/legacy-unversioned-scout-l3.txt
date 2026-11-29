@@ -19,6 +19,6 @@ Release (Touch) ( Verbal )( Sorcery )
 "From thy bindings thou art released" x5
 Level 3
 Dispel Magic (20') ( Verbal )( Sorcery )
-"By my power I dispel that magic" x3
+"By my power I dispel thy magic" x3
 Shadow Step (Self) ( Verbal )( Sorcery )
 "I step into the shadows"

@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -14,7 +14,7 @@ Level 1
 "From thy bindings thou art released" x5
 1x Confidence 2/Refresh Charge x5 (Other) ( Verbal )( Sorcery )
 "My power grants thee confidence"
-1x Equipment: Weapon, Short ( Neutral )
+1x Equipment: Weapon, Short ( Trait )( Neutral )
 1x Insult 2/Life (20') ( Verbal )( Command )
 "I command thy attention" x3
 1x Shove 2/Life (20') ( Verbal )( Sorcery )

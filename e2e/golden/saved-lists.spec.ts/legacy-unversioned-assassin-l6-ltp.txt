@@ -18,7 +18,7 @@ Shadow Step Charge x3 (Self) ( Verbal )( Sorcery )
 Level 2
 Spell chosen: Poison Arrow ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 3
 Blink Charge x3 (Self) ( Verbal )( Sorcery )
 "I vanish from sight"

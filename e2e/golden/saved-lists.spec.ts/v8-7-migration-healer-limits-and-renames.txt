@@ -1,0 +1,30 @@
+This list was updated to the V8.08 rulebook. Some spells no longer fit, so they were removed and their points refunded.
+Blessing Against Harm (4th level): 1 of 3 removed. V8.08 allows at most 2.
+Blessed Aura (5th level): 1 of 3 removed. V8.08 allows at most 2.
+Got it
+Overview
+V8.08
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Healer
+Points Remaining...
+L1: 5,L2: 5,L3: 5,L4: 2,L5: 3,L6: 5,
+**** Spells ****
+Level 1
+Level 2
+Level 3
+Level 4
+2x Blessing Against Harm 2/Life (Other) ( Enchantment )( Protection )
+"I enchant thee against all harm" x3
+( White strip )
+1x Imbue 2/Refresh (Other) ( Enchantment )( Protection )
+"This item shall neither bend nor break" x3
+( White strip )
+Level 5
+2x Blessed Aura 2/Life (Other) ( Enchantment )( Protection )
+"I enchant thy person, arms, and armor" x3
+( White strip )
+Level 6

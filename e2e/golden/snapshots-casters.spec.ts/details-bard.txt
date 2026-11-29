@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -11,7 +11,7 @@ All points spent!
 Level 1
 1x Confidence 1/Refresh Charge x5 (Other) ( Verbal )( Sorcery )
 "My power grants thee confidence"
-1x Equipment: Weapon, Short ( Neutral )
+1x Equipment: Weapon, Short ( Trait )( Neutral )
 1x Insult 1/Life (20') ( Verbal )( Command )
 "I command thy attention" x3
 1x Release 1/Life (Touch) ( Verbal )( Sorcery )
@@ -23,7 +23,7 @@ Level 1
 Level 2
 1x Empower 2/Refresh (Other) ( Verbal )( Sorcery )
 "I empower thee"
-1x Equipment: Armor, 1 Point ( Neutral )
+1x Equipment: Armor, 1 Point ( Trait )( Neutral )
 1x Greater Release 1/Refresh (20') ( Verbal )( Sorcery )
 "From all thine afflictions thou art released" x2
 1x Innate 1/Refresh ( Meta-Magic )( Neutral )
@@ -39,18 +39,19 @@ Level 3
 "I command thee awed" x3
 1x Battlefield Triage 1/Refresh (Touch) ( Enchantment )( Spirit )
 "Be a bastion of healing" x3
+( Three yellow strips )
 1x Break Concentration 1/Life (20') ( Verbal )( Command )
 "I command thee suppressed"
 1x Extension 1/Life ( Meta-Magic )( Neutral )
 "Extension"
-1x Equipment: Shield, Small ( Neutral )
+1x Equipment: Shield, Small ( Trait )( Neutral )
 1x Song of Freedom Unlimited (Self) ( Enchantment )( Protection )
 "I sing of my unquenchable wanderlust"
 Level 4
 1x Amplification 1/Refresh (Touch) ( Enchantment )( Sorcery )
 "My power amplifies thy voice" x3
 ( Yellow Strip )
-1x Equipment: Weapon, Long ( Neutral )
+1x Equipment: Weapon, Long ( Trait )( Neutral )
 1x Restoration 1/Refresh (Other) ( Verbal )( Sorcery )
 "I restore thee to thy full potency"
 1x Sleight of Mind 1/Refresh (Other) ( Enchantment )( Sorcery )
@@ -74,7 +75,7 @@ Level 5
 1x Discordia 1/Refresh (Self) ( Enchantment )( Command )
 "My discordant melodies shall stymie my foes" x3
 ( Five red strips )
-1x Equipment: Shield, Medium ( Neutral )
+1x Equipment: Shield, Medium ( Trait )( Neutral )
 1x Heart of the Swarm 1/Refresh (Self) ( Enchantment )( Spirit )
 "Let all those who oppose the hive feel the wrath of the swarm" x3
 ( Yellow strip )
@@ -83,7 +84,7 @@ Level 5
 1x Song of Survival Unlimited (Self) ( Enchantment )( Protection )
 "I sing of my numerous close calls"
 Level 6
-1x Equipment: Armor, 1 Point ( Neutral )
+1x Equipment: Armor, 1 Point ( Trait )( Neutral )
 1x Silver Tongue 1/Refresh (Touch) ( Enchantment )( Sorcery )
 "My power quickens thine" x3
 ( Yellow strip )

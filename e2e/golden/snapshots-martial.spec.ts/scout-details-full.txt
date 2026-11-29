@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -10,19 +10,20 @@ Armor: 3pts
 Shields: Small
 Weapons: Dagger, Short, Long, Heavy Thrown, Bow
 Look the part:
-Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+Heal 1/Life Charge x5 (ex) (Touch) ( Verbal )( Spirit )
 "The white light of healing hath healed thee." x5
 Level 1
 Tracking 2/Life Charge x3 (ex) (Ambulant) (20') ( Verbal )( Sorcery )
 "Tracking" x3
+Evolution ( T ) ( Trait )
 Level 2
-Heal 1/Life (ex) (Touch) ( Verbal )( Spirit )
+Heal 1/Life Charge x5 (ex) (Touch) ( Verbal )( Spirit )
 "The white light of healing hath healed thee." x5
 Release 1/Life Charge x3 (ex) (Touch) ( Verbal )( Sorcery )
 "From thy bindings thou art released" x5
 Level 3
 Dispel Magic 1/Refresh Charge x5 (ex) (20') ( Verbal )( Sorcery )
-"By my power I dispel that magic" x3
+"By my power I dispel thy magic" x3
 Shadow Step 1/Life (ex) (Self) ( Verbal )( Sorcery )
 "I step into the shadows"
 Level 4
@@ -30,7 +31,10 @@ Pick one in edit mode:
 Hold Person
 Pinning Arrow
 Level 5
-Evolution ( T ) ( Trait )
+Heal 1/Life Charge x5 (ex) (Touch) ( Verbal )( Spirit )
+"The white light of healing hath healed thee." x5
+Release 1/Life Charge x3 (ex) (Touch) ( Verbal )( Sorcery )
+"From thy bindings thou art released" x5
 Level 6
 Adaptive Protection 1/Life (ex) (Self) ( Enchantment )( Protection )
 "I enchant thee with this protection" x3

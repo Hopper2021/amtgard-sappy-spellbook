@@ -70,8 +70,8 @@
         "charge": "Charge x5"
        },
        "trait": false,
-       "extraordinary": true,
-       "magical": false,
+       "extraordinary": false,
+       "magical": true,
        "ambulant": false,
        "restricted": false,
        "chosen": null
@@ -161,7 +161,7 @@
        "name": "Innate",
        "id": 86,
        "frequency": {
-        "amount": 1,
+        "amount": 2,
         "per": "Life",
         "charge": null
        },

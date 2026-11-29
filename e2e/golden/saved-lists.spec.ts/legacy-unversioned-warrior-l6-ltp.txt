@@ -31,6 +31,7 @@ Greater Harden (Self) (ex) ( Enchantment )( Protection )
 "I enchant thee with Greater Harden" x3
 ( White strip )
 Phoenix Tears (Self) (ex) (Swift) ( Enchantment )( Spirit )
-"May the tears of the phoenix wash over thee"
+"May the tears of the phoenix wash over thee" x3
 ( Two white strips )
-Imbue Armor ( T ) ( Trait )
+Harden Armor (Self) (ex) ( Enchantment )( Protection )
+"I enchant thee with harden armor" x3

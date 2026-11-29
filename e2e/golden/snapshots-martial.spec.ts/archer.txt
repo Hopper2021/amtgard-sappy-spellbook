@@ -1,7 +1,7 @@
 === Archer, level 1, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -10,7 +10,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 -
 Level 1
@@ -30,7 +30,7 @@ Level 1 Abilities
 === Archer, level 1, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -39,7 +39,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pick one in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -66,7 +66,7 @@ Level 1 Abilities
 === Archer, level 2, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -75,7 +75,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 -
 Level 1
@@ -99,7 +99,7 @@ Level 2 Abilities
 === Archer, level 2, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -108,7 +108,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pick one in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -139,7 +139,7 @@ Level 2 Abilities
 === Archer, level 3, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -148,7 +148,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 -
 Level 1
@@ -182,7 +182,7 @@ Level 3 Abilities
 === Archer, level 3, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -191,7 +191,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pick one in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -232,7 +232,7 @@ Level 3 Abilities
 === Archer, level 4, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -241,7 +241,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 -
 Level 1
@@ -258,7 +258,7 @@ Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 4
-Suppression Arrow 1/Arrow Unlimited (ex)
+Suppression Arrow 2/Arrow Unlimited (ex)
 --- edit
 Level 1 Abilities
   Reload
@@ -279,7 +279,7 @@ Level 4 Abilities
 === Archer, level 4, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -288,7 +288,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pick one in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -308,7 +308,7 @@ Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 4
-Suppression Arrow 1/Arrow Unlimited (ex)
+Suppression Arrow 2/Arrow Unlimited (ex)
 --- edit
   Look the part, pick one:
     ( ) Destruction Arrow
@@ -333,7 +333,7 @@ Level 4 Abilities
 === Archer, level 5, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -342,7 +342,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 -
 Level 1
@@ -359,7 +359,7 @@ Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 4
-Suppression Arrow 1/Arrow Unlimited (ex)
+Suppression Arrow 2/Arrow Unlimited (ex)
 Level 5
 Pick two of three in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -390,7 +390,7 @@ Level 5 Abilities
 === Archer, level 5, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -399,7 +399,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pick one in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -419,7 +419,7 @@ Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 4
-Suppression Arrow 1/Arrow Unlimited (ex)
+Suppression Arrow 2/Arrow Unlimited (ex)
 Level 5
 Pick two of three in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -454,7 +454,7 @@ Level 5 Abilities
 === Archer, level 6, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -463,7 +463,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 -
 Level 1
@@ -480,14 +480,14 @@ Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 4
-Suppression Arrow 1/Arrow Unlimited (ex)
+Suppression Arrow 2/Arrow Unlimited (ex)
 Level 5
 Pick two of three in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 6
-Phase Arrow 1/Arrow Unlimited (ex)
+Phase Arrow 2/Arrow Unlimited (ex)
 Optional, Pick one in edit mode
 Sniper
 Artificer
@@ -521,7 +521,7 @@ Level 6 Abilities
 === Archer, level 6, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -530,7 +530,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pick one in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
@@ -550,14 +550,14 @@ Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 4
-Suppression Arrow 1/Arrow Unlimited (ex)
+Suppression Arrow 2/Arrow Unlimited (ex)
 Level 5
 Pick two of three in edit mode:
 Destruction Arrow 1/Arrow Unlimited (ex)
 Pinning Arrow 1/Arrow Unlimited (ex)
 Poison Arrow 1/Arrow Unlimited (ex)
 Level 6
-Phase Arrow 1/Arrow Unlimited (ex)
+Phase Arrow 2/Arrow Unlimited (ex)
 Optional, Pick one in edit mode
 Sniper
 Artificer

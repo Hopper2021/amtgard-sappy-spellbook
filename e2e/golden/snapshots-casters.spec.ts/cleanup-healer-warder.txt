@@ -1,4 +1,4 @@
-Kept (39): Banish, Blessing Against Wounds, Equipment: Shield, Small, Equipment: Weapon, Short, Harden, Heal, Release, Adaptive Blessing, Equipment: Weapon, Hinged, Greater Release, Innate, Sever Spirit, Shove, Summon Dead, Adaptive Protection, Equipment: Shield, Medium, Extension, Greater Harden, Mend, Resurrect, Blessing Against Harm, Circle of Protection, Dispel Magic, Greater Heal, Imbue Shield, Protection from Projectiles, Swift, Teleport, Ambulant, Blessed Aura, Enlightened Soul, Greater Resurrect, Ancestral Armor, Mass Healing, Persistent, Phoenix Tears, Protection from Magic, Stun, Warder
+Kept (39): Banish, Blessing Against Wounds, Equipment: Shield, Small, Equipment: Weapon, Short, Harden, Heal, Release, Adaptive Blessing, Equipment: Weapon, Hinged, Greater Release, Innate, Sever Spirit, Shove, Summon Dead, Adaptive Protection, Equipment: Shield, Medium, Extension, Greater Harden, Mend, Resurrect, Blessing Against Harm, Circle of Protection, Dispel Magic, Greater Heal, Imbue, Protection from Projectiles, Swift, Teleport, Ambulant, Blessed Aura, Enlightened Soul, Greater Resurrect, Ancestral Armor, Mass Healing, Persistent, Phoenix Tears, Protection from Magic, Stun, Warder
 
 Level 1 (0) available: 0
   Banish x1 | cost 1
@@ -34,7 +34,7 @@ Level 4 (0) available: 0
   Circle of Protection x1 | cost 1
   Dispel Magic x1 | cost 1
   Greater Heal x1 | cost 1
-  Imbue Shield x1 | cost 1
+  Imbue x1 | cost 1
   Protection from Projectiles x1 | cost 1
   Swift x1 | cost 1
   Teleport x1 | cost 1
@@ -49,7 +49,7 @@ Level 5 (0) available: 0
 Level 6 (0) available: 0
   Ancestral Armor x1 | cost 1
   Mass Healing x1 | cost 1
-  Necromancer | cost 1
+  Necromancer | cost 2
   Persistent x1 | cost 1
   Phoenix Tears x1 | cost 1
   Priest | cost 1

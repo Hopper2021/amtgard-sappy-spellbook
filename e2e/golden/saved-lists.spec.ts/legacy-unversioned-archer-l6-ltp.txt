@@ -8,50 +8,50 @@ show range
 Class: Archer
 Armor: 2pts
 Shields: Small shield due to Artificer
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Level 1
 Reload (Self) ( Verbal )( Sorcery )
 "I nocked my arrows to my bow, I let them fly, my quiver is low. Now I pause to go reload." x3
 Pinning Arrow ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Poison Arrow ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 2
 Mend (Touch) ( Verbal )( Sorcery )
 "I make this item whole again" x5
 Level 3
 Pinning Arrow ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Poison Arrow ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 4
 Suppression Arrow ( Specialty Arrow )( Sorcery )
 "Suppression Arrow"
-( Arrow with purple head cover labeled 'Suppression' )
+( Arrow with purple head cover labeled 'Suppression'. )
 Level 5
 Pinning Arrow ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Poison Arrow ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 6
 Phase Arrow ( Specialty Arrow )( Sorcery )
 "Phase Arrow"
-( Arrow with gray cover labeled 'Phase' )
+( Arrow with gray cover labeled 'Phase'. )
 Archetype chosen: Artificer ( Archetype )( Neutral )
-Greater Mend (ex) ( Verbal )( Sorcery )
+Greater Mend (Touch) (ex) ( Verbal )( Sorcery )
 "Return this <object name> to its former glory" x5
 Pinning Arrow (ex) ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Phase Arrow (ex) ( Specialty Arrow )( Sorcery )
 "Phase Arrow"
-( Arrow with gray cover labeled 'Phase' )
+( Arrow with gray cover labeled 'Phase'. )
 Suppression Arrow (ex) ( Specialty Arrow )( Sorcery )
 "Suppression Arrow"
-( Arrow with purple head cover labeled 'Suppression' )
+( Arrow with purple head cover labeled 'Suppression'. )

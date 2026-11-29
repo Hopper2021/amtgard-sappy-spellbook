@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -13,9 +13,7 @@ Look the part:
 Insult 1/Life (m) (Ambulant) (20') ( Verbal )( Command )
 "I command thy attention" x3
 Level 1
-Harden 1/Life (ex) (Self) ( Enchantment )( Protection )
-"I enchant thee with Harden" x3
-( White strip )
+-
 Level 2
 Scavenge Unlimited (ex) (Self) ( Verbal )( Sorcery )
 "Scavenge"
@@ -25,7 +23,7 @@ Level 4
 Insult 1/Life (m) (Ambulant) (20') ( Verbal )( Command )
 "I command thy attention" x3
 Level 5
-Shake It Off 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Spirit )
+Shake It Off 1/Life Charge x3 (ex) (Self) ( Verbal )( Spirit )
 "I shall overcome"
 Level 6
 -
@@ -34,6 +32,7 @@ Greater Harden 1/Life (Self) (ex) ( Enchantment )( Protection )
 "I enchant thee with Greater Harden" x3
 ( White strip )
 Phoenix Tears 3/Refresh (Self) (ex) (Swift) ( Enchantment )( Spirit )
-"May the tears of the phoenix wash over thee"
+"May the tears of the phoenix wash over thee" x3
 ( Two white strips )
-Imbue Armor 1/ ( T ) ( Trait )
+Harden Armor 1/Life (Self) (ex) ( Enchantment )( Protection )
+"I enchant thee with harden armor" x3

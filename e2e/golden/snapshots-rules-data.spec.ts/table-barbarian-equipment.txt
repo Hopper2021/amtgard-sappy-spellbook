@@ -1,5 +1,5 @@
 {
- "lookThePart": "Rage 1/Refresh Charge x10 (ex)",
+ "lookThePart": "Rage 1/Refresh Charge x10 (ex) (Ambulant)",
  "armor": "3pts",
  "shields": "Medium",
  "weapons": "All Melee, Javelins, Rocks"

@@ -18,9 +18,9 @@ Level 1
 1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
 "The strength of earth is mine to evoke" x3
 ( Brown Magic Ball )
-1x Equipment: Weapon, Short ( Neutral )
-1x Imbue Armor 2/Life (Self) ( Enchantment )( Protection )
-"I enchant thee with Imbued Armor" x3
+1x Equipment: Weapon, Short ( Trait )( Neutral )
+1x Harden Armor 2/Life (Self) ( Enchantment )( Protection )
+"I enchant thee with harden armor" x3
 ( White strip )
 Level 2
 1x Force Bolt 2/Balls Unlimited ( Magic Ball )( Sorcery )
@@ -32,7 +32,7 @@ Level 2
 "I take the form of stone"
 Level 3
 1x Dispel Magic 1/Refresh (20') ( Verbal )( Sorcery )
-"By my power I dispel that magic" x3
+"By my power I dispel thy magic" x3
 1x Greater Mend 1/Refresh (Touch) ( Verbal )( Sorcery )
 "Return this <object name> to its former glory" x5
 1x Stoneskin 2/Refresh (Self) ( Enchantment )( Protection )
@@ -43,7 +43,7 @@ Level 4
 "I grant thee a gift of the water" x3
 ( White strip and yellow strip )
 1x Lycanthropy 2/Refresh (Self) ( Enchantment )( Death )
-"I enchant thee with Lycanthopy" x3
+"I enchant thee with Lycanthropy" x3
 ( White strip and red strip )
 Level 5
 1x Ambulant 1/Life ( Meta-Magic )( Neutral )
@@ -52,7 +52,7 @@ Level 5
 "I grant thee a gift of the air" x3
 ( White strip )
 1x Poison Glands 2/Refresh (Other) ( Enchantment )( Death )
-"Thou shalt secrete poison from thy venemous glands" x3
+"Thou shalt secrete poison from thy venomous glands" x3
 ( Red strip )
 Level 6
 1x Avatar of Nature ( Archetype )( Neutral )

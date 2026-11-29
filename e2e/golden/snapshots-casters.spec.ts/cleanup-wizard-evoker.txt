@@ -1,4 +1,4 @@
-Kept (29): Equipment: Weapon, Short, Force Barrier, Force Bolt, Mend, Entangle, Innate, Release, Suppression Bolt, Teleport, Extension, Greater Mend, Iceball, Lightning Bolt, Fireball, Swift, Vampirism, Ambulant, Contagion, Equipment: Weapon, Long, Phase Bolt, Steal Life Essence, Void Touched, Ward Self, Elemental Barrage, Evoker, Persistent, Protection from Magic, Sphere of Annihilation, Word of Mending
+Kept (29): Equipment: Weapon, Short, Force Barrier, Force Bolt, Mend, Entangle, Innate, Release, Suppression Bolt, Teleport, Extension, Greater Mend, Iceball, Lightning Bolt, Fireball, Swift, Vampirism, Ambulant, Blessing Against Harm, Contagion, Equipment: Weapon, Long, Phase Bolt, Steal Life Essence, Void Touched, Elemental Barrage, Evoker, Persistent, Protection from Magic, Sphere of Annihilation, Word of Mending
 
 Level 1 (0) available: 3
   Banish | cost 1 | restricted
@@ -41,13 +41,13 @@ Level 4 (2) available: 2
   Wounding | cost 1 | restricted
 Level 5 (0) available: 0
   Ambulant x1 | cost 1
+  Blessing Against Harm x1 | cost 1
   Contagion x1 | cost 1
   Equipment: Weapon, Long x1 | cost 4
   Phase Bolt x1 | cost 1
   Pyrotechnics | cost 1 | restricted
   Steal Life Essence x1 | cost 1
   Void Touched x1 | cost 1
-  Ward Self x1 | cost 1
 Level 6 (0) available: 0
   Battlemage | cost 2
   Elemental Barrage x1 | cost 1

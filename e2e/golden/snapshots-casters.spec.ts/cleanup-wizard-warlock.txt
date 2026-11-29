@@ -1,30 +1,30 @@
-Kept (29): Equipment: Weapon, Short, Force Bolt, Heat Weapon, Entangle, Innate, Suppression Bolt, Dragged Below, Extension, Iceball, Lightning Bolt, Ravage, Destroy Armor, Fireball, Swift, Vampirism, Wounding, Ambulant, Contagion, Equipment: Weapon, Long, Phase Bolt, Pyrotechnics, Steal Life Essence, Void Touched, Ward Self, Finger of Death, Persistent, Protection from Magic, Sphere of Annihilation, Warlock
+Kept (23): Equipment: Weapon, Short, Heat Weapon, Innate, Dragged Below, Extension, Lightning Bolt, Ravage, Destroy Armor, Fireball, Swift, Vampirism, Wounding, Ambulant, Blessing Against Harm, Contagion, Equipment: Weapon, Long, Pyrotechnics, Steal Life Essence, Void Touched, Finger of Death, Persistent, Protection from Magic, Warlock
 
-Level 1 (1) available: 3
+Level 1 (2) available: 7
   Banish | cost 1 | restricted
   Equipment: Weapon, Short x1 | cost 2
   Experienced | cost 2
   Force Barrier | cost 1 | restricted
-  Force Bolt x1 | cost 1
+  Force Bolt | cost 1 | restricted
   Heat Weapon x1 | cost 1
   Mend | cost 1 | restricted
   Shove | cost 1 | restricted
-Level 2 (2) available: 2
+Level 2 (4) available: 5
   Astral Intervention | cost 1 | restricted
   Break Concentration | cost 1 | restricted
-  Entangle x1 | cost 1
+  Entangle | cost 1 | restricted
   Innate x1 | cost 1
   Planar Grounding | cost 1 | restricted
   Release | cost 1 | restricted
-  Suppression Bolt x1 | cost 1
+  Suppression Bolt | cost 1 | restricted
   Teleport | cost 1 | restricted
-Level 3 (0) available: 0
+Level 3 (1) available: 1
   Dispel Magic | cost 1 | restricted
   Dragged Below x1 | cost 1
   Extension x1 | cost 1
   Greater Mend | cost 1 | restricted
   Hold Person | cost 1 | restricted
-  Iceball x1 | cost 1
+  Iceball | cost 1 | restricted
   Lightning Bolt x1 | cost 1
   Ravage x1 | cost 1
   Shatter Weapon | cost 1 | restricted
@@ -41,13 +41,13 @@ Level 4 (0) available: 0
   Wounding x1 | cost 1
 Level 5 (0) available: 0
   Ambulant x1 | cost 1
+  Blessing Against Harm x1 | cost 1
   Contagion x1 | cost 1
   Equipment: Weapon, Long x1 | cost 4
-  Phase Bolt x1 | cost 1
+  Phase Bolt | cost 1 | restricted
   Pyrotechnics x1 | cost 1
   Steal Life Essence x1 | cost 1
   Void Touched x1 | cost 1
-  Ward Self x1 | cost 1
 Level 6 (0) available: 0
   Battlemage | cost 2
   Elemental Barrage | cost 1 | restricted
@@ -55,6 +55,6 @@ Level 6 (0) available: 0
   Finger of Death x1 | cost 1
   Persistent x1 | cost 2
   Protection from Magic x1 | cost 1
-  Sphere of Annihilation x1 | cost 2
+  Sphere of Annihilation | cost 2 | restricted
   Warlock x1 | cost 2
   Word of Mending | cost 1 | restricted

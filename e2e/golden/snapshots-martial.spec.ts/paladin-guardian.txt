@@ -5,7 +5,7 @@ Level 1 Abilities
 Level 2 Abilities
   Greater Heal
 Level 3 Abilities
-  Extend Immunities [restricted]
+  Protection from Evil [restricted]
 Level 4 Abilities
   Greater Resurrect
 Level 5 Abilities
@@ -14,12 +14,12 @@ Level 6 Abilities
   Protection from Magic [restricted]
   Optional, Pick one:
     (x) Guardian
-  Imbue Shield
+  Imbue
   Martyr
     ( ) Inquisitor
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -49,8 +49,8 @@ Awe 1/Life (m) (20') ( Verbal )( Command )
 Level 6
 -
 Archetype chosen: Guardian ( Archetype )( Neutral )
-Imbue Shield 1/Life (Touch) (m) ( Enchantment )( Protection )
-"This Shield shall neither bend nor break" x3
+Imbue 1/Life (Touch) (m) ( Enchantment )( Protection )
+"This item shall neither bend nor break" x3
 ( White strip )
 Martyr 2/Life Charge x3 (Other) (ex) ( Verbal )( Spirit )
 "Thy burdens are mine to bear."

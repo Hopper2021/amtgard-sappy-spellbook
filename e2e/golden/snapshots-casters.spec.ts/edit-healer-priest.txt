@@ -32,7 +32,7 @@ Level 4 (5) available: 14
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -47,7 +47,7 @@ Level 5 (5) available: 9
 Level 6 (4) available: 4
   Ancestral Armor | cost 1
   Mass Healing | cost 1
-  Necromancer | cost 1
+  Necromancer | cost 2
   Persistent | cost 1
   Phoenix Tears | cost 1
   Priest x1 | cost 1

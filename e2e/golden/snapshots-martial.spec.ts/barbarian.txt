@@ -1,7 +1,7 @@
 === Barbarian, level 1, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -26,7 +26,7 @@ Level 1 Abilities
 === Barbarian, level 1, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -51,7 +51,7 @@ Level 1 Abilities
 === Barbarian, level 2, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -80,7 +80,7 @@ Level 2 Abilities
 === Barbarian, level 2, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -109,7 +109,7 @@ Level 2 Abilities
 === Barbarian, level 3, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -142,7 +142,7 @@ Level 3 Abilities
 === Barbarian, level 3, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -175,7 +175,7 @@ Level 3 Abilities
 === Barbarian, level 4, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -212,7 +212,7 @@ Level 4 Abilities
 === Barbarian, level 4, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -249,7 +249,7 @@ Level 4 Abilities
 === Barbarian, level 5, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -290,7 +290,7 @@ Level 5 Abilities
 === Barbarian, level 5, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -331,7 +331,7 @@ Level 5 Abilities
 === Barbarian, level 6, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -382,7 +382,7 @@ Level 6 Abilities
 === Barbarian, level 6, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials

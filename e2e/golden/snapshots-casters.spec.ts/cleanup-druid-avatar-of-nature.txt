@@ -1,4 +1,4 @@
-Kept (47): Barkskin, Entangle, Equipment: Weapon, Short, Heat Weapon, Imbue Armor, Mend, Corrosive Mist, Equipment: Shield, Small, Force Bolt, Gift of Earth, Heal, Innate, Poison, Release, Stoneform, Attuned, Bear Strength, Dispel Magic, Extension, Gift of Fire, Greater Mend, Icy Blast, Regeneration, Stoneskin, Equipment: Weapon, Long, Flame Blade, Gift of Water, Golem, Iceball, Lycanthropy, Swift, Teleport, Ambulant, Equipment: Weapon, Great, Essence Graft, Gift of Air, Heart of the Swarm, Ironskin, Poison Glands, Resurrect, Troll Blood, Avatar of Nature, Call Lightning, Imbue Weapon, Naturalize Magic, Snaring Vines, Word of Mending
+Kept (47): Barkskin, Entangle, Equipment: Weapon, Short, Heat Weapon, Harden Armor, Mend, Corrosive Mist, Equipment: Shield, Small, Force Bolt, Gift of Earth, Heal, Innate, Poison, Release, Stoneform, Attuned, Bear Strength, Dispel Magic, Extension, Gift of Fire, Greater Mend, Icy Blast, Regeneration, Stoneskin, Equipment: Weapon, Long, Flame Blade, Gift of Water, Golem, Iceball, Lycanthropy, Swift, Teleport, Ambulant, Equipment: Weapon, Great, Essence Graft, Gift of Air, Heart of the Swarm, Ironskin, Poison Glands, Resurrect, Troll Blood, Avatar of Nature, Call Lightning, Toxic Blades, Naturalize Magic, Snaring Vines, Word of Mending
 
 Level 1 (0) available: 0
   Barkskin x1 | cost 1
@@ -6,7 +6,7 @@ Level 1 (0) available: 0
   Equipment: Weapon, Short x1 | cost 2
   Experienced | cost 2
   Heat Weapon x1 | cost 1
-  Imbue Armor x1 | cost 1
+  Harden Armor x1 | cost 1
   Mend x1 | cost 1
 Level 2 (0) available: 0
   Corrosive Mist x1 | cost 1
@@ -48,9 +48,9 @@ Level 5 (0) available: 0
   Resurrect x1 | cost 2
   Troll Blood x1 | cost 1
 Level 6 (0) available: 0
-  Avatar of Nature x1 | cost 1
+  Avatar of Nature x1 | cost 2
   Call Lightning x1 | cost 1
-  Imbue Weapon x1 | cost 1
+  Toxic Blades x1 | cost 1
   Naturalize Magic x1 | cost 1
   Ranger | cost 2
   Snaring Vines x1 | cost 1

@@ -4,7 +4,7 @@ Level 1 (5) available: 28
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1 | restricted
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 23
   Corrosive Mist | cost 1
@@ -46,9 +46,9 @@ Level 5 (5) available: 8
   Resurrect | cost 2
   Troll Blood | cost 1
 Level 6 (3) available: 3
-  Avatar of Nature | cost 1
+  Avatar of Nature | cost 2
   Call Lightning | cost 1 | restricted
-  Imbue Weapon | cost 1
+  Toxic Blades | cost 1
   Naturalize Magic | cost 1
   Ranger | cost 2
   Snaring Vines | cost 1

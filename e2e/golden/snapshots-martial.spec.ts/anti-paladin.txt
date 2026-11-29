@@ -1,7 +1,7 @@
 === Anti-Paladin, level 1, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -24,7 +24,7 @@ Level 1 Abilities
 === Anti-Paladin, level 1, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -47,7 +47,7 @@ Level 1 Abilities
 === Anti-Paladin, level 2, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -74,7 +74,7 @@ Level 2 Abilities
 === Anti-Paladin, level 2, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -101,7 +101,7 @@ Level 2 Abilities
 === Anti-Paladin, level 3, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -132,7 +132,7 @@ Level 3 Abilities
 === Anti-Paladin, level 3, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -163,7 +163,7 @@ Level 3 Abilities
 === Anti-Paladin, level 4, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -198,7 +198,7 @@ Level 4 Abilities
 === Anti-Paladin, level 4, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -233,7 +233,7 @@ Level 4 Abilities
 === Anti-Paladin, level 5, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -272,7 +272,7 @@ Level 5 Abilities
 === Anti-Paladin, level 5, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -311,7 +311,7 @@ Level 5 Abilities
 === Anti-Paladin, level 6, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -360,7 +360,7 @@ Level 6 Abilities
 === Anti-Paladin, level 6, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials

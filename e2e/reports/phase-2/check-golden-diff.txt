@@ -1,0 +1,188 @@
+Snapshot changes against fix/phase-1-points: 175 files, 2345 changed lines, 10 not tied to a data change.
+Data changes found: 136 ability or table entries (129 names), equipment of 5 classes.
+
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-anti-paladin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-anti-paladin-l6-ltp.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-archer-l3.txt: 10 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-archer-l6-ltp.txt: 26 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-assassin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-assassin-l6-ltp.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-barbarian-l3.txt: 3 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-barbarian-l6-ltp.txt: 3 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-bard-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-bard-l6-ltp.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-druid-l3.txt: 12 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-druid-l6-ltp.txt: 12 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-healer-l3.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-healer-l6-ltp.txt: 10 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-monk-l6-ltp.txt: 3 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-paladin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-paladin-l6-ltp.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-scout-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-scout-l6-ltp.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-warrior-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-warrior-l6-ltp.txt: 5 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-wizard-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/legacy-unversioned-wizard-l6-ltp.txt: 8 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-anti-paladin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-anti-paladin-l6-ltp.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-archer-l3.txt: 12 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-archer-l6-ltp.txt: 22 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-assassin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-assassin-l6-ltp.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-barbarian-l3.txt: 5 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-barbarian-l6-ltp.txt: 5 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-bard-l3.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-bard-l6-ltp.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-druid-l3.txt: 14 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-druid-l6-ltp.txt: 14 changed lines, 2 not tied to a data change
+    - L3: 3,L4: 3,L5: 2,L6: 2,
+    + L3: 3,L4: 3,L5: 2,L6: 1,
+e2e/golden/saved-lists.spec.ts/v8-6-4-empty-wizard.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-healer-l3.txt: 8 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-healer-l6-ltp.txt: 14 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-monk-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-monk-l6-ltp.txt: 11 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-paladin-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-paladin-l6-ltp.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-scout-l3.txt: 7 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-scout-l6-ltp.txt: 13 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-untouched-monk.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-warrior-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-warrior-l6-ltp.txt: 13 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-wizard-l3.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-6-4-wizard-l6-ltp.txt: 10 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-anti-paladin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-anti-paladin-l6-ltp.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-archer-l3.txt: 12 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-archer-l6-ltp.txt: 22 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-assassin-l3.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-assassin-l6-ltp.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-barbarian-l3.txt: 5 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-barbarian-l6-ltp.txt: 5 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-bard-l3.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-bard-l6-ltp.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-druid-l3.txt: 14 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-druid-l6-ltp.txt: 14 changed lines, 2 not tied to a data change
+    - L3: 3,L4: 3,L5: 2,L6: 2,
+    + L3: 3,L4: 3,L5: 2,L6: 1,
+e2e/golden/saved-lists.spec.ts/v8-7-empty-wizard.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-healer-l3.txt: 8 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-healer-l6-ltp.txt: 14 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-monk-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-monk-l6-ltp.txt: 11 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-paladin-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-paladin-l6-ltp.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-scout-l3.txt: 7 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-scout-l6-ltp.txt: 13 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-untouched-monk.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-warrior-l3.txt: 4 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-warrior-l6-ltp.txt: 13 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-wizard-l3.txt: 6 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-wizard-l6-ltp.txt: 10 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-druid-avatar-of-nature.txt: 8 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-druid-ranger.txt: 8 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-druid-summoner.txt: 8 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-healer-necromancer.txt: 4 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-healer-priest.txt: 6 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-healer-warder.txt: 6 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-wizard-battlemage.txt: 2 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-wizard-evoker.txt: 4 changed lines
+e2e/golden/snapshots-casters.spec.ts/cleanup-wizard-warlock.txt: 22 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-bard-combat-caster.txt: 15 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-bard-dervish.txt: 15 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-bard-legend.txt: 15 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-bard.txt: 15 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-druid-avatar-of-nature.txt: 29 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-druid-ranger.txt: 33 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-druid-summoner.txt: 33 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-druid.txt: 33 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-healer-necromancer.txt: 30 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-healer-priest.txt: 30 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-healer-warder.txt: 30 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-healer.txt: 30 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-wizard-battlemage.txt: 20 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-wizard-evoker.txt: 20 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-wizard-warlock.txt: 24 changed lines
+e2e/golden/snapshots-casters.spec.ts/details-wizard.txt: 20 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-druid-avatar-of-nature.txt: 18 changed lines, 2 not tied to a data change
+    - Level 1 (5) available: 29
+    + Level 1 (5) available: 28
+e2e/golden/snapshots-casters.spec.ts/edit-druid-ranger.txt: 6 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-druid-summoner.txt: 6 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-druid.txt: 32 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-healer-necromancer.txt: 16 changed lines, 2 not tied to a data change
+    - Level 1 (5) available: 29
+    + Level 1 (5) available: 28
+e2e/golden/snapshots-casters.spec.ts/edit-healer-priest.txt: 4 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-healer-warder.txt: 4 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-healer.txt: 16 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-wizard-battlemage.txt: 2 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-wizard-evoker.txt: 2 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-wizard-warlock.txt: 14 changed lines
+e2e/golden/snapshots-casters.spec.ts/edit-wizard.txt: 8 changed lines
+e2e/golden/snapshots-martial.spec.ts/anti-paladin-corruptor.txt: 2 changed lines
+e2e/golden/snapshots-martial.spec.ts/anti-paladin-details-full.txt: 4 changed lines
+e2e/golden/snapshots-martial.spec.ts/anti-paladin-infernal.txt: 4 changed lines
+e2e/golden/snapshots-martial.spec.ts/anti-paladin.txt: 24 changed lines
+e2e/golden/snapshots-martial.spec.ts/archer-artificer.txt: 16 changed lines
+e2e/golden/snapshots-martial.spec.ts/archer-details-full.txt: 30 changed lines
+e2e/golden/snapshots-martial.spec.ts/archer-sniper.txt: 28 changed lines
+e2e/golden/snapshots-martial.spec.ts/archer.txt: 64 changed lines
+e2e/golden/snapshots-martial.spec.ts/assassin-details-full.txt: 2 changed lines
+e2e/golden/snapshots-martial.spec.ts/assassin-rogue.txt: 2 changed lines
+e2e/golden/snapshots-martial.spec.ts/assassin-spy.txt: 2 changed lines
+e2e/golden/snapshots-martial.spec.ts/assassin.txt: 24 changed lines
+e2e/golden/snapshots-martial.spec.ts/barbarian-berserker.txt: 5 changed lines
+e2e/golden/snapshots-martial.spec.ts/barbarian-details-full.txt: 3 changed lines
+e2e/golden/snapshots-martial.spec.ts/barbarian-raider.txt: 3 changed lines
+e2e/golden/snapshots-martial.spec.ts/barbarian.txt: 24 changed lines
+e2e/golden/snapshots-martial.spec.ts/monk-details-full.txt: 6 changed lines
+e2e/golden/snapshots-martial.spec.ts/monk-medium.txt: 6 changed lines
+e2e/golden/snapshots-martial.spec.ts/monk-mystic.txt: 12 changed lines
+e2e/golden/snapshots-martial.spec.ts/monk.txt: 48 changed lines
+e2e/golden/snapshots-martial.spec.ts/paladin-details-full.txt: 4 changed lines
+e2e/golden/snapshots-martial.spec.ts/paladin-guardian.txt: 10 changed lines
+e2e/golden/snapshots-martial.spec.ts/paladin-inquisitor.txt: 6 changed lines
+e2e/golden/snapshots-martial.spec.ts/paladin.txt: 56 changed lines
+e2e/golden/snapshots-martial.spec.ts/scout-apex.txt: 18 changed lines
+e2e/golden/snapshots-martial.spec.ts/scout-details-full.txt: 14 changed lines
+e2e/golden/snapshots-martial.spec.ts/scout-hunter.txt: 15 changed lines
+e2e/golden/snapshots-martial.spec.ts/scout.txt: 104 changed lines
+e2e/golden/snapshots-martial.spec.ts/warrior-details-full.txt: 6 changed lines
+e2e/golden/snapshots-martial.spec.ts/warrior-juggernaut.txt: 17 changed lines, 2 not tied to a data change
+    -   Harden
+    +   Harden [restricted]
+e2e/golden/snapshots-martial.spec.ts/warrior-marauder.txt: 6 changed lines
+e2e/golden/snapshots-martial.spec.ts/warrior.txt: 32 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/ability-index.txt: 36 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/all-spells.txt: 450 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/caster-druid.txt: 6 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/caster-healer.txt: 8 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/caster-wizard.txt: 6 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-antipaladin-equipment.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-antipaladin-list.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-archer-equipment.txt: 4 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-archer-list.txt: 4 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-artificer-spells.txt: 6 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-assassin-equipment.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-assassin-list.txt: 4 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-barbarian-equipment.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-berserker-spells.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-current-amtgard-version-name.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-current-amtgard-version.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-guardian-spells.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-juggernaut-spells.txt: 12 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-monk-list.txt: 6 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-mystic-spells.txt: 18 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-paladin-list.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-scout-equipment.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-scout-list.txt: 48 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-sniper-spells.txt: 2 changed lines
+e2e/golden/snapshots-rules-data.spec.ts/table-warrior-list.txt: 2 changed lines
+e2e/golden/saved-lists.spec.ts/v8-7-migration-druid-avatar-of-nature-full.txt (new): 26 lines, a new snapshot to read whole
+e2e/golden/saved-lists.spec.ts/v8-7-migration-healer-limits-and-renames.txt (new): 30 lines, a new snapshot to read whole
+e2e/golden/saved-lists.spec.ts/v8-7-migration-healer-necromancer-full.txt (new): 22 lines, a new snapshot to read whole
+e2e/golden/saved-lists.spec.ts/v8-7-migration-healer-necromancer-with-room.txt (new): 20 lines, a new snapshot to read whole
+e2e/golden/saved-lists.spec.ts/v8-7-migration-wizard-ward-self-and-limits.txt (new): 26 lines, a new snapshot to read whole
+e2e/golden/saved-lists.spec.ts/v8-7-migration-wizard-warlock.txt (new): 27 lines, a new snapshot to read whole

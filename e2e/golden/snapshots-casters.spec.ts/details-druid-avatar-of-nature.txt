@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -15,11 +15,11 @@ Level 1
 1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
 "The strength of earth is mine to evoke" x3
 ( Brown Magic Ball )
-1x Equipment: Weapon, Short ( Neutral )
+1x Equipment: Weapon, Short ( Trait )( Neutral )
 1x Heat Weapon 1/Life Charge x3 (20') ( Verbal )( Flame )
-"I call upon flame to heat that [type of weapon]" x3
-1x Imbue Armor 1/Life (Self) ( Enchantment )( Protection )
-"I enchant thee with Imbued Armor" x3
+"I call upon flame to heat thy weapon" x3
+1x Harden Armor 1/Life (Self) ( Enchantment )( Protection )
+"I enchant thee with harden armor" x3
 ( White strip )
 1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
 "I make this item whole again" x5
@@ -27,7 +27,7 @@ Level 2
 1x Corrosive Mist 1/Refresh (Self) ( Enchantment )( Death )
 "The mists of corrosion surround thee" x3
 ( Three red strips )
-1x Equipment: Shield, Small ( Neutral )
+1x Equipment: Shield, Small ( Trait )( Neutral )
 1x Force Bolt 2/Balls Unlimited ( Magic Ball )( Sorcery )
 "Forcebolt" x3
 ( Blue Magic Ball )
@@ -53,11 +53,12 @@ Level 3
 "I enchant thee with the strength of the bear" x3
 ( Red strip )
 1x Dispel Magic 1/Refresh (20') ( Verbal )( Sorcery )
-"By my power I dispel that magic" x3
+"By my power I dispel thy magic" x3
 1x Extension 1/Life ( Meta-Magic )( Neutral )
 "Extension"
 1x Gift of Fire 1/Refresh (Self) ( Enchantment )( Flame )
 "I grant thee a gift of the fire" x3
+( Red strip and white strip )
 1x Greater Mend 1/Refresh (Touch) ( Verbal )( Sorcery )
 "Return this <object name> to its former glory" x5
 1x Icy Blast 1/Life (20') ( Verbal )( Sorcery )
@@ -69,9 +70,9 @@ Level 3
 "May nature protect thee from all forms of attack" x3
 ( White strip )
 Level 4
-1x Equipment: Weapon, Long ( Neutral )
+1x Equipment: Weapon, Long ( Trait )( Neutral )
 1x Flame Blade 1/Refresh (Self) ( Enchantment )( Flame )
-"The element of fire shall infuse your weapons" x3
+"The element of fire shall infuse thy weapons" x3
 ( Red strip and white strip )
 1x Gift of Water 1/Refresh (Self) ( Enchantment )( Sorcery )
 "I grant thee a gift of the water" x3
@@ -83,7 +84,7 @@ Level 4
 "The strength of ice is mine to evoke" x3
 ( White Magic Ball )
 1x Lycanthropy 1/Refresh (Self) ( Enchantment )( Death )
-"I enchant thee with Lycanthopy" x3
+"I enchant thee with Lycanthropy" x3
 ( White strip and red strip )
 1x Swift 1/Life ( Meta-Magic )( Neutral )
 "Swift"
@@ -92,7 +93,7 @@ Level 4
 Level 5
 1x Ambulant 1/Life ( Meta-Magic )( Neutral )
 "Ambulant"
-1x Equipment: Weapon, Great ( Neutral )
+1x Equipment: Weapon, Great ( Trait )( Neutral )
 1x Essence Graft 1/Refresh (Other) ( Enchantment )( Sorcery )
 "I enchant thee with essence graft" x3
 ( Yellow strip )
@@ -106,7 +107,7 @@ Level 5
 "I enchant thee with Ironskin" x3
 ( White strip )
 1x Poison Glands 1/Refresh (Other) ( Enchantment )( Death )
-"Thou shalt secrete poison from thy venemous glands" x3
+"Thou shalt secrete poison from thy venomous glands" x3
 ( Red strip )
 1x Resurrect 1/Refresh (Other) ( Verbal )( Spirit )
 "Sword Cut, spear stab, mace smash, arrow jab,
@@ -123,14 +124,14 @@ Level 6
 1x Avatar of Nature ( Archetype )( Neutral )
 1x Call Lightning 1/Refresh (20') ( Verbal )( Flame )
 "I call lightning's flame to strike thee" x3
-1x Imbue Weapon 1/Refresh (Other) ( Enchantment )( Death )
+1x Toxic Blades 1/Refresh (Other) ( Enchantment )( Death )
 "I enchant thee to slay all foes" x3
 ( Red strip )
 1x Naturalize Magic 1/Refresh (Self) ( Enchantment )( Sorcery )
 "I shall restore the balance" x3
 ( Three red strips )
 1x Snaring Vines 1/Refresh (Self) ( Enchantment )( Command )
-"The hands of the earth rise to your bidding" x3
+"The hands of the earth rise to thy bidding" x3
 ( Three red strips )
 1x Word of Mending 1/Refresh (Touch) ( Verbal )( Sorcery )
 "Spedoinkle"

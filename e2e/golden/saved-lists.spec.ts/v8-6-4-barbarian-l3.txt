@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -20,3 +20,4 @@ Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
 "I am filled with rage!"
 Level 3
 Adrenaline Unlimited (ex) (Self) ( Verbal )( Spirit )
+"Adrenaline"

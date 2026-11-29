@@ -1,5 +1,5 @@
 {
- "lookThePart": "Heal 1/Life (ex)",
+ "lookThePart": "Heal 1/Life Charge x5 (ex)",
  "armor": "3pts",
  "shields": "Small",
  "weapons": "Dagger, Short, Long, Heavy Thrown, Bow"

@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -21,12 +21,12 @@ Scavenge Unlimited (ex) (Self) ( Verbal )( Sorcery )
 "Scavenge"
 Level 3
 True Grit 2/Refresh (ex) (Self) ( Verbal )( Spirit )
-"The wicked flee when I pursue"
+"The wicked flee when I pursue" immediately after dying
 Level 4
 Insult 1/Life (m) (Ambulant) (20') ( Verbal )( Command )
 "I command thy attention" x3
 Level 5
-Shake It Off 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Spirit )
+Shake It Off 1/Life Charge x3 (ex) (Self) ( Verbal )( Spirit )
 "I shall overcome"
 Level 6
 Ancestral Armor 3/Refresh Charge x10 (ex) (Swift) (Self) ( Enchantment )( Protection )

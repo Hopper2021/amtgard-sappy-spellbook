@@ -10,7 +10,7 @@ Points Remaining...
 L4: 2,L5: 3,L6: 3,
 **** Spells ****
 Level 1
-1x Equipment: Shield, Small ( Neutral )
+1x Equipment: Shield, Small ( Trait )( Neutral )
 2x Harden 2/Refresh (Other) ( Enchantment )( Protection )
 "I enchant thee with Harden" x3
 ( White strip )
@@ -19,7 +19,7 @@ Level 1
 1x Blessing Against Wounds 1/Life (Other) ( Enchantment )( Protection )
 "I enchant thee against wounds" x3
 ( White strip )
-1x Equipment: Weapon, Short ( Neutral )
+1x Equipment: Weapon, Short ( Trait )( Neutral )
 Level 2
 1x Adaptive Blessing 1/Life (Other) ( Enchantment )( Protection )
 "I enchant thee with this blessing" x3
@@ -51,11 +51,7 @@ Level 5
 "By the grace of the divine thou art resurrected" x5
 Level 6
 1x Ancestral Armor 1/Refresh (Other) ( Enchantment )( Protection )
-"May this armor protect thee from all forms of harm.
-May the flames of the fire not burn thee.
-May the bolts from the heavens not strike thee.
-May the arrows of your enemies not pierce thee.
-May this armor protect thee from all forms of harm."
+"May this armor protect thee from all forms of harm" x3
 ( White strip )
 1x Persistent 1/Life ( Meta-Magic )( Neutral )
 "Persistent"

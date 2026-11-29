@@ -2,7 +2,7 @@
  "lookThePartSpells": [
   {
    "name": "Poison",
-   "id": 111,
+   "id": 203,
    "frequency": {
     "amount": 1,
     "per": "Life",
@@ -93,7 +93,7 @@
      "pickOne": [
       {
        "name": "Poison",
-       "id": 111,
+       "id": 203,
        "frequency": {
         "amount": 1,
         "per": "Life",

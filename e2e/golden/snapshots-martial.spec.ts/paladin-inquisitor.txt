@@ -5,7 +5,7 @@ Level 1 Abilities
 Level 2 Abilities
   Greater Heal
 Level 3 Abilities
-  Extend Immunities
+  Protection from Evil
 Level 4 Abilities
   Greater Resurrect [restricted]
 Level 5 Abilities
@@ -18,7 +18,7 @@ Level 6 Abilities
   Sacred Blades
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -38,7 +38,7 @@ Level 2
 Greater Heal 1/Life Charge x3 (m) (Touch) ( Verbal )( Spirit )
 "By the grace of the divine thou art healed" x5
 Level 3
-Extend Immunities 1/Refresh Charge x5 (ex) (Other) ( Enchantment )( Protection )
+Protection from Evil 1/Refresh Charge x5 (ex) (Other) ( Enchantment )( Protection )
 "May the blessing of my god protect thee" x3
 ( White strip )
 Level 4

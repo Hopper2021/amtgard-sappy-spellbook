@@ -7,7 +7,7 @@
    "per": null,
    "charge": "Unlimited"
   },
-  "range": null,
+  "range": "Self",
   "trait": false,
   "extraordinary": true,
   "magical": false,

@@ -39,6 +39,9 @@ Archetype chosen: Mystic ( Archetype )( Neutral )
 Force Bolt (m) ( Magic Ball )( Sorcery )
 "Forcebolt" x3
 ( Blue Magic Ball )
+Phase Bolt (m) ( Magic Ball )( Sorcery )
+"The power of sorcery is mine to evoke" x3
+( Gray Magic Ball )
 Suppression Bolt (m) ( Magic Ball )( Subdual )
 "The strength of suppression is mine to evoke" x3
 ( Purple Magic Ball )

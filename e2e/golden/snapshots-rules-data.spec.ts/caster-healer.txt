@@ -28,18 +28,18 @@ Level 3
   Raise Dead (#120) | cost 1 | max - | 1/Life
   Resurrect (#127) | cost 1 | max - | 1/Refresh Charge x5
 Level 4
-  Blessing Against Harm (#25) | cost 1 | max - | 1/Refresh
+  Blessing Against Harm (#25) | cost 1 | max 2 | 1/Life
   Circle of Protection (#28) | cost 1 | max 1 | 1/Refresh Charge x10
   Dispel Magic (#43) | cost 1 | max - | 1/Refresh
   Greater Heal (#70) | cost 1 | max - | 1/Life
-  Imbue Shield (#81) | cost 1 | max 2 | 2/Refresh
+  Imbue (#81) | cost 1 | max 2 | 2/Refresh
   Protection from Projectiles (#119) | cost 1 | max - | 1/Refresh
   Swift (#159) | cost 1 | max 2 | 1/Life
   Teleport (#160) | cost 1 | max 2 | 1/Life
 Level 5
   Abeyance (#1) | cost 1 | max 2 | 1/Ball Unlimited
   Ambulant (#6) | cost 1 | max - | 1/Refresh
-  Blessed Aura (#23) | cost 1 | max - | 1/Refresh
+  Blessed Aura (#23) | cost 1 | max 2 | 1/Life
   Enlightened Soul (#47) | cost 1 | max - | 1/Refresh
   Greater Resurrect (#72) | cost 1 | max - | 1/Refresh
   Steal Life Essence (#151) | cost 1 | max 2 | 1/Life
@@ -47,7 +47,7 @@ Level 5
 Level 6
   Ancestral Armor (#7) | cost 1 | max - | 1/Refresh
   Mass Healing (#96) | cost 1 | max 1 | 1/Refresh
-  Necromancer (#104) | cost 1 | max 1 | -
+  Necromancer (#104) | cost 2 | max 1 | -
   Persistent (#105) | cost 1 | max - | 1/Life
   Phoenix Tears (#108) | cost 1 | max - | 1/Refresh
   Priest (#114) | cost 1 | max 1 | -

@@ -31,21 +31,21 @@ Level 4
   Destroy Armor (#41) | cost 1 | max - | 2/Refresh
   Dimensional Rift (#38) | cost 1 | max - | 1/Refresh
   Fireball (#60) | cost 1 | max 4 | 1/Ball Unlimited
-  Icy Blast (#83) | cost 1 | max - | 1/Refresh
-  Shatter (#133) | cost 1 | max - | 1/Refresh
+  Icy Blast (#83) | cost 1 | max 4 | 1/Refresh
+  Shatter (#133) | cost 1 | max 4 | 1/Refresh
   Suppress Aura (#156) | cost 1 | max - | 1/Refresh
   Swift (#159) | cost 1 | max 2 | 1/Life
   Vampirism (#168) | cost 1 | max - | 1/Refresh
   Wounding (#174) | cost 1 | max - | 1/Refresh Charge x3
 Level 5
   Ambulant (#6) | cost 1 | max 2 | 1/Life
+  Blessing Against Harm (#202) | cost 1 | max 2 | 1/Refresh
   Contagion (#34) | cost 1 | max - | 1/Refresh
   Equipment: Weapon, Long (#175) | cost 4 | max 1 | -
   Phase Bolt (#107) | cost 1 | max 4 | 1/Ball Unlimited
   Pyrotechnics (#115) | cost 1 | max 2 | 1/Refresh
   Steal Life Essence (#151) | cost 1 | max 2 | 1/Life
   Void Touched (#169) | cost 1 | max 2 | 1/Refresh
-  Ward Self (#170) | cost 1 | max 2 | 1/Refresh
 Level 6
   Battlemage (#18) | cost 2 | max 1 | -
   Elemental Barrage (#45) | cost 1 | max 2 | 1/Refresh

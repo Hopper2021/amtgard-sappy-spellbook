@@ -1,7 +1,7 @@
 === Warrior, level 1, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -22,7 +22,7 @@ Level 1 Abilities
 === Warrior, level 1, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -43,7 +43,7 @@ Level 1 Abilities
 === Warrior, level 2, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -68,7 +68,7 @@ Level 2 Abilities
 === Warrior, level 2, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -93,7 +93,7 @@ Level 2 Abilities
 === Warrior, level 3, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -122,7 +122,7 @@ Level 3 Abilities
 === Warrior, level 3, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -151,7 +151,7 @@ Level 3 Abilities
 === Warrior, level 4, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -184,7 +184,7 @@ Level 4 Abilities
 === Warrior, level 4, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -217,7 +217,7 @@ Level 4 Abilities
 === Warrior, level 5, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -238,7 +238,7 @@ True Grit 2/Refresh (ex)
 Level 4
 Insult 1/Life (m) (Ambulant)
 Level 5
-Shake It Off 1/Refresh Charge x3 (ex)
+Shake It Off 1/Life Charge x3 (ex)
 --- edit
 Level 1 Abilities
   Harden
@@ -254,7 +254,7 @@ Level 5 Abilities
 === Warrior, level 5, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -275,7 +275,7 @@ True Grit 2/Refresh (ex)
 Level 4
 Insult 1/Life (m) (Ambulant)
 Level 5
-Shake It Off 1/Refresh Charge x3 (ex)
+Shake It Off 1/Life Charge x3 (ex)
 --- edit
 Level 1 Abilities
   Harden
@@ -291,7 +291,7 @@ Level 5 Abilities
 === Warrior, level 6, Look The Part off
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -312,7 +312,7 @@ True Grit 2/Refresh (ex)
 Level 4
 Insult 1/Life (m) (Ambulant)
 Level 5
-Shake It Off 1/Refresh Charge x3 (ex)
+Shake It Off 1/Life Charge x3 (ex)
 Level 6
 Ancestral Armor 3/Refresh Charge x10 (ex) (Swift)
 Optional, Pick one in edit mode
@@ -338,7 +338,7 @@ Level 6 Abilities
 === Warrior, level 6, Look The Part on
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -359,7 +359,7 @@ True Grit 2/Refresh (ex)
 Level 4
 Insult 1/Life (m) (Ambulant)
 Level 5
-Shake It Off 1/Refresh Charge x3 (ex)
+Shake It Off 1/Life Charge x3 (ex)
 Level 6
 Ancestral Armor 3/Refresh Charge x10 (ex) (Swift)
 Optional, Pick one in edit mode

@@ -27,7 +27,7 @@ Level 6 Abilities
     ( ) Artificer
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -36,7 +36,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: None
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Mend 1/Life Charge x5 (ex) (Touch) ( Verbal )( Sorcery )
 "I make this item whole again" x5
@@ -46,13 +46,13 @@ Reload 1/Refresh Charge x3 (ex) (Self) ( Verbal )( Sorcery )
 Pick two of three in edit mode:
 Destruction Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Destruction Arrow"
-( Arrow with red head cover labeled 'Destruction' )
+( Arrow with red head cover labeled 'Destruction'. )
 Pinning Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Poison Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 2
 Mend 1/Life Charge x5 (ex) (Touch) ( Verbal )( Sorcery )
 "I make this item whole again" x5
@@ -60,32 +60,32 @@ Level 3
 Pick two of three in edit mode:
 Destruction Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Destruction Arrow"
-( Arrow with red head cover labeled 'Destruction' )
+( Arrow with red head cover labeled 'Destruction'. )
 Pinning Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Poison Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 4
 Suppression Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Suppression Arrow"
-( Arrow with purple head cover labeled 'Suppression' )
+( Arrow with purple head cover labeled 'Suppression'. )
 Level 5
 Pick two of three in edit mode:
 Destruction Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Destruction Arrow"
-( Arrow with red head cover labeled 'Destruction' )
+( Arrow with red head cover labeled 'Destruction'. )
 Pinning Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Poison Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 6
 Phase Arrow 1 Arrow/Life Charge x3 (ex) ( Specialty Arrow )( Sorcery )
 "Phase Arrow"
-( Arrow with gray cover labeled 'Phase' )
+( Arrow with gray cover labeled 'Phase'. )
 Archetype chosen: Sniper ( Archetype )( Neutral )
-Momentum 1/ Unlimited (Ambulant) (ex) ( Verbal )( Sorcery )
+Momentum 1/ Unlimited (Self) (Ambulant) (ex) ( Verbal )( Sorcery )
 "Momentum"

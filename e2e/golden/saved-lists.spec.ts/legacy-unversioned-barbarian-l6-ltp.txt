@@ -19,6 +19,7 @@ Rage (Self) ( Verbal )( Sorcery )
 "I am filled with rage!"
 Level 3
 Adrenaline (Self) ( Verbal )( Spirit )
+"Adrenaline"
 Level 4
 Rage (Self) ( Verbal )( Sorcery )
 "I am filled with rage!"
@@ -28,5 +29,5 @@ Brutal Strike (Unlimited) ( Verbal )( Death )
 Level 6
 -
 Archetype chosen: Berserker ( Archetype )( Neutral )
-Momentum (Ambulant) (ex) ( Verbal )( Sorcery )
+Momentum (Self) (Ambulant) (ex) ( Verbal )( Sorcery )
 "Momentum"

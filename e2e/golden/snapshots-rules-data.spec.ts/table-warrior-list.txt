@@ -123,7 +123,7 @@
        "id": 132,
        "frequency": {
         "amount": 1,
-        "per": "Refresh",
+        "per": "Life",
         "charge": "Charge x3"
        },
        "trait": false,

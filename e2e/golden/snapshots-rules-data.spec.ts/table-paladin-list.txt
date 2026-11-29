@@ -86,7 +86,7 @@
     {
      "base": [
       {
-       "name": "Extend Immunities",
+       "name": "Protection from Evil",
        "id": 57,
        "frequency": {
         "amount": 1,

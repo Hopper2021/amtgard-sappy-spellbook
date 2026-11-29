@@ -18,7 +18,7 @@ Level 6 Abilities
     ( ) Corruptor
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -48,7 +48,7 @@ Terror 1/Life (m) (20') ( Verbal )( Death )
 "Death makes thee terrified" x3
 Level 6
 Flame Blade 2/Refresh Charge x5 (ex) (Self) ( Enchantment )( Flame )
-"The element of fire shall infuse your weapons" x3
+"The element of fire shall infuse thy weapons" x3
 ( Red strip and white strip )
 Archetype chosen: Infernal ( Archetype )( Neutral )
 Fireball 2/Balls Unlimited (m) ( Magic Ball )( Flame )

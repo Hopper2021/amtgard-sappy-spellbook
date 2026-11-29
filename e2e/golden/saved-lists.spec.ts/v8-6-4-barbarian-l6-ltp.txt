@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -21,6 +21,7 @@ Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
 "I am filled with rage!"
 Level 3
 Adrenaline Unlimited (ex) (Self) ( Verbal )( Spirit )
+"Adrenaline"
 Level 4
 Rage 1/Refresh Charge x10 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
 "I am filled with rage!"
@@ -30,5 +31,5 @@ Brutal Strike 1/Life Charge x3 (ex) (Ambulant) (Unlimited) ( Verbal )( Death )
 Level 6
 -
 Archetype chosen: Berserker ( Archetype )( Neutral )
-Momentum 1/ Unlimited (Ambulant) (ex) ( Verbal )( Sorcery )
+Momentum 1/ Unlimited (Self) (Ambulant) (ex) ( Verbal )( Sorcery )
 "Momentum"

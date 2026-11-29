@@ -6,7 +6,7 @@
    "frequency": {
     "amount": 1,
     "per": "Life",
-    "charge": null
+    "charge": "Charge x5"
    },
    "trait": false,
    "extraordinary": true,
@@ -36,6 +36,21 @@
        "ambulant": true,
        "restricted": false,
        "chosen": null
+      },
+      {
+       "name": "Evolution",
+       "id": 196,
+       "frequency": {
+        "amount": null,
+        "per": null,
+        "charge": null
+       },
+       "trait": true,
+       "extraordinary": false,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
       }
      ]
     }
@@ -52,7 +67,7 @@
        "frequency": {
         "amount": 1,
         "per": "Life",
-        "charge": null
+        "charge": "Charge x5"
        },
        "trait": false,
        "extraordinary": true,
@@ -164,15 +179,30 @@
     {
      "base": [
       {
-       "name": "Evolution",
-       "id": 196,
+       "name": "Heal",
+       "id": 75,
        "frequency": {
-        "amount": null,
-        "per": null,
-        "charge": null
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x5"
        },
-       "trait": true,
-       "extraordinary": false,
+       "trait": false,
+       "extraordinary": true,
+       "magical": false,
+       "ambulant": false,
+       "restricted": false,
+       "chosen": null
+      },
+      {
+       "name": "Release",
+       "id": 124,
+       "frequency": {
+        "amount": 1,
+        "per": "Life",
+        "charge": "Charge x3"
+       },
+       "trait": false,
+       "extraordinary": true,
        "magical": false,
        "ambulant": false,
        "restricted": false,

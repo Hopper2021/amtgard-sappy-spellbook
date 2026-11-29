@@ -246,13 +246,13 @@ Level 4 (5) available: 10
   Wounding | cost 1
 Level 5 (5) available: 5
   Ambulant | cost 1
+  Blessing Against Harm | cost 1
   Contagion | cost 1
   Equipment: Weapon, Long | cost 4
   Phase Bolt | cost 1
   Pyrotechnics | cost 1
   Steal Life Essence | cost 1
   Void Touched | cost 1
-  Ward Self | cost 1
 
 === Wizard, level 5, Look The Part on
 Level 1 (5) available: 26
@@ -296,13 +296,13 @@ Level 4 (5) available: 11
   Wounding | cost 1
 Level 5 (6) available: 6
   Ambulant | cost 1
+  Blessing Against Harm | cost 1
   Contagion | cost 1
   Equipment: Weapon, Long | cost 4
   Phase Bolt | cost 1
   Pyrotechnics | cost 1
   Steal Life Essence | cost 1
   Void Touched | cost 1
-  Ward Self | cost 1
 
 === Wizard, level 6, Look The Part off
 Level 1 (5) available: 30
@@ -346,13 +346,13 @@ Level 4 (5) available: 15
   Wounding | cost 1
 Level 5 (5) available: 10
   Ambulant | cost 1
+  Blessing Against Harm | cost 1
   Contagion | cost 1
   Equipment: Weapon, Long | cost 4
   Phase Bolt | cost 1
   Pyrotechnics | cost 1
   Steal Life Essence | cost 1
   Void Touched | cost 1
-  Ward Self | cost 1
 Level 6 (5) available: 5
   Battlemage | cost 2
   Elemental Barrage | cost 1
@@ -406,13 +406,13 @@ Level 4 (5) available: 16
   Wounding | cost 1
 Level 5 (5) available: 11
   Ambulant | cost 1
+  Blessing Against Harm | cost 1
   Contagion | cost 1
   Equipment: Weapon, Long | cost 4
   Phase Bolt | cost 1
   Pyrotechnics | cost 1
   Steal Life Essence | cost 1
   Void Touched | cost 1
-  Ward Self | cost 1
 Level 6 (6) available: 6
   Battlemage | cost 2
   Elemental Barrage | cost 1

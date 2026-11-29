@@ -19,3 +19,4 @@ Rage (Self) ( Verbal )( Sorcery )
 "I am filled with rage!"
 Level 3
 Adrenaline (Self) ( Verbal )( Spirit )
+"Adrenaline"

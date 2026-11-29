@@ -1,0 +1,27 @@
+This list was updated to the V8.08 rulebook. Some spells no longer fit, so they were removed and their points refunded.
+Force Bolt (1st level): Warlock no longer allows Magic Balls outside the Death and Flame Schools.
+Got it
+Overview
+V8.08
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Wizard
+Points Remaining...
+L1: 5,L2: 5,L3: 4,L4: 4,L5: 5,L6: 3,
+**** Spells ****
+Level 1
+Level 2
+Level 3
+1x Lightning Bolt 2/Ball Unlimited ( Magic Ball )( Flame )
+"The flame of storms is mine to evoke" x3
+( Yellow Magic Ball )
+Level 4
+1x Fireball 2/Ball Unlimited ( Magic Ball )( Flame )
+"The flame of fire is mine to evoke" x3
+( Red Magic Ball )
+Level 5
+Level 6
+1x Warlock ( Archetype )( Neutral )

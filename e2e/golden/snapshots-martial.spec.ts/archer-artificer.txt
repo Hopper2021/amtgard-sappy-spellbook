@@ -30,7 +30,7 @@ Level 6 Abilities
   Suppression Arrow
 --- details
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -39,7 +39,7 @@ Edit
 Class: Archer
 Armor: 2pts
 Shields: Small shield due to Artificer
-Weapons: Daggers, Short, Bow
+Weapons: Dagger, Short, Bow
 Look the part:
 Pinning Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
@@ -57,14 +57,14 @@ Level 5
 -
 Level 6
 Archetype chosen: Artificer ( Archetype )( Neutral )
-Greater Mend 2/Refresh Charge x10 (ex) ( Verbal )( Sorcery )
+Greater Mend 2/Refresh Charge x10 (Touch) (ex) ( Verbal )( Sorcery )
 "Return this <object name> to its former glory" x5
 Pinning Arrow 3/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
-Phase Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+( Arrow with yellow head cover labeled 'Pinning'. )
+Phase Arrow 2/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
 "Phase Arrow"
-( Arrow with gray cover labeled 'Phase' )
-Suppression Arrow 1/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
+( Arrow with gray cover labeled 'Phase'. )
+Suppression Arrow 2/Arrow Unlimited (ex) ( Specialty Arrow )( Sorcery )
 "Suppression Arrow"
-( Arrow with purple head cover labeled 'Suppression' )
+( Arrow with purple head cover labeled 'Suppression'. )

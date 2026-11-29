@@ -13,7 +13,7 @@ Level 1
 Immune to Command ( Trait )
 Immune to Flame ( Trait )
 Level 2
-Poison (Self) ( Enchantment )( Death )
+Poison (Other) ( Enchantment )( Death )
 "I coat these weapons with a deadly poison" x2
 ( Red strip )
 Level 3

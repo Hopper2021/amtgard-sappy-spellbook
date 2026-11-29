@@ -18,13 +18,13 @@ Heal (Touch) ( Verbal )( Spirit )
 -
 Level 3
 Dispel Magic (20') ( Verbal )( Sorcery )
-"By my power I dispel that magic" x3
+"By my power I dispel thy magic" x3
 Shadow Step (Self) ( Verbal )( Sorcery )
 "I step into the shadows"
 Level 4
 Spell chosen: Pinning Arrow ( Specialty Arrow )( Sorcery )
 "Pinning Arrow"
-( Arrow with yellow head cover labeled 'Pinning' )
+( Arrow with yellow head cover labeled 'Pinning'. )
 Level 5
 -
 Level 6

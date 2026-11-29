@@ -13,7 +13,7 @@
 13 | Banish | Verbal | Spirit | 20'
 14 | Barkskin | Enchantment | Protection | Other
 15 | Battlefield Triage | Enchantment | Spirit | Touch
-17 | Attuned | Enchantment | Sorcery | -
+17 | Attuned | Enchantment | Sorcery | Other
 18 | Battlemage | Archetype | Neutral | -
 19 | Avatar of Nature | Archetype | Neutral | -
 20 | Awe | Verbal | Command | 20'
@@ -45,15 +45,15 @@
 46 | Empower | Verbal | Sorcery | Other
 47 | Enlightened Soul | Enchantment | Protection | Other
 48 | Entangle | Magic Ball | Subdual | -
-49 | Equipment: Armor, 1 Point | Neutral | - | -
-50 | Equipment: Shield, Medium | Neutral | - | -
-51 | Equipment: Shield, Small | Neutral | - | -
-52 | Equipment: Weapon, Short | Neutral | - | -
+49 | Equipment: Armor, 1 Point | Trait | Neutral | -
+50 | Equipment: Shield, Medium | Trait | Neutral | -
+51 | Equipment: Shield, Small | Trait | Neutral | -
+52 | Equipment: Weapon, Short | Trait | Neutral | -
 53 | Essence Graft | Enchantment | Sorcery | Other
 54 | Evoker | Archetype | Neutral | -
 55 | Evolution | Enchantment | Sorcery | Self
-56 | Experienced | Neutral | Neutral | -
-57 | Extend Immunities | Enchantment | Protection | Other
+56 | Experienced | Trait | Neutral | -
+57 | Protection from Evil | Enchantment | Protection | Other
 58 | Extension | Meta-Magic | Neutral | -
 59 | Finger of Death | Verbal | Death | 20'
 60 | Fireball | Magic Ball | Flame | -
@@ -77,10 +77,10 @@
 78 | Heat Weapon | Verbal | Flame | 20'
 79 | Hold Person | Verbal | Command | 20'
 80 | Hunter | Archetype | Neutral | -
-81 | Imbue Shield | Enchantment | Protection | Other
+81 | Imbue | Enchantment | Protection | Other
 82 | Iceball | Magic Ball | Subdual | -
 83 | Icy Blast | Verbal | Sorcery | 20'
-84 | Imbue Armor | Enchantment | Protection | Other
+84 | Harden Armor | Enchantment | Protection | Other
 85 | Infernal | Archetype | Neutral | -
 86 | Innate | Meta-Magic | Neutral | -
 87 | Inquisitor | Archetype | Neutral | -
@@ -107,7 +107,7 @@
 108 | Phoenix Tears | Enchantment | Spirit | Other
 109 | Pinning Arrow | Specialty Arrow | Sorcery | -
 110 | Planar Grounding | Verbal | Sorcery | 20'
-111 | Poison | Enchantment | Death | Self
+111 | Poison | Enchantment | Death | Other
 112 | Poison Arrow | Specialty Arrow | Death | -
 113 | Poison Glands | Enchantment | Death | Other
 114 | Priest | Archetype | Neutral | -
@@ -116,7 +116,7 @@
 117 | Raider | Archetype | Neutral | -
 118 | Protection from Magic | Enchantment | Protection | Other
 119 | Protection from Projectiles | Enchantment | Protection | Other
-120 | Raise Dead | Verbal | Death | Touch
+120 | Raise Dead | Verbal | Death | Other
 121 | Ranger | Archetype | Neutral | -
 122 | Ravage | Verbal | Death | 20'
 123 | Regeneration | Enchantment | Spirit | Other
@@ -171,18 +171,18 @@
 172 | Warlock | Archetype | Neutral | -
 173 | Word of Mending | Verbal | Sorcery | Touch
 174 | Wounding | Verbal | Death | 20'
-175 | Equipment: Weapon, Long | Neutral | - | -
-176 | Equipment: Weapon, Hinged | Neutral | - | -
-177 | Equipment: Weapon, Great | Neutral | - | -
+175 | Equipment: Weapon, Long | Trait | Neutral | -
+176 | Equipment: Weapon, Hinged | Trait | Neutral | -
+177 | Equipment: Weapon, Great | Trait | Neutral | -
 178 | Marauder | Archetype | Neutral | -
 179 | Bear Strength | Enchantment | Sorcery | Other
-180 | Imbue Weapon | Enchantment | Death | Other
+180 | Toxic Blades | Enchantment | Death | Other
 181 | Rogue | Archetype | Neutral | -
 182 | Immune to Command | Trait | - | -
 183 | Immune to Flame | Trait | - | -
 184 | Immune to Subdual | Trait | - | -
 185 | Immune to Death | Trait | - | -
-186 | Equipment: Armor, 1 Point | Neutral | - | -
+186 | Equipment: Armor, 1 Point | Trait | Neutral | -
 187 | Sacred Blades | Enchantment | Sorcery | Self
 188 | Ancestral Armor | Enchantment | Protection | Self
 189 | Flame Blade | Enchantment | Flame | Self
@@ -195,6 +195,8 @@
 196 | Evolution | Trait | - | -
 197 | Adaptive Protection | Enchantment | Protection | Self
 198 | Harden | Enchantment | Protection | Self
-199 | Imbue Armor | Trait | - | -
+199 | Harden Armor | Enchantment | Protection | -
 200 | Phoenix Tears | Enchantment | Spirit | Self
 201 | Poison Arrow | Specialty Arrow | Death | -
+202 | Blessing Against Harm | Enchantment | Protection | Self
+203 | Poison | Enchantment | Death | Self

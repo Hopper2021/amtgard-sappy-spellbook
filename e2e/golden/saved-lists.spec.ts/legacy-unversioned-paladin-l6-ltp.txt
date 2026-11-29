@@ -16,7 +16,7 @@ Level 2
 Greater Heal (Touch) ( Verbal )( Spirit )
 "By the grace of the divine thou art healed" x5
 Level 3
-Extend Immunities (Other) ( Enchantment )( Protection )
+Protection from Evil (Other) ( Enchantment )( Protection )
 "May the blessing of my god protect thee" x3
 ( White strip )
 Level 4

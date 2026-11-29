@@ -1,4 +1,4 @@
-Level 1 (5) available: 29
+Level 1 (5) available: 28
   Banish | cost 1
   Blessing Against Wounds | cost 1 | restricted
   Equipment: Shield, Small | cost 2
@@ -7,7 +7,7 @@ Level 1 (5) available: 29
   Harden | cost 1 | restricted
   Heal | cost 1
   Release | cost 1
-Level 2 (5) available: 24
+Level 2 (5) available: 23
   Adaptive Blessing | cost 1 | restricted
   Entangle | cost 1
   Equipment: Weapon, Hinged | cost 3
@@ -17,7 +17,7 @@ Level 2 (5) available: 24
   Sever Spirit | cost 1
   Shove | cost 1
   Summon Dead | cost 1
-Level 3 (5) available: 19
+Level 3 (5) available: 18
   Adaptive Protection | cost 1 | restricted
   Astral Intervention | cost 1
   Equipment: Shield, Medium | cost 2
@@ -27,16 +27,16 @@ Level 3 (5) available: 19
   Mend | cost 1
   Raise Dead | cost 1
   Resurrect | cost 1
-Level 4 (5) available: 14
+Level 4 (5) available: 13
   Blessing Against Harm | cost 1 | restricted
   Circle of Protection | cost 1 | restricted
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1 | restricted
+  Imbue | cost 1 | restricted
   Protection from Projectiles | cost 1 | restricted
   Swift | cost 1
   Teleport | cost 1
-Level 5 (5) available: 9
+Level 5 (5) available: 8
   Abeyance | cost 1
   Ambulant | cost 1
   Blessed Aura | cost 1 | restricted
@@ -44,10 +44,10 @@ Level 5 (5) available: 9
   Greater Resurrect | cost 1
   Steal Life Essence | cost 1
   Undead Minion | cost 2
-Level 6 (4) available: 4
+Level 6 (3) available: 3
   Ancestral Armor | cost 1 | restricted
   Mass Healing | cost 1
-  Necromancer x1 | cost 1
+  Necromancer x1 | cost 2
   Persistent | cost 1
   Phoenix Tears | cost 1
   Priest | cost 1

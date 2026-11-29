@@ -159,7 +159,7 @@ Level 4 (5) available: 5
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -199,7 +199,7 @@ Level 4 (6) available: 6
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -239,7 +239,7 @@ Level 4 (5) available: 10
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -287,7 +287,7 @@ Level 4 (5) available: 11
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -335,7 +335,7 @@ Level 4 (5) available: 15
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -350,7 +350,7 @@ Level 5 (5) available: 10
 Level 6 (5) available: 5
   Ancestral Armor | cost 1
   Mass Healing | cost 1
-  Necromancer | cost 1
+  Necromancer | cost 2
   Persistent | cost 1
   Phoenix Tears | cost 1
   Priest | cost 1
@@ -393,7 +393,7 @@ Level 4 (5) available: 16
   Circle of Protection | cost 1
   Dispel Magic | cost 1
   Greater Heal | cost 1
-  Imbue Shield | cost 1
+  Imbue | cost 1
   Protection from Projectiles | cost 1
   Swift | cost 1
   Teleport | cost 1
@@ -408,7 +408,7 @@ Level 5 (5) available: 11
 Level 6 (6) available: 6
   Ancestral Armor | cost 1
   Mass Healing | cost 1
-  Necromancer | cost 1
+  Necromancer | cost 2
   Persistent | cost 1
   Phoenix Tears | cost 1
   Priest | cost 1

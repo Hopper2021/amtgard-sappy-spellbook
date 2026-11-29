@@ -1,12 +1,12 @@
-Level 1 (5) available: 29
+Level 1 (5) available: 28
   Barkskin | cost 1
   Entangle | cost 1
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
-Level 2 (5) available: 24
+Level 2 (5) available: 23
   Corrosive Mist | cost 1
   Equipment: Shield, Small | cost 4
   Force Bolt | cost 1
@@ -16,7 +16,7 @@ Level 2 (5) available: 24
   Poison | cost 1
   Release | cost 1
   Stoneform | cost 1
-Level 3 (5) available: 19
+Level 3 (5) available: 18
   Attuned | cost 1
   Bear Strength | cost 1
   Dispel Magic | cost 1
@@ -26,7 +26,7 @@ Level 3 (5) available: 19
   Icy Blast | cost 1
   Regeneration | cost 1
   Stoneskin | cost 1
-Level 4 (5) available: 14
+Level 4 (5) available: 13
   Equipment: Weapon, Long | cost 4
   Flame Blade | cost 2
   Gift of Water | cost 1
@@ -35,7 +35,7 @@ Level 4 (5) available: 14
   Lycanthropy | cost 1
   Swift | cost 1
   Teleport | cost 1
-Level 5 (5) available: 9
+Level 5 (5) available: 8
   Ambulant | cost 1
   Equipment: Weapon, Great | cost 5
   Essence Graft | cost 1
@@ -45,10 +45,10 @@ Level 5 (5) available: 9
   Poison Glands | cost 1
   Resurrect | cost 2
   Troll Blood | cost 1
-Level 6 (4) available: 4
-  Avatar of Nature x1 | cost 1
+Level 6 (3) available: 3
+  Avatar of Nature x1 | cost 2
   Call Lightning | cost 1
-  Imbue Weapon | cost 1
+  Toxic Blades | cost 1
   Naturalize Magic | cost 1
   Ranger | cost 2
   Snaring Vines | cost 1

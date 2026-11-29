@@ -1,6 +1,6 @@
 [
  {
-  "name": "Imbue Shield",
+  "name": "Imbue",
   "id": 81,
   "frequency": {
    "amount": 1,

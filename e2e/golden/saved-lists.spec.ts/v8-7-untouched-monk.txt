@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -16,7 +16,7 @@ Level 1
 Enlightened Soul ( T ) ( Trait )
 Missile Block ( T ) ( Trait )
 Level 2
-Banish 1/Life Charge x5 (ex) (20') ( Verbal )( Spirit )
+Banish 1/Life Charge x5 (m) (20') ( Verbal )( Spirit )
 "The spirits banish thee from this place" x3
 Level 3
 Sanctuary 1/Life Charge x5 (ex) (Ambulant) (Self) ( Verbal )( Protection )
@@ -34,7 +34,7 @@ Let the white light of healing close thy wounds.
 Let the white light of healing restore thy vigor.
 The white light of healing hath resurrected thee."
 Level 6
-Innate 1/Life (ex) ( Meta-Magic )( Neutral )
+Innate 2/Life (ex) ( Meta-Magic )( Neutral )
 "Innate"
 Optional, Pick one in edit mode
 Medium

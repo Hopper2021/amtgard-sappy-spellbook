@@ -14,13 +14,13 @@ Level 1
 "My power shoves thee" x3
 1x Confidence 1/Refresh Charge x5 (Other) ( Verbal )( Sorcery )
 "My power grants thee confidence"
-1x Equipment: Weapon, Short ( Neutral )
+1x Equipment: Weapon, Short ( Trait )( Neutral )
 1x Insult 1/Life (20') ( Verbal )( Command )
 "I command thy attention" x3
 1x Release 1/Life (Touch) ( Verbal )( Sorcery )
 "From thy bindings thou art released" x5
 Level 2
-1x Equipment: Armor, 1 Point ( Neutral )
+1x Equipment: Armor, 1 Point ( Trait )( Neutral )
 1x Mend 1/Life (Touch) ( Verbal )( Sorcery )
 "I make this item whole again" x5
 Level 3

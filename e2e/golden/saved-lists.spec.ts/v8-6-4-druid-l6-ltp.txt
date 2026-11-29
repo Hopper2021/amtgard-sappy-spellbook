@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -7,7 +7,7 @@ show range
 Edit
 Class: Druid
 Points Remaining...
-L3: 3,L4: 3,L5: 2,L6: 2,
+L3: 3,L4: 3,L5: 2,L6: 1,
 **** Spells ****
 Level 1
 2x Barkskin 4/Refresh Charge x10 (Self) ( Enchantment )( Protection )
@@ -18,9 +18,9 @@ Level 1
 1x Entangle 2/Balls Unlimited ( Magic Ball )( Subdual )
 "The strength of earth is mine to evoke" x3
 ( Brown Magic Ball )
-1x Equipment: Weapon, Short ( Neutral )
-1x Imbue Armor 2/Life (Self) ( Enchantment )( Protection )
-"I enchant thee with Imbued Armor" x3
+1x Equipment: Weapon, Short ( Trait )( Neutral )
+1x Harden Armor 2/Life (Self) ( Enchantment )( Protection )
+"I enchant thee with harden armor" x3
 ( White strip )
 Level 2
 1x Force Bolt 2/Balls Unlimited ( Magic Ball )( Sorcery )
@@ -41,7 +41,7 @@ Level 4
 "I grant thee a gift of the water" x3
 ( White strip and yellow strip )
 1x Lycanthropy 2/Refresh (Self) ( Enchantment )( Death )
-"I enchant thee with Lycanthopy" x3
+"I enchant thee with Lycanthropy" x3
 ( White strip and red strip )
 Level 5
 1x Ambulant 1/Life ( Meta-Magic )( Neutral )
@@ -50,7 +50,7 @@ Level 5
 "I grant thee a gift of the air" x3
 ( White strip )
 1x Poison Glands 2/Refresh (Other) ( Enchantment )( Death )
-"Thou shalt secrete poison from thy venemous glands" x3
+"Thou shalt secrete poison from thy venomous glands" x3
 ( Red strip )
 Level 6
 1x Avatar of Nature ( Archetype )( Neutral )

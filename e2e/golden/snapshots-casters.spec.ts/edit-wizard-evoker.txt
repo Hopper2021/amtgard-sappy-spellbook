@@ -39,13 +39,13 @@ Level 4 (5) available: 13
   Wounding | cost 1 | restricted
 Level 5 (5) available: 8
   Ambulant | cost 1
+  Blessing Against Harm | cost 1
   Contagion | cost 1
   Equipment: Weapon, Long | cost 4
   Phase Bolt | cost 1
   Pyrotechnics | cost 1 | restricted
   Steal Life Essence | cost 1
   Void Touched | cost 1
-  Ward Self | cost 1
 Level 6 (3) available: 3
   Battlemage | cost 2
   Elemental Barrage | cost 1

@@ -33,16 +33,16 @@
   "chosen": false
  },
  {
-  "name": "Imbue Armor",
+  "name": "Harden Armor",
   "id": 199,
   "frequency": {
-   "amount": null,
-   "per": null,
+   "amount": 1,
+   "per": "Life",
    "charge": null
   },
-  "range": null,
-  "trait": true,
-  "extraordinary": false,
+  "range": "Self",
+  "trait": false,
+  "extraordinary": true,
   "magical": false,
   "ambulant": false,
   "restricted": false,

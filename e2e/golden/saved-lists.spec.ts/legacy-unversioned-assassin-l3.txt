@@ -16,7 +16,7 @@ Assassinate (50') ( Verbal )( Death )
 Shadow Step (Self) ( Verbal )( Sorcery )
 "I step into the shadows"
 Level 2
-Spell chosen: Poison (Self) ( Enchantment )( Death )
+Spell chosen: Poison (Other) ( Enchantment )( Death )
 "I coat these weapons with a deadly poison" x2
 ( Red strip )
 Level 3

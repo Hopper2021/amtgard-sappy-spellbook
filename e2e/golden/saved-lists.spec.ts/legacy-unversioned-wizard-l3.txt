@@ -11,10 +11,10 @@ L3: 2,
 **** Spells ****
 Level 1
 2x Heat Weapon 2/Life (20') ( Verbal )( Flame )
-"I call upon flame to heat that [type of weapon]" x3
+"I call upon flame to heat thy weapon" x3
 1x Banish 1/Life (20') ( Verbal )( Spirit )
 "The spirits banish thee from this place" x3
-1x Equipment: Weapon, Short ( Neutral )
+1x Equipment: Weapon, Short ( Trait )( Neutral )
 1x Force Barrier 1/Life (Self) ( Verbal )( Sorcery )
 "I shall not be harmed"
 1x Force Bolt 3/Balls Unlimited ( Magic Ball )( Sorcery )

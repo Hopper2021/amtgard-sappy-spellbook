@@ -5,7 +5,7 @@ Level 1 (5) available: 5
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 
 === Druid, level 1, Look The Part on
@@ -15,7 +15,7 @@ Level 1 (6) available: 6
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 
 === Druid, level 2, Look The Part off
@@ -25,7 +25,7 @@ Level 1 (5) available: 10
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 5
   Corrosive Mist | cost 1
@@ -45,7 +45,7 @@ Level 1 (5) available: 11
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (6) available: 6
   Corrosive Mist | cost 1
@@ -65,7 +65,7 @@ Level 1 (5) available: 15
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 10
   Corrosive Mist | cost 1
@@ -95,7 +95,7 @@ Level 1 (5) available: 16
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 11
   Corrosive Mist | cost 1
@@ -125,7 +125,7 @@ Level 1 (5) available: 20
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 15
   Corrosive Mist | cost 1
@@ -164,7 +164,7 @@ Level 1 (5) available: 21
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 16
   Corrosive Mist | cost 1
@@ -203,7 +203,7 @@ Level 1 (5) available: 25
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 20
   Corrosive Mist | cost 1
@@ -252,7 +252,7 @@ Level 1 (5) available: 26
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 21
   Corrosive Mist | cost 1
@@ -301,7 +301,7 @@ Level 1 (5) available: 30
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 25
   Corrosive Mist | cost 1
@@ -343,9 +343,9 @@ Level 5 (5) available: 10
   Resurrect | cost 2
   Troll Blood | cost 1
 Level 6 (5) available: 5
-  Avatar of Nature | cost 1
+  Avatar of Nature | cost 2
   Call Lightning | cost 1
-  Imbue Weapon | cost 1
+  Toxic Blades | cost 1
   Naturalize Magic | cost 1
   Ranger | cost 2
   Snaring Vines | cost 1
@@ -359,7 +359,7 @@ Level 1 (5) available: 31
   Equipment: Weapon, Short | cost 2
   Experienced | cost 2
   Heat Weapon | cost 1
-  Imbue Armor | cost 1
+  Harden Armor | cost 1
   Mend | cost 1
 Level 2 (5) available: 26
   Corrosive Mist | cost 1
@@ -401,9 +401,9 @@ Level 5 (5) available: 11
   Resurrect | cost 2
   Troll Blood | cost 1
 Level 6 (6) available: 6
-  Avatar of Nature | cost 1
+  Avatar of Nature | cost 2
   Call Lightning | cost 1
-  Imbue Weapon | cost 1
+  Toxic Blades | cost 1
   Naturalize Magic | cost 1
   Ranger | cost 2
   Snaring Vines | cost 1

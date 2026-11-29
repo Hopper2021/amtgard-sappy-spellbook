@@ -18,4 +18,4 @@ Scavenge (Self) ( Verbal )( Sorcery )
 "Scavenge"
 Level 3
 True Grit (Self) ( Verbal )( Spirit )
-"The wicked flee when I pursue"
+"The wicked flee when I pursue" immediately after dying

@@ -1,0 +1,26 @@
+This list was updated to the V8.08 rulebook. Some spells no longer fit, so they were removed and their points refunded.
+Icy Blast (4th level): 2 of 6 removed. V8.08 allows at most 4.
+Shatter (4th level): 1 of 5 removed. V8.08 allows at most 4.
+Ward Self (5th level): V8.08 removed it from the Wizard list.
+Got it
+Overview
+V8.08
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Wizard
+Points Remaining...
+L1: 5,L2: 5,L3: 5,L5: 2,L6: 5,
+**** Spells ****
+Level 1
+Level 2
+Level 3
+Level 4
+4x Icy Blast 4/Refresh (20') ( Verbal )( Sorcery )
+"My power makes thee frozen" x3
+4x Shatter 4/Refresh (20') ( Verbal )( Sorcery )
+"My power shatters thy body" x3
+Level 5
+Level 6

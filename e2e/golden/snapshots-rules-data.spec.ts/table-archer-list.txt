@@ -205,7 +205,7 @@
        "name": "Suppression Arrow",
        "id": 157,
        "frequency": {
-        "amount": 1,
+        "amount": 2,
         "per": "Arrow",
         "charge": "Unlimited"
        },
@@ -283,7 +283,7 @@
        "name": "Phase Arrow",
        "id": 106,
        "frequency": {
-        "amount": 1,
+        "amount": 2,
         "per": "Arrow",
         "charge": "Unlimited"
        },

@@ -4,7 +4,7 @@ Level 1
   Equipment: Weapon, Short (#52) | cost 2 | max 2 | -
   Experienced (#56) | cost 2 | max 2 | -
   Heat Weapon (#78) | cost 1 | max - | 1/Life Charge x3
-  Imbue Armor (#84) | cost 1 | max - | 1/Life
+  Harden Armor (#84) | cost 1 | max - | 1/Life
   Mend (#98) | cost 1 | max - | 1/Life
 Level 2
   Corrosive Mist (#35) | cost 1 | max 1 | 1/Refresh
@@ -46,9 +46,9 @@ Level 5
   Resurrect (#127) | cost 2 | max - | 1/Refresh
   Troll Blood (#165) | cost 1 | max 2 | 1/Refresh
 Level 6
-  Avatar of Nature (#19) | cost 1 | max 1 | -
+  Avatar of Nature (#19) | cost 2 | max 1 | -
   Call Lightning (#24) | cost 1 | max - | 1/Refresh
-  Imbue Weapon (#180) | cost 1 | max - | 1/Refresh
+  Toxic Blades (#180) | cost 1 | max - | 1/Refresh
   Naturalize Magic (#103) | cost 1 | max 2 | 1/Refresh
   Ranger (#121) | cost 2 | max 1 | -
   Snaring Vines (#137) | cost 1 | max 1 | 1/Refresh

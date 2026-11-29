@@ -1,0 +1,26 @@
+This list was updated to the V8.08 rulebook. Some spells no longer fit, so they were removed and their points refunded.
+Avatar of Nature (6th level): it now costs 2 points, and this list could not pay for it.
+Got it
+Overview
+V8.08
+show type/school
+show incantation
+show strips/materials
+show range
+Edit
+Class: Druid
+Points Remaining...
+L1: 4,L2: 5,L3: 5,L4: 5,L5: 5,L6: 1,
+**** Spells ****
+Level 1
+1x Harden Armor 1/Life (Other) ( Enchantment )( Protection )
+"I enchant thee with harden armor" x3
+( White strip )
+Level 2
+Level 3
+Level 4
+Level 5
+Level 6
+4x Toxic Blades 4/Refresh (Other) ( Enchantment )( Death )
+"I enchant thee to slay all foes" x3
+( Red strip )

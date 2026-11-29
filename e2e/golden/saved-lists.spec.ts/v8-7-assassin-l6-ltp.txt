@@ -1,5 +1,5 @@
 Overview
-V8.7
+V8.08
 show type/school
 show incantation
 show strips/materials
@@ -12,7 +12,7 @@ Weapons: Dagger, Short, Long, Light Thrown, Heavy Thrown, Bow
 Look the part:
 Spell chosen: Poison Arrow 1/Arrow Unlimited ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 1
 Trickery ( T ) ( Trait )
 Assassinate Unlimited (ex) (Ambulant) (50') ( Verbal )( Death )
@@ -22,7 +22,7 @@ Shadow Step 2/Life Charge x3 (ex) (Self) ( Verbal )( Sorcery )
 Level 2
 Spell chosen: Poison Arrow 2/Arrows Unlimited (ex) ( Specialty Arrow )( Death )
 "Poison Arrow"
-( Arrow with green head cover labeled 'Poison' )
+( Arrow with green head cover labeled 'Poison'. )
 Level 3
 Blink 2/Life Charge x3 (ex) (Ambulant) (Self) ( Verbal )( Sorcery )
 "I vanish from sight"
