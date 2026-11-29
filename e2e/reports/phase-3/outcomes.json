@@ -1,0 +1,2385 @@
+{
+ "archetype-consistency.spec.ts > Bard Combat Caster > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Bard Combat Caster > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Bard Dervish > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Bard Dervish > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Bard Legend > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Bard Legend > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Druid Avatar of Nature > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Druid Avatar of Nature > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Druid Ranger > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Druid Ranger > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Druid Summoner > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Druid Summoner > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Healer Necromancer > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Healer Necromancer > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Healer Priest > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Healer Priest > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Healer Warder > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Healer Warder > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Wizard Battlemage > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Wizard Battlemage > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Wizard Evoker > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Wizard Evoker > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Wizard Warlock > tapping a restricted spell names the archetype and buys nothing": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "archetype-consistency.spec.ts > Wizard Warlock > the spells removed from a list are exactly the ones shown as restricted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Bard: point refunds > a list emptied after mixed adds and removes is back to its starting points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Bard: point refunds > after a removal the list can still buy everything it has points for": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Bard: point refunds > after removals a level cannot hold more of its own spells than it has points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Bard: point refunds > buying and then removing in the same order keeps every level right (no mixing of levels)": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Bard: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Druid: point refunds > a list emptied after mixed adds and removes is back to its starting points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Druid: point refunds > after a removal the list can still buy everything it has points for": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Druid: point refunds > after removals a level cannot hold more of its own spells than it has points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Druid: point refunds > buying and then removing in the same order keeps every level right (no mixing of levels)": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Druid: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Healer: point refunds > a list emptied after mixed adds and removes is back to its starting points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Healer: point refunds > after a removal the list can still buy everything it has points for": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Healer: point refunds > after removals a level cannot hold more of its own spells than it has points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Healer: point refunds > buying and then removing in the same order keeps every level right (no mixing of levels)": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Healer: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Wizard: point refunds > a list emptied after mixed adds and removes is back to its starting points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Wizard: point refunds > after a removal the list can still buy everything it has points for": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Wizard: point refunds > after removals a level cannot hold more of its own spells than it has points": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Wizard: point refunds > buying and then removing in the same order keeps every level right (no mixing of levels)": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > Wizard: point refunds > removing a spell leaves each level with the points a freshly built copy of the list would have": {
+  "result": "pass",
+  "bugs": [
+   "BUG-001"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > archetypes that change prices > Bard: Equipment costs double under Dervish and the normal price again when Dervish goes": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > archetypes that change prices > Druid: Equipment is free under Ranger and paid for again when Ranger goes": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > archetypes that change prices > Druid: an Enchantment bought before Ranger is charged at the Ranger price": {
+  "result": "pass",
+  "bugs": [
+   "BUG-010"
+  ],
+  "violations": []
+ },
+ "bugs-points.spec.ts > archetypes that change prices > Druid: an Enchantment bought under Ranger costs double and is refunded in full when Ranger goes": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "bugs-points.spec.ts > archetypes that change prices > Healer: Heal and Priest in either order keep points and prices in step": {
+  "result": "pass",
+  "bugs": [
+   "BUG-007"
+  ],
+  "violations": []
+ },
+ "flows-app.spec.ts > lists saved by older versions > a list with no version can still be deleted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > lists saved by older versions > a list with no version cannot be updated from the modify screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > menu pages > a patch note opens to show its details": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > menu pages > patch notes list every release, newest first": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > menu pages > the menu reaches patch notes and bug reporting": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > menu pages > website build: the menu says Download App and patch notes link to Google Play": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > a link to a list that does not exist (/editList/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > a link to a list that does not exist (/editMartialList/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > a link to a list that does not exist (/legacyListDetails/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [
+   "BUG-008"
+  ],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > a link to a list that does not exist (/listDetails/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [
+   "BUG-008"
+  ],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > a link to a list that does not exist (/modifyList/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [
+   "BUG-008"
+  ],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > an unknown address shows the home screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to / opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /bugsAndFeatures opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /createList opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /editList/1 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /editMartialList/2 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /listDetails/1 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /listDetails/2 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /modifyList/1 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /modifyList/2 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > direct link to /patchNotes opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > the Swiftgard title goes to the home screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > the browser back button goes back one screen at a time": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > navigation > the header back arrow goes back one screen at a time": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > tips > a tip can be dismissed for the current screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > tips > the menu turns tips off and on, and the setting is remembered": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-app.spec.ts > tips > tips show on home and edit screens when enabled": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > Experienced > Experienced is applied to a chosen verbal, costs its points and shows on the details page": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > Experienced > removing Experienced clears the mark and refunds it": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > Experienced > with nothing eligible, Experienced is refused with a message": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > archetypes on the edit screen > Heal bought before Priest is refunded when Priest is taken": {
+  "result": "pass",
+  "bugs": [
+   "BUG-007"
+  ],
+  "violations": []
+ },
+ "flows-caster.spec.ts > archetypes on the edit screen > Priest makes Heal free": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > archetypes on the edit screen > a restricted spell is greyed out and tapping it names the archetype": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > archetypes on the edit screen > removing Priest charges for a Heal that was taken for free": {
+  "result": "pass",
+  "bugs": [
+   "BUG-007"
+  ],
+  "violations": []
+ },
+ "flows-caster.spec.ts > archetypes on the edit screen > taking an archetype removes spells it forbids and refunds them": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > Add and Remove buttons each select their own mode": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > Done Editing returns to the list details": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > a purchase costs points at its own level and shows on the list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > a spell at its purchase limit is refused with a message": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > a spell that cannot be paid for is refused with a message": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > edits are saved as they happen and survive a reload": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > points of a lower level cannot pay for a higher level spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > pressing the mode that is already active keeps that mode": {
+  "result": "pass",
+  "bugs": [
+   "BUG-006"
+  ],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > removing a spell gives its points back": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > the limit message does not repeat an earlier \"cannot afford\" message": {
+  "result": "pass",
+  "bugs": [
+   "BUG-005"
+  ],
+  "violations": []
+ },
+ "flows-caster.spec.ts > buying and removing spells > when a level runs out, the next purchase is paid from the level above": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > list details screen > Edit opens the caster editor": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > list details screen > the four checkboxes add type and school, incantation, materials and range": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > spell details pop-up > a long press shows the spell text and does not buy the spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-caster.spec.ts > spell details pop-up > a short tap still buys the spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Anti-Paladin, level 5": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Archer, level 6, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Assassin, level 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Barbarian, level 2, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Bard, level 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Druid, level 2, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Healer, level 3": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Monk, level 3": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Paladin, level 4, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Scout, level 5": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Warrior, level 6, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > Wizard, level 4, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > a blank name falls back to \"My SpellBook\"": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > a second list gets the next id and both are listed": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > create a list > picking the level before the class still builds the right levels": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > home screen > first visit shows the empty state and turns tips on": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > home screen > the round plus button opens the create screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > a new list after a delete does not reuse an id still in use": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > cancelling the delete keeps the list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > changing the level warns, then resets spells and points": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > delete asks for confirmation and removes only that list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > long press opens the Modify / Delete menu": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > rename keeps spells and points": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > the class cannot be changed on the modify screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > turning Look The Part off for a caster takes the extra point back": {
+  "result": "pass",
+  "bugs": [
+   "BUG-004"
+  ],
+  "violations": []
+ },
+ "flows-lists.spec.ts > modify and delete a list > turning Look The Part on for a caster adds the extra point at the top level": {
+  "result": "pass",
+  "bugs": [
+   "BUG-004"
+  ],
+  "violations": []
+ },
+ "flows-lists.spec.ts > persistence > lists survive a reload and a fresh visit": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial choices > a long press on an ability shows its text": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial choices > choices survive a reload": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial choices > pick one: the choice is highlighted, saved, and can be switched and cleared": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial choices > pick two of three: a third choice replaces the earliest one": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial choices > the chosen archetype shows on the details page": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial list details > Edit opens the martial editor and Done Editing comes back": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial list details > Look The Part fills its section": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "flows-martial.spec.ts > martial list details > shows the class equipment and the abilities of each level": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 1, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 1, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 3, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences with archetypes and Experienced > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 2, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 2, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 2, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 2, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 4, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Bard: random sequences, plain spells only > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 1, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 1, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 3, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences with archetypes and Experienced > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 2, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 2, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 2, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 2, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 4, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Druid: random sequences, plain spells only > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 1, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 1, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 3, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences with archetypes and Experienced > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 2, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 4, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Healer: random sequences, plain spells only > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 1, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 1, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 3, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences with archetypes and Experienced > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 2, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 2, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 2, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 2, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 4, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 4, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 4, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 4, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 6, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-caster.spec.ts > Wizard: random sequences, plain spells only > level 6, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Anti-Paladin: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Anti-Paladin: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Archer: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Archer: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Assassin: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Assassin: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Barbarian: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Barbarian: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Monk: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Monk: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Paladin: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Paladin: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Scout: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Scout: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Warrior: random choices > level 6, Look The Part, seed 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "invariants-martial.spec.ts > Warrior: random choices > level 6, Look The Part, seed 2": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > a list that holds more than it can pay for > cannot buy more until it is legal again, and removing a spell clears the warning": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > a list that holds more than it can pay for > is flagged in the editor and nothing is removed": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > archetypes that change prices reprice what the list holds > Equipment bought before Ranger stays on the list and becomes free": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > archetypes that change prices reprice what the list holds > Heal is free under Priest and is charged again when Priest goes": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > archetypes that change prices reprice what the list holds > Ranger cannot be dropped while the list relies on its free Equipment, and the message names it": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > archetypes that change prices reprice what the list holds > Ranger is refused when the list cannot pay the doubled Enchantments, and the message names them": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > archetypes that change prices reprice what the list holds > an Enchantment bought before Ranger stays and is charged double": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > archetypes that change prices reprice what the list holds > the modify screen recalculates points when the level stays and Look The Part changes": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > lists saved with wrong point totals > a martial list that lost its Look The Part abilities gets them back, with nothing chosen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > lists saved with wrong point totals > an empty list that lost a point gets it back when the app starts": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > lists saved with wrong point totals > points left on the wrong level are moved to the right one": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "points-repair.spec.ts > lists saved with wrong point totals > the repair changes points only, never the spells": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Anti-Paladin L3 (id 10) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Anti-Paladin L3 (id 10) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Anti-Paladin L6 LTP (id 9) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Anti-Paladin L6 LTP (id 9) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Archer L3 (id 12) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Archer L3 (id 12) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Archer L6 LTP (id 11) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Archer L6 LTP (id 11) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Assassin L3 (id 14) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Assassin L3 (id 14) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Assassin L6 LTP (id 13) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Assassin L6 LTP (id 13) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Barbarian L3 (id 16) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Barbarian L3 (id 16) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Barbarian L6 LTP (id 15) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Barbarian L6 LTP (id 15) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Bard L3 (id 2) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Bard L6 LTP (id 1) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Druid L3 (id 4) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Druid L6 LTP (id 3) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Empty Wizard (id 25) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Healer L3 (id 6) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Healer L6 LTP (id 5) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Monk L3 (id 18) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Monk L3 (id 18) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Monk L6 LTP (id 17) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Monk L6 LTP (id 17) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Paladin L3 (id 20) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Paladin L3 (id 20) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Paladin L6 LTP (id 19) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Paladin L6 LTP (id 19) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Scout L3 (id 22) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Scout L3 (id 22) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Scout L6 LTP (id 21) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Scout L6 LTP (id 21) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Untouched Monk (id 26) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Untouched Monk (id 26) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Warrior L3 (id 24) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Warrior L3 (id 24) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Warrior L6 LTP (id 23) keeps its Look The Part abilities": {
+  "result": "pass",
+  "bugs": [
+   "BUG-009"
+  ],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Warrior L6 LTP (id 23) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Wizard L3 (id 8) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.6.4 > Wizard L6 LTP (id 7) opens as a current list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Anti-Paladin L3 (id 10) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Anti-Paladin L6 LTP (id 9) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Archer L3 (id 12) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Archer L6 LTP (id 11) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Assassin L3 (id 14) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Assassin L6 LTP (id 13) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Barbarian L3 (id 16) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Barbarian L6 LTP (id 15) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Bard L3 (id 2) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Bard L6 LTP (id 1) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Druid L3 (id 4) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Druid L6 LTP (id 3) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Empty Wizard (id 25) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Healer L3 (id 6) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Healer L6 LTP (id 5) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Monk L3 (id 18) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Monk L6 LTP (id 17) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Paladin L3 (id 20) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Paladin L6 LTP (id 19) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Scout L3 (id 22) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Scout L6 LTP (id 21) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Untouched Monk (id 26) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Warrior L3 (id 24) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Warrior L6 LTP (id 23) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Wizard L3 (id 8) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > Wizard L6 LTP (id 7) opens and edits without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 > looking at lists does not change what is saved": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Druid Avatar of Nature full (id 6) opens as a V8.08 list with the expected warnings": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Healer Necromancer full (id 3) opens as a V8.08 list with the expected warnings": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Healer Necromancer with room (id 4) opens as a V8.08 list with the expected warnings": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Healer limits and renames (id 5) opens as a V8.08 list with the expected warnings": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Wizard Ward Self and limits (id 1) opens as a V8.08 list with the expected warnings": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Wizard Warlock (id 2) opens as a V8.08 list with the expected warnings": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > every fixture has an expectation": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Anti-Paladin L3 (id 10) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Anti-Paladin L6 LTP (id 9) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Archer L3 (id 12) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Archer L6 LTP (id 11) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Assassin L3 (id 14) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Assassin L6 LTP (id 13) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Barbarian L3 (id 16) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Barbarian L6 LTP (id 15) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Bard L3 (id 2) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Bard L6 LTP (id 1) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Druid L3 (id 4) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Druid L6 LTP (id 3) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Empty Wizard (id 25) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Healer L3 (id 6) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Healer L6 LTP (id 5) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Monk L3 (id 18) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Monk L6 LTP (id 17) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Paladin L3 (id 20) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Paladin L6 LTP (id 19) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Scout L3 (id 22) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Scout L6 LTP (id 21) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Untouched Monk (id 26) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Warrior L3 (id 24) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Warrior L6 LTP (id 23) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Wizard L3 (id 8) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "saved-lists.spec.ts > lists saved before versions were tracked > Wizard L6 LTP (id 7) opens read-only": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > Combat Caster: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > Dervish: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > Legend: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > details screen with every spell and Combat Caster": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > details screen with every spell and Dervish": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > details screen with every spell and Legend": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > details screen with every spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > edit screen after taking Combat Caster": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > edit screen after taking Dervish": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > edit screen after taking Legend": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Bard screens > edit screen for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > Avatar of Nature: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > Ranger: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > Summoner: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > details screen with every spell and Avatar of Nature": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > details screen with every spell and Ranger": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > details screen with every spell and Summoner": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > details screen with every spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > edit screen after taking Avatar of Nature": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > edit screen after taking Ranger": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > edit screen after taking Summoner": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Druid screens > edit screen for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > Necromancer: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > Priest: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > Warder: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > details screen with every spell and Necromancer": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > details screen with every spell and Priest": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > details screen with every spell and Warder": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > details screen with every spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > edit screen after taking Necromancer": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > edit screen after taking Priest": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > edit screen after taking Warder": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Healer screens > edit screen for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > Battlemage: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > Evoker: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > Warlock: opening the editor on a list with every spell removes what the archetype forbids": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > details screen with every spell and Battlemage": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > details screen with every spell and Evoker": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > details screen with every spell and Warlock": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > details screen with every spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > edit screen after taking Battlemage": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > edit screen after taking Evoker": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > edit screen after taking Warlock": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-casters.spec.ts > Wizard screens > edit screen for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Anti-Paladin screens > Corruptor can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Anti-Paladin screens > Infernal can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Anti-Paladin screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Anti-Paladin screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Anti-Paladin screens > screens after choosing Corruptor": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Anti-Paladin screens > screens after choosing Infernal": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Archer screens > Artificer can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Archer screens > Sniper can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Archer screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Archer screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Archer screens > screens after choosing Artificer": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Archer screens > screens after choosing Sniper": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Assassin screens > Rogue can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Assassin screens > Spy can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Assassin screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Assassin screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Assassin screens > screens after choosing Rogue": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Assassin screens > screens after choosing Spy": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Barbarian screens > Berserker can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Barbarian screens > Raider can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Barbarian screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Barbarian screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Barbarian screens > screens after choosing Berserker": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Barbarian screens > screens after choosing Raider": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Monk screens > Medium can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Monk screens > Mystic can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Monk screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Monk screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Monk screens > screens after choosing Medium": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Monk screens > screens after choosing Mystic": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Paladin screens > Guardian can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Paladin screens > Inquisitor can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Paladin screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Paladin screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Paladin screens > screens after choosing Guardian": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Paladin screens > screens after choosing Inquisitor": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Scout screens > Apex can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Scout screens > Hunter can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Scout screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Scout screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Scout screens > screens after choosing Apex": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Scout screens > screens after choosing Hunter": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Warrior screens > Juggernaut can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Warrior screens > Marauder can be cleared again and the list goes back to how it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Warrior screens > details and edit screens for every level, with and without Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Warrior screens > details screen at level 6 with everything shown": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Warrior screens > screens after choosing Juggernaut": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-martial.spec.ts > Warrior screens > screens after choosing Marauder": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules data integrity > Bard: six levels, sane costs and limits, no ability listed twice": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules data integrity > Druid: six levels, sane costs and limits, no ability listed twice": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules data integrity > Healer: six levels, sane costs and limits, no ability listed twice": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules data integrity > Wizard: six levels, sane costs and limits, no ability listed twice": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules data integrity > ability ids are unique": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules data integrity > every id used by a class table exists in the master list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > Bard spell list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > Druid spell list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > Healer spell list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > Wizard spell list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > ability index (id, name, type, school, range)": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > martial class tables, equipment and archetype tables": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "snapshots-rules-data.spec.ts > rules tables > master ability list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ }
+}

@@ -29,11 +29,13 @@ yarn-error.log*
 !/e2e/reports/pixel-phase-1
 !/e2e/reports/phase-2
 !/e2e/reports/pixel-phase-2
+!/e2e/reports/phase-3
 /e2e/reports/baseline/*
 /e2e/reports/phase-1/*
 /e2e/reports/pixel-phase-1/*
 /e2e/reports/phase-2/*
 /e2e/reports/pixel-phase-2/*
+/e2e/reports/phase-3/*
 !/e2e/reports/phase-2/rules-audit-*.txt
 !/e2e/reports/phase-2/rules-changes.md
 !/e2e/reports/phase-2/check-golden-diff.txt
