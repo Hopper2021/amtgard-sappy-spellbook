@@ -9,11 +9,10 @@ import { CASTER_CLASSES, CURRENT_AMTGARD_VERSION } from '../helpers/rules'
 // does with them is recorded here, so a later change in how old lists are
 // treated shows up as a snapshot difference.
 
+// Both list pages, current and legacy, always draw all four boxes. check()
+// waits for each box, so the page does not have to be drawn yet when this runs.
 async function showEverything(page: Page) {
-  for (const label of ['show type/school', 'show incantation', 'show strips/materials', 'show range']) {
-    const box = page.getByLabel(label)
-    if (await box.count()) await box.check()
-  }
+  for (const label of ['show type/school', 'show incantation', 'show strips/materials', 'show range']) await page.getByLabel(label).check()
 }
 
 test.describe('lists saved before versions were tracked', () => {
