@@ -1,0 +1,18 @@
+Fixed: failed with a logged bug before, passes now (0)
+
+Broke (0)
+
+Changed in another way (0)
+
+Added tests (7)
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Druid Avatar of Nature full (id 6) opens as a V8.08 list with the expected warnings
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Healer Necromancer full (id 3) opens as a V8.08 list with the expected warnings
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Healer Necromancer with room (id 4) opens as a V8.08 list with the expected warnings
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Healer limits and renames (id 5) opens as a V8.08 list with the expected warnings
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Wizard Ward Self and limits (id 1) opens as a V8.08 list with the expected warnings
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > Wizard Warlock (id 2) opens as a V8.08 list with the expected warnings
+  saved-lists.spec.ts > lists saved as V8.7 that V8.08 changes > every fixture has an expectation
+
+Removed tests (0)
+
+Same result in both runs: 452 of 452
