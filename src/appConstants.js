@@ -3554,6 +3554,25 @@ export const MARTIAL_CLASSES = [
 
 export const PATCH_NOTES = [
   {
+    version: "3.0.0",
+    title: `Update to Amtgard rulebook V8.08 "Spongy" and fix spell points`,
+    details: [
+      "All V8.7 and V8.6.4 spell books are updated to Amtgard rulebook V8.08. If a list held something V8.08 no longer allows, it is removed, its points are refunded, and the list says what was removed.",
+      "Spell and ability text, ranges, prices and limits now match the V8.08 rulebook, including text that was already out of date in V8.7.",
+      "Bug report: Removing spells could put points back on the wrong level, refuse a spell the list could afford, or lose a point. Points are now worked out from the spells a list holds.",
+      "Taking or dropping Ranger, Dervish or Priest keeps your spells and charges them at the new price. If the list can't pay, the app names the spells in the way.",
+      "A list that holds more spells than it can pay for shows a warning in the editor.",
+      "Fix: Look The Part on the Modify screen now changes a caster's points.",
+      `Fix: The "cannot afford" message no longer repeats in later messages.`,
+      "Fix: Pressing Add or Remove when it is already selected no longer switches mode.",
+      "Fix: Heal is free with Priest whether it was bought before or after, and costs its point again when Priest is removed.",
+      "Fix: An Enchantment bought before Ranger now costs the Ranger price.",
+      "Fix: Opening a V8.6.4 martial list no longer drops its Look The Part abilities. Lists that lost them get them back.",
+      "Fix: A link to a deleted list opens the home screen instead of a blank page.",
+      "Fix: Juggernaut now replaces the Warrior's Harden.",
+    ]
+  },
+  {
     version: "2.0.2",
     title: "Summoner bug report by Eevee Eeverson",
     details: [
