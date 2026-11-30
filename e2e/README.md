@@ -29,7 +29,17 @@ node e2e/tools/pixel-run.js <label>
 
 Plug in one phone with USB debugging on. The script builds the app as a test build, installs it as `com.swiftgard.app.e2e` next to the Play Store app (which it never touches), and runs the player flows and the checks in `e2e/device` inside the app's WebView. It needs Node.js, the Android SDK and a JDK 17 or newer (it uses the one that ships with Android Studio if `JAVA_HOME` is not set). The report, the log and the screenshots go to `e2e/reports/pixel-<label>`. `--skip-build` reuses the test build already on the phone, and `--check` only reports on the tools and the phone.
 
-The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-phase-1` (Pixel 9 Pro, Android 17: 90 pass, 7 fail with BUG-003 and BUG-011, 1 skipped). Compare a later phone run with it: `node e2e/tools/compare-runs.js e2e/reports/pixel-phase-1/outcomes.json e2e/reports/pixel-<label>/outcomes.json`.
+`--upgrade` also runs `e2e/device/upgrade.spec.ts`: it installs the app players have now (the V8.7 web app of Play release 17, `24a4e2a`, in the Capacitor 7 Android project of `ded8013`) as the test build, saves the six lists of `fixtures/v8.7-migration.json` in it, installs the new build over it as an update, and checks every list is still there and was brought up to V8.08 with the expected warnings. The old build is made once in a temporary folder (npm ci, web build, Gradle: a few minutes) and kept as `e2e/reports/upgrade-from/swiftgard-24a4e2a-e2e.apk`.
+
+The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-phase-1` (Pixel 9 Pro, Android 17: 90 pass, 7 fail with BUG-003 and BUG-011, 1 skipped). Compare a later phone run with it: `node e2e/tools/compare-runs.js e2e/reports/pixel-phase-1/outcomes.json e2e/reports/pixel-<label>/outcomes.json`. Phase 4 (Capacitor 8, target API 36, the back button and the system bars), run with `--upgrade`, is kept in `e2e/reports/pixel-phase-4` (102 pass, 1 skipped: the test that describes the website build).
+
+## On GitHub
+
+`.github/workflows/tests.yml` runs on every push and pull request: the Jest checks, the desktop suite in Chrome on Ubuntu, and an Android debug build. The report of the desktop suite is attached to each run as `desktop-report`.
+
+## Release builds
+
+`android/app/build.gradle` signs a release build with the upload key only when the environment names it: `SWIFTGARD_KEYSTORE` (the keystore file), `SWIFTGARD_KEYSTORE_PASSWORD`, and optionally `SWIFTGARD_KEY_ALIAS` (default `upload`) and `SWIFTGARD_KEY_PASSWORD` (default: the keystore password). Without `SWIFTGARD_KEYSTORE` the release build is unsigned. The keystore and its passwords are never in the repository.
 
 ## What is covered
 
@@ -43,7 +53,8 @@ The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-
 - `bugs-points.spec.ts`: the shortest known steps for the point bugs.
 - `points-repair.spec.ts`: lists saved with wrong point totals are put right, a list that holds more than it can pay for is flagged, and archetypes that change prices reprice what the list holds.
 - `src/points.test.js` (Jest): the point calculation on its own.
-- `e2e/device/device.spec.ts` (phone only): cold start, lists surviving an app restart, the system back button, the header buttons against the status bar (with real screen taps), and screenshots of the main screens.
+- `e2e/device/device.spec.ts` (phone only): cold start, lists surviving an app restart, the system back button (including on the home screen, where it puts the app in the background), the layout under the status and navigation bars (with real screen taps), and screenshots of the main screens.
+- `e2e/device/upgrade.spec.ts` (phone only, with `--upgrade`): an update from the V8.7 app keeps every saved list.
 
 ## Logged bugs
 

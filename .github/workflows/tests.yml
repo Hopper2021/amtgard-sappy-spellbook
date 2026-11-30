@@ -1,0 +1,59 @@
+name: Tests
+
+# Runs on every push and pull request: the Jest checks, the desktop suite in
+# Chrome (e2e/README.md), and an Android debug build. The phone run needs a
+# real phone, so it stays on a PC (node e2e/tools/pixel-run.js).
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  web:
+    name: Jest and the desktop suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run test:unit
+      - run: npm run build
+      # The config uses the Chrome that GitHub's Ubuntu machines come with.
+      - run: npx playwright test
+      - name: Summarize the run
+        if: always() && hashFiles('e2e/reports/latest/results.json') != ''
+        run: npm run test:e2e:summary
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: desktop-report
+          path: |
+            e2e/reports/latest/summary.md
+            e2e/reports/latest/outcomes.json
+            e2e/reports/latest/results.json
+            e2e/reports/latest/html
+          if-no-files-found: ignore
+
+  android:
+    name: Android debug build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npx cap sync android
+      - run: ./gradlew assembleDebug --console=plain
+        working-directory: android

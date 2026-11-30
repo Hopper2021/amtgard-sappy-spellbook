@@ -16,6 +16,21 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // A release build is signed with the upload key only when SWIFTGARD_KEYSTORE
+    // names the keystore file. The passwords come from the environment too, so
+    // neither the keystore nor its passwords are ever in the repository.
+    // Without SWIFTGARD_KEYSTORE the release build comes out unsigned.
+    def uploadKeystore = System.getenv('SWIFTGARD_KEYSTORE')
+    signingConfigs {
+        if (uploadKeystore) {
+            upload {
+                storeFile = file(uploadKeystore)
+                storePassword = System.getenv('SWIFTGARD_KEYSTORE_PASSWORD')
+                keyAlias = System.getenv('SWIFTGARD_KEY_ALIAS') ?: 'upload'
+                keyPassword = System.getenv('SWIFTGARD_KEY_PASSWORD') ?: System.getenv('SWIFTGARD_KEYSTORE_PASSWORD')
+            }
+        }
+    }
     buildTypes {
         debug {
             // Lets a test build sit next to the Play Store app on the same phone:
@@ -25,6 +40,9 @@ android {
             }
         }
         release {
+            if (uploadKeystore) {
+                signingConfig = signingConfigs.upload
+            }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
