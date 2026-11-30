@@ -1,0 +1,23 @@
+﻿Fixed: failed with a logged bug before, passes now (7)
+  device/device.spec.ts > status bar > a tap near the top of the back arrow goes back  [BUG-011]
+  device/device.spec.ts > status bar > the header buttons start below the status bar  [BUG-011]
+  device/device.spec.ts > system back button > from /bugsAndFeatures, back returns to the home screen and the app stays open  [BUG-003]
+  device/device.spec.ts > system back button > from /createList, back returns to the home screen and the app stays open  [BUG-003]
+  device/device.spec.ts > system back button > from /patchNotes, back returns to the home screen and the app stays open  [BUG-003]
+  device/device.spec.ts > system back button > from a list, back returns to the home screen and the app stays open  [BUG-003]
+  device/device.spec.ts > system back button > from the editor, back returns to the list and the app stays open  [BUG-003]
+
+Broke (0)
+
+Changed in another way (0)
+
+Added tests (5)
+  device/device.spec.ts > navigation bar > the round button sits above the navigation bar
+  device/device.spec.ts > status bar > the app draws under the status bar, with the header behind it
+  device/device.spec.ts > status bar > the strip behind the status bar stays blue when the page scrolls
+  device/device.spec.ts > system back button > on the home screen, back puts the app in the background, and it opens again where it was
+  device/upgrade.spec.ts > an update over the V8.7 app keeps every saved list and brings it up to V8.08
+
+Removed tests (0)
+
+Same result in both runs: 91 of 98

@@ -1,0 +1,549 @@
+{
+ "device/device.spec.ts > installed app > cold start reaches the home screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > installed app > lists are still there after the app is closed and opened again": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > installed app > screenshots of the main screens": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > navigation bar > the round button sits above the navigation bar": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > status bar > a tap near the top of the back arrow goes back": {
+  "result": "pass",
+  "bugs": [
+   "BUG-011"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > status bar > the app draws under the status bar, with the header behind it": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > status bar > the header buttons start below the status bar": {
+  "result": "pass",
+  "bugs": [
+   "BUG-011"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > status bar > the strip behind the status bar stays blue when the page scrolls": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > system back button > from /bugsAndFeatures, back returns to the home screen and the app stays open": {
+  "result": "pass",
+  "bugs": [
+   "BUG-003"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > system back button > from /createList, back returns to the home screen and the app stays open": {
+  "result": "pass",
+  "bugs": [
+   "BUG-003"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > system back button > from /patchNotes, back returns to the home screen and the app stays open": {
+  "result": "pass",
+  "bugs": [
+   "BUG-003"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > system back button > from a list, back returns to the home screen and the app stays open": {
+  "result": "pass",
+  "bugs": [
+   "BUG-003"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > system back button > from the editor, back returns to the list and the app stays open": {
+  "result": "pass",
+  "bugs": [
+   "BUG-003"
+  ],
+  "violations": []
+ },
+ "device/device.spec.ts > system back button > on the home screen, back puts the app in the background, and it opens again where it was": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > the test build is made the way the Play Store app is": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/device.spec.ts > the test build is the one under test": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "device/upgrade.spec.ts > an update over the V8.7 app keeps every saved list and brings it up to V8.08": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > lists saved by older versions > a list with no version can still be deleted": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > lists saved by older versions > a list with no version cannot be updated from the modify screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > menu pages > a patch note opens to show its details": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > menu pages > patch notes list every release, newest first": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > menu pages > the menu reaches patch notes and bug reporting": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > menu pages > website build: the menu says Download App and patch notes link to Google Play": {
+  "result": "skipped",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > a link to a list that does not exist (/editList/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > a link to a list that does not exist (/editMartialList/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > a link to a list that does not exist (/legacyListDetails/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [
+   "BUG-008"
+  ],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > a link to a list that does not exist (/listDetails/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [
+   "BUG-008"
+  ],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > a link to a list that does not exist (/modifyList/99) does not blank the app": {
+  "result": "pass",
+  "bugs": [
+   "BUG-008"
+  ],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > an unknown address shows the home screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to / opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /bugsAndFeatures opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /createList opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /editList/1 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /editMartialList/2 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /listDetails/1 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /listDetails/2 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /modifyList/1 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /modifyList/2 opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > direct link to /patchNotes opens without errors": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > the Swiftgard title goes to the home screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > the browser back button goes back one screen at a time": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > navigation > the header back arrow goes back one screen at a time": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > tips > a tip can be dismissed for the current screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > tips > the menu turns tips off and on, and the setting is remembered": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-app.spec.ts > tips > tips show on home and edit screens when enabled": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > Experienced > Experienced is applied to a chosen verbal, costs its points and shows on the details page": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > Experienced > removing Experienced clears the mark and refunds it": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > Experienced > with nothing eligible, Experienced is refused with a message": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > archetypes on the edit screen > Heal bought before Priest is refunded when Priest is taken": {
+  "result": "pass",
+  "bugs": [
+   "BUG-007"
+  ],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > archetypes on the edit screen > Priest makes Heal free": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > archetypes on the edit screen > a restricted spell is greyed out and tapping it names the archetype": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > archetypes on the edit screen > removing Priest charges for a Heal that was taken for free": {
+  "result": "pass",
+  "bugs": [
+   "BUG-007"
+  ],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > archetypes on the edit screen > taking an archetype removes spells it forbids and refunds them": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > Add and Remove buttons each select their own mode": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > Done Editing returns to the list details": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > a purchase costs points at its own level and shows on the list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > a spell at its purchase limit is refused with a message": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > a spell that cannot be paid for is refused with a message": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > edits are saved as they happen and survive a reload": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > points of a lower level cannot pay for a higher level spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > pressing the mode that is already active keeps that mode": {
+  "result": "pass",
+  "bugs": [
+   "BUG-006"
+  ],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > removing a spell gives its points back": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > the limit message does not repeat an earlier \"cannot afford\" message": {
+  "result": "pass",
+  "bugs": [
+   "BUG-005"
+  ],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > buying and removing spells > when a level runs out, the next purchase is paid from the level above": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > list details screen > Edit opens the caster editor": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > list details screen > the four checkboxes add type and school, incantation, materials and range": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > spell details pop-up > a long press shows the spell text and does not buy the spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-caster.spec.ts > spell details pop-up > a short tap still buys the spell": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Anti-Paladin, level 5": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Archer, level 6, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Assassin, level 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Barbarian, level 2, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Bard, level 1": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Druid, level 2, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Healer, level 3": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Monk, level 3": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Paladin, level 4, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Scout, level 5": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Warrior, level 6, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > Wizard, level 4, Look The Part": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > a blank name falls back to \"My SpellBook\"": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > a second list gets the next id and both are listed": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > create a list > picking the level before the class still builds the right levels": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > home screen > first visit shows the empty state and turns tips on": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > home screen > the round plus button opens the create screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > a new list after a delete does not reuse an id still in use": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > cancelling the delete keeps the list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > changing the level warns, then resets spells and points": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > delete asks for confirmation and removes only that list": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > long press opens the Modify / Delete menu": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > rename keeps spells and points": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > the class cannot be changed on the modify screen": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > turning Look The Part off for a caster takes the extra point back": {
+  "result": "pass",
+  "bugs": [
+   "BUG-004"
+  ],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > modify and delete a list > turning Look The Part on for a caster adds the extra point at the top level": {
+  "result": "pass",
+  "bugs": [
+   "BUG-004"
+  ],
+  "violations": []
+ },
+ "tests/flows-lists.spec.ts > persistence > lists survive a reload and a fresh visit": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial choices > a long press on an ability shows its text": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial choices > choices survive a reload": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial choices > pick one: the choice is highlighted, saved, and can be switched and cleared": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial choices > pick two of three: a third choice replaces the earliest one": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial choices > the chosen archetype shows on the details page": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial list details > Edit opens the martial editor and Done Editing comes back": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial list details > Look The Part fills its section": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ },
+ "tests/flows-martial.spec.ts > martial list details > shows the class equipment and the abilities of each level": {
+  "result": "pass",
+  "bugs": [],
+  "violations": []
+ }
+}
