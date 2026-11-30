@@ -78,6 +78,8 @@ test.describe('menu pages', () => {
     await menu(page).click()
     await expect(page.locator('nav .dropdown-menu.show .dropdown-item').first()).toHaveText('Download App')
     await expect(page.locator('a[href*="play.google.com/store/apps/details?id=com.swiftgard.app"]')).toBeVisible()
+    // Only the app draws under the system bars (public/index.html).
+    expect(await page.locator('meta[name=viewport]').getAttribute('content')).not.toContain('viewport-fit')
   })
 })
 

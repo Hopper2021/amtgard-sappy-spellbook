@@ -8,7 +8,6 @@ import { IS_APK } from '../appConstants'
 const HeaderBar = () => {
   const navigate = useNavigate()
   const currentSetting = localStorage.getItem('enableTips')
-  const apkPadding = IS_APK ? 'd-flex pt-5' : 'd-flex pt-2'
 
   const changeTipsSettings = () => {
     if (currentSetting === 'true') {
@@ -22,7 +21,8 @@ const HeaderBar = () => {
 
   return (
     <>
-      <Navbar className={apkPadding} bg="primary" variant="dark">
+      {/* header-bar (src/index.css) keeps the buttons below the status bar in the app. */}
+      <Navbar className="d-flex header-bar" bg="primary" variant="dark">
         <Container className="align-items-center" >
             <Button
               className="align-items-center p-1"

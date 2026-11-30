@@ -570,7 +570,7 @@ const EditSpells = () => {
       </Modal>
 
       <ToastContainer
-        className="position-fixed bottom-0 start-50 translate-middle-x mb-5"
+        className="position-fixed bottom-0 start-50 translate-middle-x safe-mb-5"
         style={{ zIndex: 9999 }}
       >
         <Toast
@@ -676,7 +676,7 @@ const EditSpells = () => {
       </ToastContainer>
 
       <ToastContainer
-        className="position-fixed bottom-0 start-50 translate-middle-x mb-5"
+        className="position-fixed bottom-0 start-50 translate-middle-x safe-mb-5"
         style={{ zIndex: 9999 }}>
         <Toast
           className="bg-info text-white"

@@ -4,7 +4,7 @@ Each bug has tests that fail because of it. Those tests call `knownBug('BUG-nnn'
 
 All of these were found on commit `46f4789` (V8.7, the build on swiftgard.com and Play release 17). `reports/baseline` holds the result of every test on that commit.
 
-Status: BUG-001 and BUG-004 to BUG-010 are fixed on branch `fix/phase-1-points`. BUG-003 is open and waits for the Android work.
+Status: BUG-001 and BUG-004 to BUG-010 were fixed in phase 1 (website 3.0.0), BUG-012 in phase 2, and BUG-003 and BUG-011 in phase 4 (the Android work, not yet released on Play).
 
 ## BUG-001: removing a spell can refund its points to the wrong level or drop them
 
@@ -28,6 +28,8 @@ Tests: `bugs-points.spec.ts` (16 tests, the four forms for each caster class), t
 Swiping back from any screen hides the app instead of going back one screen. `@capacitor/app` is not installed, so nothing handles the back button.
 
 Tests: five in `device/device.spec.ts`, which run only on a phone (`tools/pixel-run.js`). On a Pixel 9 Pro with Android 17 all five fail: after the back button the app is no longer on screen.
+
+Fixed in phase 4: `@capacitor/app` is installed, and `src/nativeApp.ts` makes the back button go back one screen. On the first screen, where there is nothing to go back to, it puts the app in the background (Garnet's choice, 2026-11-29), and a sixth test checks that.
 
 ## BUG-004: Look The Part on the modify screen does not change a caster list's points
 
@@ -98,6 +100,8 @@ The round + button ends at 2034, clear of the navigation bar (2088 to 2142).
 The first phone runs built the app with `IS_APK = false`, the website setting. That build has no room above the header at all: the clock sits on top of the back arrow, and none of the header buttons answers a tap. Players do not get that build.
 
 Tests: two in `device/device.spec.ts` (phone only): the header buttons start below the status bar, and a tap near the top of the back arrow goes back. Both fail with either setting.
+
+Fixed in phase 4, with Capacitor 8 and target API 36 (Android 16 no longer lets such apps opt out of drawing under the bars). The app draws under both bars on purpose: `MainActivity` turns edge to edge on for every Android version, `public/index.html` sets `viewport-fit=cover` in the app only, and `src/index.css` uses `env(safe-area-inset-*)` to start the header's buttons below the status bar, keep a blue strip behind the status bar when the header scrolls away, and lift the round button and the edit screens' bottom buttons above the navigation bar. `src/nativeApp.ts` gives the status bar white icons on the blue and the navigation bar dark ones on the white page. On the website `env()` is 0 and the layout is unchanged. A WebView older than 140 cannot report the bar sizes, so there Capacitor keeps the page between the bars and the bars follow the phone's theme. New tests check the header sits under the status bar, the strip stays blue while scrolling, and the round button ends above the navigation bar.
 
 ## BUG-012: Juggernaut does not take away the Warrior's Harden
 

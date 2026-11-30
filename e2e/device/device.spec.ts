@@ -5,12 +5,11 @@ import { createListViaUi, listRow, savedLists, seedAndOpen } from '../helpers/ap
 import { knownBug } from '../helpers/known-bugs'
 import { emptyCasterList } from '../helpers/model'
 import { newMartialList } from '../helpers/martial'
-import { expect, launchApp, test } from '../helpers/test'
+import { ANDROID_ACTIVITY, expect, launchApp, test } from '../helpers/test'
 
 // Checks that only make sense inside the installed app: cold start, storage
-// that survives the app being closed, the system back button, and screenshots
-// to judge the header against the status bar and the round button against the
-// navigation bar.
+// that survives the app being closed, the layout under the status and
+// navigation bars, the system back button, and screenshots of the main screens.
 
 const pkg = process.env.E2E_ANDROID_PACKAGE!
 const shots = path.resolve(process.env.E2E_REPORT_DIR || 'e2e/reports/pixel-latest', 'screenshots')
@@ -120,6 +119,39 @@ test.describe('status bar', () => {
     }
   })
 
+  // Needs WebView 140 or newer. An older WebView keeps the page between the bars.
+  test('the app draws under the status bar, with the header behind it', async ({ page, androidDevice }) => {
+    await seedAndOpen(page, [])
+    const statusBar = await systemBar(androidDevice!, 'statusBars')
+    const webView = await webViewOnScreen(androidDevice!)
+    expect(webView.top, 'the WebView starts at the top of the screen').toBe(0)
+    const header = await onScreen(page.locator('nav.navbar'), webView)
+    expect(header.top).toBe(0)
+    expect(header.bottom).toBeGreaterThan(statusBar.bottom)
+    expect(await page.locator('meta[name=viewport]').getAttribute('content')).toContain('viewport-fit=cover')
+    // Nothing of the app's own sits between the status bar and the header (a
+    // stray action bar did once), so the space above the buttons is the status
+    // bar's height: 0.5rem below it, and no more.
+    const firstButton = await onScreen(headerButtons(page).first(), webView)
+    const dpr = await page.evaluate(() => window.devicePixelRatio)
+    expect(firstButton.top - statusBar.bottom, 'gap between the status bar and the back arrow').toBeLessThanOrEqual(Math.ceil(16 * dpr))
+  })
+
+  test('the strip behind the status bar stays blue when the page scrolls', async ({ page, androidDevice }) => {
+    // The patch notes page is taller than the screen.
+    await seedAndOpen(page, [], '/patchNotes')
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(0)
+    const statusBar = await systemBar(androidDevice!, 'statusBars')
+    const strip = await page.evaluate(() => {
+      const style = getComputedStyle(document.body, '::before')
+      return { height: parseFloat(style.height), color: style.backgroundColor, dpr: window.devicePixelRatio }
+    })
+    expect(Math.round(strip.height * strip.dpr), 'the strip covers the status bar').toBeGreaterThanOrEqual(statusBar.bottom - 2)
+    expect(strip.color).toBe('rgb(13, 110, 253)')
+    await screenshot(androidDevice!, '5-patch-notes-scrolled')
+  })
+
   test('a tap near the top of the back arrow goes back', async ({ page, androidDevice }) => {
     knownBug('BUG-011')
     await seedAndOpen(page, [emptyCasterList(1, 'Bard', 2, false, 'Back Test')])
@@ -131,8 +163,32 @@ test.describe('status bar', () => {
   })
 })
 
+test.describe('navigation bar', () => {
+  test('the round button sits above the navigation bar', async ({ page, androidDevice }) => {
+    await seedAndOpen(page, [])
+    const navigationBar = await systemBar(androidDevice!, 'navigationBars')
+    const button = await onScreen(page.locator('button.rounded-circle'), await webViewOnScreen(androidDevice!))
+    expect(button.bottom, `the button ends at ${button.bottom}, the navigation bar starts at ${navigationBar.top}`).toBeLessThanOrEqual(navigationBar.top)
+  })
+})
+
 test.describe('system back button', () => {
   const lists = () => [emptyCasterList(1, 'Bard', 2, false, 'Back Test')]
+
+  test('on the home screen, back puts the app in the background, and it opens again where it was', async ({ page, androidDevice }) => {
+    await seedAndOpen(page, lists())
+    // Start fresh, so the home screen is the first page the WebView has seen and
+    // there is nothing to go back to. Give the lists time to reach disk first.
+    await page.waitForTimeout(2500)
+    const home = await launchApp(androidDevice!)
+    await expect(listRow(home, 'Back Test')).toBeVisible()
+    await pressBack(androidDevice!, home)
+    expect(await inForeground(androidDevice!), 'the app has left the screen').toBe(false)
+    expect(await shell(androidDevice!, 'dumpsys activity activities'), 'the app is still running in the background').toContain(`${pkg}/${ANDROID_ACTIVITY}`)
+    await androidDevice!.shell(`am start -n ${pkg}/${ANDROID_ACTIVITY}`)
+    await expect.poll(() => inForeground(androidDevice!)).toBe(true)
+    await expect(listRow(home, 'Back Test')).toBeVisible()
+  })
 
   test('from a list, back returns to the home screen and the app stays open', async ({ page, androidDevice }) => {
     knownBug('BUG-003')

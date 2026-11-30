@@ -7,8 +7,10 @@ import reportWebVitals from './reportWebVitals'
 import { HashRouter } from 'react-router-dom'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import { repairSavedLists } from './savedLists.ts'
+import { setUpNativeApp } from './nativeApp.ts'
 
 repairSavedLists()
+setUpNativeApp()
 
 const root = ReactDOM.createRoot(document.getElementById('root'))
 root.render(

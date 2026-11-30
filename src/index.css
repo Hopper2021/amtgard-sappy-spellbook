@@ -7,6 +7,54 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/*
+ * The Android app draws under the status and navigation bars: public/index.html
+ * asks for viewport-fit=cover there, and Android 16 does it anyway for apps that
+ * target API 36. env(safe-area-inset-*) is the size of the bars, so the rules
+ * below keep the content clear of them. On the website env() is 0 and nothing
+ * here changes the layout.
+ */
+body {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* The header's blue stays behind the status bar when the header scrolls away. */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top, 0px);
+  background-color: var(--bs-primary);
+  z-index: 1035;
+}
+
+/* The header starts under the status bar, and its buttons below it. */
+.header-bar {
+  padding-top: calc(0.5rem + env(safe-area-inset-top, 0px)) !important;
+}
+
+/* The round + button. */
+.safe-fab {
+  margin: 1rem !important;
+  margin-bottom: calc(1rem + env(safe-area-inset-bottom, 0px)) !important;
+  margin-right: calc(1rem + env(safe-area-inset-right, 0px)) !important;
+}
+
+/* The fixed buttons at the bottom of the edit screens (mb-5 on the website). */
+.safe-mb-5 {
+  margin-bottom: calc(3rem + env(safe-area-inset-bottom, 0px)) !important;
+}
+
+/* Dialogs stay between the bars. */
+.modal {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
