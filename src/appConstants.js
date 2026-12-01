@@ -3554,6 +3554,14 @@ export const MARTIAL_CLASSES = [
 
 export const PATCH_NOTES = [
   {
+    version: "3.0.1",
+    title: "Fix the Android back button and status bar",
+    details: [
+      "Fix: The back button and the back gesture now go back one screen instead of leaving the app. On the home screen they put the app in the background.",
+      "Fix: The header buttons no longer sit under the status bar, so the whole button takes taps. The header's blue now runs behind the status bar.",
+    ]
+  },
+  {
     version: "3.0.0",
     title: `Update to Amtgard rulebook V8.08 "Spongy" and fix spell points`,
     details: [

@@ -1,0 +1,11 @@
+Fixed: failed with a logged bug before, passes now (0)
+
+Broke (0)
+
+Changed in another way (0)
+
+Added tests (0)
+
+Removed tests (0)
+
+Same result in both runs: 103 of 103

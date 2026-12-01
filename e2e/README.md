@@ -41,6 +41,8 @@ The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-
 
 `android/app/build.gradle` signs a release build with the upload key only when the environment names it: `SWIFTGARD_KEYSTORE` (the keystore file), `SWIFTGARD_KEYSTORE_PASSWORD`, and optionally `SWIFTGARD_KEY_ALIAS` (default `upload`) and `SWIFTGARD_KEY_PASSWORD` (default: the keystore password). Without `SWIFTGARD_KEYSTORE` the release build is unsigned. The keystore and its passwords are never in the repository.
 
+`android/build-release.ps1` builds the bundle for Google Play from a clean checkout of the tagged release commit: `powershell -ExecutionPolicy Bypass -File android\build-release.ps1 -Keystore <upload keystore>`. It runs npm ci, the web build and `npx cap sync android`, asks for the keystore password itself (the text is hidden), runs `gradlew bundleRelease` with the variables above for that run only, and prints the bundle's path and the certificate it was signed with. Raise `versionCode` in `android/app/build.gradle` for every upload; Play refuses a number it has seen before.
+
 ## What is covered
 
 - `flows-*.spec.ts`: what a player does. Creating, renaming, modifying and deleting lists for all 12 classes, buying and removing spells, the three refusal messages, the long-press pop-up, Experienced, martial choices, tips, patch notes, bug reporting, the back arrow, direct links, and lists saved by old versions.
