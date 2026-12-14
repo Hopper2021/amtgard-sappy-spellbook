@@ -1,6 +1,17 @@
 import { Capacitor, SystemBars, SystemBarsStyle, SystemBarType } from '@capacitor/core'
 import { App } from '@capacitor/app'
 import { onThemeChange, Theme } from './theme.ts'
+import { handleBackButton } from './backButton.ts'
+
+// Use mode hides the blue header, so the status bar sits on the page there.
+let statusBarOnPage = false
+let restyleBars = () => {}
+
+/** Says whether the page, not the blue header, is under the status bar (use mode). */
+export function setStatusBarOnPage(onPage: boolean) {
+  statusBarOnPage = onPage
+  restyleBars()
+}
 
 // Set-up that only the Android app needs. The website never runs it.
 export function setUpNativeApp() {
@@ -10,6 +21,7 @@ export function setUpNativeApp() {
   // nothing to go back to, so the app goes to the background, as most Android
   // apps do, and opens again where it was.
   App.addListener('backButton', ({ canGoBack }) => {
+    if (handleBackButton()) return
     if (canGoBack) window.history.back()
     else App.minimizeApp()
   })
@@ -32,13 +44,14 @@ export function setUpNativeApp() {
   let lastStyle = ''
   const matchBarsToLayout = () => {
     const underBars = probe.getBoundingClientRect().height > 0
-    const style = `${underBars}-${theme}`
+    const style = `${underBars}-${theme}-${statusBarOnPage}`
     if (style === lastStyle) return
     lastStyle = style
-    SystemBars.setStyle({ style: underBars ? SystemBarsStyle.Dark : SystemBarsStyle.Default, bar: SystemBarType.StatusBar })
     const pageBars = theme === 'dark' ? SystemBarsStyle.Dark : SystemBarsStyle.Light
+    SystemBars.setStyle({ style: underBars ? (statusBarOnPage ? pageBars : SystemBarsStyle.Dark) : SystemBarsStyle.Default, bar: SystemBarType.StatusBar })
     SystemBars.setStyle({ style: underBars ? pageBars : SystemBarsStyle.Default, bar: SystemBarType.NavigationBar })
   }
+  restyleBars = matchBarsToLayout
   new ResizeObserver(matchBarsToLayout).observe(probe)
   onThemeChange(next => {
     theme = next

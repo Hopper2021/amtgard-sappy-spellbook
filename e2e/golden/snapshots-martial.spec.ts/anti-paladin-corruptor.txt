@@ -23,6 +23,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Anti-Paladin
 Armor: 4pts

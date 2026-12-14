@@ -6,6 +6,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -29,6 +30,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -52,6 +54,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -79,6 +82,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -106,6 +110,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -137,6 +142,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -168,6 +174,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -203,6 +210,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -238,6 +246,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -277,6 +286,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -316,6 +326,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts
@@ -365,6 +376,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Paladin
 Armor: 4pts

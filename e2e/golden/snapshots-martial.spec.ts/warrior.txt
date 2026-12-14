@@ -6,6 +6,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -27,6 +28,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -48,6 +50,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -73,6 +76,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -98,6 +102,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -127,6 +132,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -156,6 +162,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -189,6 +196,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -222,6 +230,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -259,6 +268,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -296,6 +306,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts
@@ -343,6 +354,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Warrior
 Armor: 6pts

@@ -6,6 +6,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -29,6 +30,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -52,6 +54,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -81,6 +84,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -110,6 +114,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -145,6 +150,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -180,6 +186,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -223,6 +230,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -266,6 +274,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -315,6 +324,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -364,6 +374,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts
@@ -423,6 +434,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Scout
 Armor: 3pts

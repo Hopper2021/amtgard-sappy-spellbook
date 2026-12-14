@@ -2,7 +2,7 @@ import './App.css'
 import React from 'react'
 import HeaderBar from './components/HeaderBar.tsx'
 import Home from './components/Home.tsx'
-import { Navigate, Route, Routes, useParams } from 'react-router-dom'
+import { Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import CreateSpellList from './components/CreateSpellList.tsx'
 import SpellListDetails from './components/SpellListDetails.tsx'
 import EditSpells from './components/EditSpells.tsx'
@@ -12,6 +12,7 @@ import EditMartialList from './components/EditMartialList.tsx'
 import LegacySpellListDetails from './components/LegacySpellListDetails.tsx'
 import BugsAndFeatures from './components/BugsAndFeatures.tsx'
 import Options from './components/Options.tsx'
+import UseMode from './components/UseMode.tsx'
 
 // A list screen opened for a list that is not saved (an old bookmark, or the
 // back button after a delete) goes to the home screen.
@@ -23,9 +24,11 @@ const SavedList = ({ children }) => {
 }
 
 const App = () => {
+  // Use mode fills the screen, so it has no header.
+  const inUseMode = useLocation().pathname.startsWith('/use/')
   return (
     <>
-      <HeaderBar />
+      {!inUseMode && <HeaderBar />}
         <Routes>
           <Route path="/*" element={<Home />}/>
           <Route path="/listDetails/:id" element={<SavedList><SpellListDetails /></SavedList>}/>
@@ -37,6 +40,7 @@ const App = () => {
           <Route path="/patchNotes" element={<PatchNotes />}/>
           <Route path="/bugsAndFeatures" element={<BugsAndFeatures />}/>
           <Route path="/options" element={<Options />}/>
+          <Route path="/use/:id" element={<SavedList><UseMode /></SavedList>}/>
         </Routes>
     </>
   )

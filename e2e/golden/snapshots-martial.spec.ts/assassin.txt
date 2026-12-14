@@ -6,6 +6,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -31,6 +32,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -61,6 +63,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -94,6 +97,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -132,6 +136,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -169,6 +174,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -211,6 +217,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -252,6 +259,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -298,6 +306,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -343,6 +352,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -393,6 +403,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts
@@ -448,6 +459,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Assassin
 Armor: 2pts

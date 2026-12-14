@@ -4,16 +4,8 @@ import { useNavigate, useParams } from 'react-router-dom'
 import {
   ALL_SPELLS,
   SILVER_TONGUE_SWIFT,
-  ANTIPALADIN_EQUIPMENT,
   INFERNAL_SPELLS,
   CORRUPTOR_SPELLS,
-  ARCHER_EQUIPMENT,
-  ASSASSIN_EQUIPMENT,
-  BARBARIAN_EQUIPMENT,
-  MONK_EQUIPMENT,
-  PALADIN_EQUIPMENT,
-  SCOUT_EQUIPMENT,
-  WARRIOR_EQUIPMENT,
   SNIPER_SPELLS,
   ARTIFICER_SPELLS,
   SPY_SPELLS,
@@ -36,6 +28,7 @@ import { classSpells, isArchetypeChosen, spellFrequency, usesContext } from '../
 import { IoIosWarning } from 'react-icons/io'
 import { OpenSpell, SpellRulesModal, opensRules } from './SpellRules.tsx'
 import AlertTip from './AlertTip.tsx'
+import { equipmentFor } from '../equipment.ts'
 
 interface SpellLevel {
   level: number
@@ -52,12 +45,6 @@ interface SpellList {
   lookThePartSpells?: any[]
   levels: SpellLevel[]
   migrationWarnings?: string[]
-}
-
-interface EquipmentByClass {
-  armor: string
-  shields: string
-  weapons: string
 }
 
 const SpellListDetails = () => {
@@ -208,17 +195,9 @@ const SpellListDetails = () => {
 
   // Martial archetype checks. The caster archetypes only change frequencies,
   // which src/spellUses.ts works out.
-  const isInfernal = isArchetypeChosen(spellList, 85)
-  const isCorruptor = isArchetypeChosen(spellList, 36)
   const isArtificer = isArchetypeChosen(spellList, 10)
-  const isRogue = isArchetypeChosen(spellList, 181)
-  const isSpy = isArchetypeChosen(spellList, 150)
   const isRaider = isArchetypeChosen(spellList, 117)
-  const isBerserker = isArchetypeChosen(spellList, 22)
-  const isMedium = isArchetypeChosen(spellList, 97)
-  const isMystic = isArchetypeChosen(spellList, 102)
   const isHunter = isArchetypeChosen(spellList, 80)
-  const isMarauder = isArchetypeChosen(spellList, 178)
   const isSniper = isArchetypeChosen(spellList, 139)
 
   const spellsByClass = classSpells(spellList?.class)
@@ -332,130 +311,6 @@ const SpellListDetails = () => {
       }
     }
     return undefined
-  }
-
-  const fetchEquipmentChanges = (spellList: SpellList) => {
-    let equipmentByClass: EquipmentByClass =
-      (spellList?.class === 'Anti-Paladin' && ANTIPALADIN_EQUIPMENT) ||
-      (spellList?.class === 'Archer' && ARCHER_EQUIPMENT) ||
-      (spellList?.class === 'Assassin' && ASSASSIN_EQUIPMENT) ||
-      (spellList?.class === 'Barbarian' && BARBARIAN_EQUIPMENT) ||
-      (spellList?.class === 'Monk' && MONK_EQUIPMENT) ||
-      (spellList?.class === 'Paladin' && PALADIN_EQUIPMENT) || 
-      (spellList?.class === 'Scout' && SCOUT_EQUIPMENT) || 
-      (spellList?.class === 'Warrior' && WARRIOR_EQUIPMENT) || {
-        armor: '',
-        shields: '',
-        weapons: '',
-      }
-
-    let weaponsColor = ''
-    let shieldsColor = ''
-    let armorColor = ''
-
-    // Anti-Paladin
-    if (spellList.class === 'Anti-Paladin') {
-      if (isInfernal) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          shields: 'May not wield shields due to Infernal',
-        }
-        shieldsColor = 'red'
-      } else if (isCorruptor) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          weapons: 'No Javelins or Great Weapons due to Corruptor',
-        }
-        weaponsColor = 'red'
-      }
-    }
-    // Archer
-    if (spellList.class === 'Archer') {
-      if (isArtificer) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          shields: 'Small shield due to Artificer',
-        }
-        shieldsColor = 'var(--sg-chosen)'
-      }
-    }
-    // Assassin
-    if (spellList.class === 'Assassin') {
-      if (isRogue) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          weapons: 'No long weapons or bows due to Rogue',
-        }
-        weaponsColor = 'red'
-      }
-      if (isSpy) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          armor: 'No armor due to Spy',
-        }
-        armorColor = 'red'
-      }
-    }
-    // Barbarian
-    if (spellList.class === 'Barbarian') {
-      if (isBerserker) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          armor: 'None due to Berserker',
-        }
-        armorColor = 'red'
-      }
-    }
-    // Monk
-    if (spellList.class === 'Monk') {
-      if (isMedium) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          armor: 'None due to Medium',
-          weapons: 'No Great Weapons due to Medium',
-        }
-        armorColor = 'red'
-        weaponsColor = 'red'
-      }
-      if (isMystic) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          weapons: 'No Heavy Thrown due to Mystic',
-        }
-        weaponsColor = 'red'
-      }
-    }
-    // Scout
-    if (spellList.class === 'Scout') {
-      if (isHunter) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          shields: 'None due to Hunter',
-          weapons: 'May wield Great Weapons and Javelins due to Hunter',
-        }
-        shieldsColor = 'red'
-        weaponsColor = 'var(--sg-chosen)'
-      }
-    }
-    // Warrior
-    if (spellList.class === 'Warrior') {
-      if (isMarauder) {
-        equipmentByClass = {
-          ...equipmentByClass,
-          armor: '4pts',
-          shields: 'Not Large Shields due to Marauder',
-        }
-        armorColor = 'red'
-        shieldsColor = 'red'  
-      }
-    }
-
-    return {
-      ...equipmentByClass,
-      armorColor,
-      shieldsColor,
-      weaponsColor,
-    }
   }
 
   // The frequency text and range for a spell, with this list's archetypes applied (src/spellUses.ts).
@@ -1129,9 +984,11 @@ const SpellListDetails = () => {
             />
           ))}
         </Col>
-        <Col xs="auto">
+        <Col xs="auto" className="d-flex gap-2 align-items-start">
+          <Button variant="outline-primary" onClick={() => navigate(`/use/${spellList.id}`, { state: { fromList: true } })}>
+            Use
+          </Button>
           <Button
-            className="ms-auto d-block"
             onClick={() =>
               isMartialClass
                 ? navigate(`/editMartialList/${spellList.id}`)
@@ -1165,7 +1022,7 @@ const SpellListDetails = () => {
         {isMartialClass ? (
           <>
           {(() => {
-            const equipment = fetchEquipmentChanges(spellList)
+            const equipment = equipmentFor(spellList)
             return (
               <>
                 <Form.Text className='my-0'>

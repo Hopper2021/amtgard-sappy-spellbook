@@ -6,6 +6,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -29,6 +30,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -52,6 +54,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -79,6 +82,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -106,6 +110,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -137,6 +142,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -168,6 +174,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -203,6 +210,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -238,6 +246,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -277,6 +286,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -316,6 +326,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt
@@ -365,6 +376,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Monk
 Armor: 1pt

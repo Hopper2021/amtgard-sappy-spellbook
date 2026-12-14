@@ -1,0 +1,736 @@
+/*
+ * Use mode (src/components/UseMode.tsx): one screen for a fight. Per Life
+ * abilities on the left above Respawn, per Refresh on the right above Refresh.
+ * Sizes follow the design in outputs/use-and-print/design.md (412 x 915 phone).
+ */
+.um {
+  --um-bg: #ffffff;
+  --um-fg: #0b0d0f;
+  --um-muted: #495057;
+  --um-line: #ced4da;
+  --um-tile: #f1f3f5;
+  --um-tile-line: #dee2e6;
+  --um-accent: #0d6efd;
+  --um-accent-fg: #ffffff;
+  --um-arm: #ffc107;
+  --um-arm-fg: #000000;
+  --um-scrim: rgba(255, 255, 255, 0.72);
+  --um-sheet: #ffffff;
+  --um-spent: #6c757d;
+  --um-toast-bg: #0b0d0f;
+  --um-toast-fg: #ffffff;
+  position: fixed;
+  inset: 0;
+  z-index: 1030;
+  display: flex;
+  flex-direction: column;
+  background: var(--um-bg);
+  color: var(--um-fg);
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+  font-size: 16px;
+  line-height: 1.25;
+}
+/* Black on the dark theme: easy on the eyes at night and on an OLED battery. */
+[data-bs-theme='dark'] .um {
+  --um-bg: #000000;
+  --um-fg: #f8f9fa;
+  --um-muted: #adb5bd;
+  --um-line: #495057;
+  --um-tile: #16191c;
+  --um-tile-line: #2b3035;
+  --um-accent: #6ea8fe;
+  --um-accent-fg: #000000;
+  --um-scrim: rgba(0, 0, 0, 0.72);
+  --um-sheet: #16191c;
+  --um-spent: #868e96;
+  --um-toast-bg: #f8f9fa;
+  --um-toast-fg: #000000;
+}
+html.use-mode body::before {
+  display: none;
+}
+/* On a wide screen (the website on a computer or tablet) the rows stay phone width. */
+.um > .um-top,
+.um > .um-area,
+.um > .um-bottom {
+  width: 100%;
+  max-width: 720px;
+  align-self: center;
+}
+.um button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: left;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.um button:focus-visible {
+  outline: 3px solid var(--um-accent);
+  outline-offset: -3px;
+}
+
+.um-top {
+  height: 44px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--um-line);
+}
+.um-top .um-ico {
+  width: 48px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--um-muted);
+  text-align: center;
+}
+.um-top .um-ico svg {
+  width: 22px;
+  height: 22px;
+}
+.um-top .um-ttl {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.um-top .um-ttl small {
+  font-weight: 400;
+  color: var(--um-muted);
+  font-size: 13px;
+}
+
+.um-area {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.um-cols {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 6px;
+  padding: 0 6px;
+  overflow-y: auto;
+  align-content: start;
+  overscroll-behavior: contain;
+}
+.um-cols.one {
+  grid-template-columns: 1fr;
+}
+.um-col {
+  min-width: 0;
+}
+.um-colhead {
+  height: 24px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 4px 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  position: sticky;
+  top: 0;
+  background: var(--um-bg);
+  z-index: 1;
+  white-space: nowrap;
+}
+.um-colhead small {
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--um-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.um-empty {
+  padding: 24px 12px;
+  color: var(--um-muted);
+  text-align: center;
+}
+
+/* The mark for what brings a use back: a filled square with a heart is per Life, an outlined square with an arrow is per Refresh. */
+.um-ic {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  flex: none;
+}
+.um-ic svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+  display: block;
+}
+.um-ic.life {
+  background: var(--um-fg);
+  color: var(--um-bg);
+}
+.um-ic.refresh {
+  border: 1.5px solid var(--um-fg);
+  color: var(--um-fg);
+}
+.um-colhead .um-ic {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  align-self: center;
+}
+.um-colhead .um-ic svg {
+  width: 10px;
+  height: 10px;
+}
+
+/* One ability. Line 1: name and uses left. Line 2: range, strips, Charge. Line 3: the first words of the incantation and how many times. */
+.um .um-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 6px;
+  align-content: center;
+  width: 100%;
+  min-height: var(--um-rowh, 48px);
+  padding: 1px 8px;
+  margin: 0 0 3px;
+  position: relative;
+  overflow: hidden;
+  background: var(--um-tile);
+  border: 1px solid var(--um-tile-line);
+  border-radius: 8px;
+}
+.um-row .um-nm {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 16px;
+  line-height: 17px;
+  font-weight: 600;
+  overflow-wrap: break-word;
+}
+.um-row.long .um-nm {
+  font-size: 15px;
+}
+.um-row .um-pips,
+.um-row .um-num {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  margin-top: 1px;
+}
+.um-row .um-meta {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  line-height: 13px;
+  color: var(--um-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.um-meta .rg {
+  color: var(--um-fg);
+  font-weight: 600;
+}
+.um-row .um-cue {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  font-size: 12px;
+  line-height: 13px;
+}
+.um-cue .q {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.um-cue .q.plain {
+  color: var(--um-muted);
+}
+.um-cue .rp {
+  flex: none;
+  font-weight: 700;
+}
+.um-sw {
+  display: inline-block;
+  width: 10px;
+  height: 6px;
+  border: 1px solid var(--um-fg);
+  margin-right: 2px;
+  vertical-align: 1px;
+}
+.um-sw:last-of-type {
+  margin-right: 3px;
+}
+
+/* Row height decides how many lines show (UseMode.tsx sets these classes). */
+.um:not(.full) .um-row .um-cue {
+  display: none;
+}
+.um.tall .um-row .um-cue .q {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.um:not(.tall):not(.incfull) .um-row.wrapped .um-cue {
+  display: none;
+}
+.um:not(.incfull) .um-row.wrapped .um-nm {
+  line-height: 16px;
+}
+.um.tall .um-row.wrapped .um-cue .q {
+  -webkit-line-clamp: 1;
+}
+.um.compact .um-row.wrapped .um-meta {
+  display: none;
+}
+.um.incfull .um-row .um-cue .q {
+  white-space: pre-line;
+  display: block;
+  overflow: visible;
+}
+.um.incfull .um-row {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.um.big .um-row {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.um.big .um-row .um-nm {
+  font-size: 18px;
+  line-height: 20px;
+}
+.um.big .um-row .um-meta {
+  font-size: 13px;
+  line-height: 16px;
+}
+.um.big .um-row .um-cue {
+  font-size: 14px;
+  line-height: 17px;
+}
+.um.big .um-row .um-pip {
+  width: 17px;
+  height: 17px;
+}
+.um.big .um-row.wrapped .um-nm {
+  line-height: 18px;
+}
+
+.um .um-row.spent {
+  background: transparent;
+}
+.um-row.spent .um-nm,
+.um-row.spent .um-cue .q,
+.um-row.spent .um-cue .rp,
+.um-row.spent .um-meta .rg {
+  color: var(--um-spent);
+}
+.um-row.spent .um-meta .chg {
+  color: var(--um-fg);
+  font-weight: 700;
+}
+
+.um-pips {
+  flex: none;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.um-pip {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 2px solid var(--um-fg);
+}
+.um-pip.on {
+  background: var(--um-fg);
+}
+.um-pip.off {
+  border-color: var(--um-spent);
+}
+.um-num {
+  flex: none;
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  line-height: 17px;
+  white-space: nowrap;
+}
+.um-num b {
+  font-size: 17px;
+}
+.um-num i {
+  font-style: normal;
+  font-size: 11px;
+  color: var(--um-muted);
+}
+
+.um-strip {
+  flex: none;
+  border-top: 1px solid var(--um-line);
+  padding: 5px 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  max-height: 40%;
+  overflow-y: auto;
+}
+.um .um-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 1px 10px;
+  border: 1px solid var(--um-line);
+  border-radius: 16px;
+  font-size: 13.5px;
+}
+.um-chip b {
+  font-weight: 600;
+}
+.um-chip .cnt {
+  color: var(--um-muted);
+  font-size: 13px;
+}
+.um .um-chip.plain {
+  border-style: dashed;
+}
+.um-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid var(--um-fg);
+  flex: none;
+}
+
+.um-bottom {
+  flex: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 6px;
+  border-top: 1px solid var(--um-line);
+}
+.um-bottom.one {
+  grid-template-columns: 1fr;
+}
+.um .um-reset {
+  height: 64px;
+  border: 2px solid var(--um-fg);
+  border-radius: 12px;
+  padding: 0 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+.um-reset b {
+  font-size: 19px;
+  line-height: 1.1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.um-reset small {
+  font-size: 12px;
+  color: var(--um-muted);
+  margin-top: 2px;
+}
+.um-reset em {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  font-style: normal;
+  font-size: 12px;
+  color: var(--um-muted);
+}
+.um .um-reset.armed {
+  background: var(--um-arm);
+  color: var(--um-arm-fg);
+  border-color: var(--um-arm);
+}
+.um-reset.armed small,
+.um-reset.armed em {
+  color: var(--um-arm-fg);
+}
+.um-reset.armed .um-ic {
+  display: none;
+}
+
+/* An opened ability: a bar that sits exactly over its row, with the details above or below it. */
+.um-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--um-scrim);
+  z-index: 5;
+}
+.um-card {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  background: var(--um-sheet);
+  border: 2px solid var(--um-accent);
+  overflow: hidden;
+}
+.um-card.up {
+  flex-direction: column-reverse;
+}
+.um .um-act {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 4px 12px;
+  background: var(--um-accent);
+  color: var(--um-accent-fg);
+  width: 100%;
+}
+.um-act .t {
+  flex: 1;
+  min-width: 0;
+}
+.um-act .t b {
+  display: block;
+  font-size: 17px;
+  line-height: 1.1;
+}
+.um-act .t small {
+  display: block;
+  font-size: 13px;
+  margin-top: 2px;
+}
+.um-act .um-pip {
+  border-color: var(--um-accent-fg);
+}
+.um-act .um-pip.on {
+  background: var(--um-accent-fg);
+}
+.um-act .um-pip.off {
+  border-color: var(--um-accent-fg);
+  opacity: 0.5;
+}
+.um-act .um-num i {
+  color: var(--um-accent-fg);
+}
+.um .um-act.none {
+  background: var(--um-tile);
+  color: var(--um-fg);
+}
+.um-act.none .um-pip {
+  border-color: var(--um-fg);
+  opacity: 1;
+}
+.um-act.none .um-pip.on {
+  background: var(--um-fg);
+}
+.um-act.none .um-pip.off {
+  border-color: var(--um-spent);
+}
+.um-act.none .um-num i {
+  color: var(--um-muted);
+}
+.um-det {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+.um-det .um-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.um-det .um-kind {
+  font-size: 13px;
+  color: var(--um-muted);
+}
+.um-det .um-say {
+  font-size: 21px;
+  line-height: 1.25;
+  font-weight: 600;
+  margin: 6px 0 8px;
+  white-space: pre-line;
+}
+.um-det .um-say.multi {
+  font-size: 17px;
+}
+.um-det .um-say .last {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.um-det p {
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.um-det .um-chgbox {
+  border-top: 1px solid var(--um-line);
+  margin-top: 8px;
+  padding-top: 8px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.um-chgbox .q {
+  display: block;
+  font-style: italic;
+  margin-top: 4px;
+  white-space: pre-line;
+}
+.um-det .um-btns {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.um .um-btns button,
+.um .um-wide {
+  min-height: 48px;
+  padding: 0 14px;
+  border: 2px solid var(--um-fg);
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+.um .um-btns .grow {
+  flex: 1;
+}
+
+.um-toast {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  z-index: 8;
+  background: var(--um-toast-bg);
+  color: var(--um-toast-fg);
+  border-radius: 10px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 6px 0 14px;
+  font-size: 15px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+.um-toast span {
+  flex: 1;
+}
+.um .um-toast button {
+  color: var(--um-toast-fg);
+  font-weight: 700;
+  text-decoration: underline;
+  min-height: 48px;
+  padding: 0 12px;
+  font-size: 15px;
+}
+
+/* The options for this list, and the new game question. */
+.um-sheetwrap {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  background: var(--um-scrim);
+  display: flex;
+  align-items: flex-end;
+}
+.um-sheet {
+  width: 100%;
+  background: var(--um-sheet);
+  border-top: 2px solid var(--um-line);
+  border-radius: 16px 16px 0 0;
+  padding: 12px 14px 14px;
+  max-height: 88%;
+  overflow-y: auto;
+}
+.um-sheetwrap.center {
+  align-items: center;
+  padding: 16px;
+}
+.um-sheetwrap.center .um-sheet {
+  border: 2px solid var(--um-line);
+  border-radius: 16px;
+}
+.um-sheet h2 {
+  margin: 0 0 2px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.um-sheet .sub {
+  font-size: 13px;
+  color: var(--um-muted);
+  margin: 0 0 10px;
+}
+.um-opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 56px;
+  border-top: 1px solid var(--um-line);
+  font-size: 15px;
+}
+.um-seg {
+  display: inline-flex;
+  border: 2px solid var(--um-fg);
+  border-radius: 10px;
+  overflow: hidden;
+  flex: none;
+}
+.um .um-seg button {
+  min-height: 40px;
+  padding: 0 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.um .um-seg button[aria-pressed='true'] {
+  background: var(--um-fg);
+  color: var(--um-bg);
+}
+.um .um-wide {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+.um .um-wide.primary {
+  background: var(--um-fg);
+  color: var(--um-bg);
+}
+.um .um-link {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  text-align: center;
+  text-decoration: underline;
+  color: var(--um-muted);
+  font-size: 14px;
+}

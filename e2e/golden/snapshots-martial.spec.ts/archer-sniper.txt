@@ -32,6 +32,7 @@ show type/school
 show incantation
 show strips/materials
 show range
+Use
 Edit
 Class: Archer
 Armor: 2pts
