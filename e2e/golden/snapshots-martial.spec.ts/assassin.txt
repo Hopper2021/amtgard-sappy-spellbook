@@ -7,6 +7,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -33,6 +34,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -64,6 +66,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -98,6 +101,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -137,6 +141,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -175,6 +180,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -218,6 +224,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -260,6 +267,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -307,6 +315,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -353,6 +362,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -404,6 +414,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts
@@ -460,6 +471,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Assassin
 Armor: 2pts

@@ -25,6 +25,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Barbarian
 Armor: 3pts

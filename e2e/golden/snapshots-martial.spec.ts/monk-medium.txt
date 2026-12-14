@@ -26,6 +26,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Monk
 Armor: None due to Medium

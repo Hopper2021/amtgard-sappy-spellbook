@@ -988,6 +988,9 @@ const SpellListDetails = () => {
           <Button variant="outline-primary" onClick={() => navigate(`/use/${spellList.id}`, { state: { fromList: true } })}>
             Use
           </Button>
+          <Button variant="outline-primary" onClick={() => navigate(`/print/${spellList.id}`)}>
+            Print
+          </Button>
           <Button
             onClick={() =>
               isMartialClass

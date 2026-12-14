@@ -7,6 +7,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -31,6 +32,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -55,6 +57,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -83,6 +86,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -111,6 +115,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -143,6 +148,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -175,6 +181,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -211,6 +218,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -247,6 +255,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -287,6 +296,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -327,6 +337,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts
@@ -377,6 +388,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Paladin
 Armor: 4pts

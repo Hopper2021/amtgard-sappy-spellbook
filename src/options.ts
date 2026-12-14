@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { DEFAULT_PRINT_OPTIONS, PrintOptions, SIZE_ORDER, Show, defaultPaper } from './print.ts'
 
 // The player's options, saved under one localStorage key. "general" holds
 // app-wide settings. Use mode and print add their own sections, and "lists"
@@ -27,6 +28,8 @@ export type GeneralOptions = {
   use: UseOptions
   /** In the Android app, use mode shows over the lock screen, so the power button brings it back. */
   overLockScreen: boolean
+  /** The print screen's choices, kept for next time. */
+  print: PrintOptions
 }
 
 export type ListOverrides = { use?: Partial<UseOptions> } & Record<string, unknown>
@@ -44,7 +47,7 @@ export const DEFAULT_USE_OPTIONS: UseOptions = { incantation: 'cue', facts: true
 
 export const DEFAULT_OPTIONS: Options = {
   version: 1,
-  general: { theme: 'phone', use: DEFAULT_USE_OPTIONS, overLockScreen: true },
+  general: { theme: 'phone', use: DEFAULT_USE_OPTIONS, overLockScreen: true, print: DEFAULT_PRINT_OPTIONS },
   lists: {},
 }
 
@@ -59,6 +62,26 @@ export function validUseOptions(value: unknown): Partial<UseOptions> {
   if (['level', 'az'].includes(value.order)) out.order = value.order
   if (typeof value.rules === 'boolean') out.rules = value.rules
   return out
+}
+
+/** Keeps the print options that are set to something valid, with the paper for this region otherwise. */
+export function validPrintOptions(value: unknown): PrintOptions {
+  const v = isObject(value) ? value : {}
+  const show = (choice: unknown): Show => (choice === 'on' || choice === 'off' ? choice : 'auto')
+  return {
+    size: SIZE_ORDER.includes(v.size) ? v.size : DEFAULT_PRINT_OPTIONS.size,
+    paper: v.paper === 'letter' || v.paper === 'a4' ? v.paper : defaultPaper(),
+    output: v.output === 'card' ? 'card' : 'cut',
+    incantations: show(v.incantations),
+    materials: show(v.materials),
+    kind: show(v.kind),
+    rules: show(v.rules),
+    charge: v.charge !== false,
+    uses: v.uses === 'number' ? 'number' : 'circles',
+    textSize: v.textSize === 'smaller' || v.textSize === 'larger' ? v.textSize : 'auto',
+    copies: v.copies === 'fill' ? 'fill' : 'one',
+    colour: v.colour === true,
+  }
 }
 
 function isObject(value: unknown): value is Record<string, any> {
@@ -82,6 +105,7 @@ export function readOptions(): Options {
       theme: THEMES.includes(general.theme) ? general.theme : DEFAULT_OPTIONS.general.theme,
       use: { ...DEFAULT_USE_OPTIONS, ...validUseOptions(general.use) },
       overLockScreen: typeof general.overLockScreen === 'boolean' ? general.overLockScreen : DEFAULT_OPTIONS.general.overLockScreen,
+      print: validPrintOptions(general.print),
     },
     lists: Object.fromEntries(
       Object.entries(lists)
@@ -117,6 +141,11 @@ export function clearListUseOptions(listId: number) {
     const { use: _cleared, ...rest } = own
     return { ...options, lists: { ...options.lists, [String(listId)]: rest } }
   })
+}
+
+/** Remembers one print choice for next time. */
+export function setPrintOption<K extends keyof PrintOptions>(key: K, value: PrintOptions[K]) {
+  updateOptions(options => ({ ...options, general: { ...options.general, print: { ...options.general.print, [key]: value } } }))
 }
 
 /** Sets one default use option for every list. */

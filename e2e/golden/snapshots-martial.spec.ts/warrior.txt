@@ -7,6 +7,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -29,6 +30,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -51,6 +53,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -77,6 +80,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -103,6 +107,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -133,6 +138,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -163,6 +169,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -197,6 +204,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -231,6 +239,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -269,6 +278,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -307,6 +317,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts
@@ -355,6 +366,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Warrior
 Armor: 6pts

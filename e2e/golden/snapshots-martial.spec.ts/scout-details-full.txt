@@ -5,6 +5,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Scout
 Armor: 3pts

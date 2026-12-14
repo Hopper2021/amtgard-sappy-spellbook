@@ -10,6 +10,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Wizard
 Points Remaining...

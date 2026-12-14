@@ -7,6 +7,7 @@ import { Capacitor, registerPlugin } from '@capacitor/core'
 // phone's own business.
 
 type SwiftgardDevice = {
+  print(options: { html: string; name: string; media: string }): Promise<void>
   keepScreenOn(options: { on: boolean }): Promise<void>
   showOverLockScreen(options: { on: boolean }): Promise<void>
   vibrate(options: { ms: number }): Promise<void>
@@ -59,6 +60,19 @@ export function showOverLockScreen(on: boolean) {
 
 /** True in the Android app, where use mode can show over the lock screen. */
 export const canShowOverLockScreen = native
+
+/** True in the Android app, where printing goes through Android's print dialog. */
+export const printsNatively = native
+
+/**
+ * Opens Android's print dialog for a finished document, with the paper
+ * chosen (letter, a4, wallet, 3x5 or 4x6). Android WebView has no
+ * window.print(), so the app's plugin prints from a WebView of its own.
+ */
+export function printNatively(html: string, name: string, media: string): Promise<void> {
+  if (!plugin) return Promise.reject(new Error('Printing through the app needs the Android app'))
+  return plugin.print({ html, name, media })
+}
 
 /** A short buzz. Only Refresh, Respawn and New game use it. */
 export function buzz(ms = 40) {

@@ -36,6 +36,7 @@ show incantation
 show strips/materials
 show range
 Use
+Print
 Edit
 Class: Archer
 Armor: 2pts
