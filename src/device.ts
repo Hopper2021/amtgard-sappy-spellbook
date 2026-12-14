@@ -8,6 +8,8 @@ import { Capacitor, registerPlugin } from '@capacitor/core'
 
 type SwiftgardDevice = {
   print(options: { html: string; name: string; media: string }): Promise<void>
+  share(options: { text: string; title: string; subject?: string }): Promise<void>
+  saveFile(options: { name: string; text: string }): Promise<{ saved: boolean }>
   keepScreenOn(options: { on: boolean }): Promise<void>
   showOverLockScreen(options: { on: boolean }): Promise<void>
   vibrate(options: { ms: number }): Promise<void>
@@ -72,6 +74,45 @@ export const printsNatively = native
 export function printNatively(html: string, name: string, media: string): Promise<void> {
   if (!plugin) return Promise.reject(new Error('Printing through the app needs the Android app'))
   return plugin.print({ html, name, media })
+}
+
+/**
+ * Opens a share sheet for a link: Android's own in the app, the browser's
+ * where it has one. Returns false where there is none (most desktop browsers).
+ */
+export async function shareText(text: string, title: string, subject?: string): Promise<boolean> {
+  if (plugin) {
+    await plugin.share({ text, title, subject })
+    return true
+  }
+  if (typeof navigator.share !== 'function') return false
+  try {
+    await navigator.share({ title: subject, url: text })
+  } catch {
+    // Closing the share sheet is not an error.
+  }
+  return true
+}
+
+/** True where shareText has a share sheet to open. */
+export const canShareText = () => !!plugin || typeof navigator.share === 'function'
+
+/**
+ * Saves text as a file. In the app the player picks where with Android's file
+ * picker; on the website the browser downloads it. Returns false if the
+ * picker was closed.
+ */
+export async function saveTextFile(name: string, text: string): Promise<boolean> {
+  if (plugin) return (await plugin.saveFile({ name, text })).saved
+  const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }))
+  const link = document.createElement('a')
+  link.href = url
+  link.download = name
+  document.body.appendChild(link)
+  link.click()
+  link.remove()
+  setTimeout(() => URL.revokeObjectURL(url), 10_000)
+  return true
 }
 
 /** A short buzz. Only Refresh, Respawn and New game use it. */

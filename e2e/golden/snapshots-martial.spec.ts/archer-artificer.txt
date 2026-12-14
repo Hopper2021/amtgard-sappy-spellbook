@@ -37,6 +37,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Archer
 Armor: 2pts

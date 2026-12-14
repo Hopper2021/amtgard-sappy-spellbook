@@ -991,6 +991,9 @@ const SpellListDetails = () => {
           <Button variant="outline-primary" onClick={() => navigate(`/print/${spellList.id}`)}>
             Print
           </Button>
+          <Button variant="outline-primary" onClick={() => navigate(`/shareList/${spellList.id}`)}>
+            Share
+          </Button>
           <Button
             onClick={() =>
               isMartialClass

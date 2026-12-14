@@ -8,6 +8,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -33,6 +34,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -58,6 +60,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -87,6 +90,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -116,6 +120,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -149,6 +154,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -182,6 +188,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -219,6 +226,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -256,6 +264,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -297,6 +306,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -338,6 +348,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt
@@ -389,6 +400,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Monk
 Armor: 1pt

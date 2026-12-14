@@ -9,6 +9,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Healer
 Points Remaining...

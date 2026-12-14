@@ -8,6 +8,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -35,6 +36,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -67,6 +69,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -102,6 +105,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -142,6 +146,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -181,6 +186,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -225,6 +231,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -268,6 +275,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -316,6 +324,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -363,6 +372,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -415,6 +425,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts
@@ -472,6 +483,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Assassin
 Armor: 2pts

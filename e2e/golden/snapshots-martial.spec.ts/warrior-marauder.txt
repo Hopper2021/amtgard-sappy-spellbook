@@ -24,6 +24,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Warrior
 Armor: 4pts

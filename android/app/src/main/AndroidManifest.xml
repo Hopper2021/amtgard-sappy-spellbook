@@ -22,6 +22,16 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
+            <!-- Share links for one list (src/shareLists.ts) open the app.
+                 public/.well-known/assetlinks.json on swiftgard.com lets
+                 Android open them without asking. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="swiftgard.com" android:pathPrefix="/s/" />
+            </intent-filter>
+
         </activity>
 
         <provider

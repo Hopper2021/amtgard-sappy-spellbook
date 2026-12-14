@@ -25,6 +25,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Anti-Paladin
 Armor: 4pts

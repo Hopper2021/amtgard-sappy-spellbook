@@ -8,6 +8,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -33,6 +34,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -58,6 +60,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -89,6 +92,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -120,6 +124,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -157,6 +162,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -194,6 +200,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -239,6 +246,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -284,6 +292,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -335,6 +344,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -386,6 +396,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts
@@ -447,6 +458,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Scout
 Armor: 3pts

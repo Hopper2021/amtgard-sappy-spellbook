@@ -3,6 +3,7 @@ import { App } from '@capacitor/app'
 import { onThemeChange, Theme } from './theme.ts'
 import { handleBackButton } from './backButton.ts'
 import { keepScreenOn, showOverLockScreen } from './device.ts'
+import { payloadFromLink } from './shareLists.ts'
 
 // Use mode hides the blue header, so the status bar sits on the page there.
 let statusBarOnPage = false
@@ -30,6 +31,19 @@ export function setUpNativeApp() {
     if (handleBackButton()) return
     if (canGoBack) window.history.back()
     else App.minimizeApp()
+  })
+
+  // A share link (https://swiftgard.com/s/#...) opens the app when it is
+  // installed (the App Link in AndroidManifest.xml). Opened with the app
+  // closed, the link takes the place of the first screen; opened while the
+  // app is running, it is a new screen, so back returns to where the player was.
+  App.getLaunchUrl().then(launch => {
+    const payload = launch?.url ? payloadFromLink(launch.url) : null
+    if (payload) window.location.replace(`#/share/${payload}`)
+  })
+  App.addListener('appUrlOpen', ({ url }) => {
+    const payload = payloadFromLink(url)
+    if (payload) window.location.hash = `#/share/${payload}`
   })
 
   // The app draws under the status and navigation bars (public/index.html asks

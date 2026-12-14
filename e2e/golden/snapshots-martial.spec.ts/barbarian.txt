@@ -8,6 +8,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -35,6 +36,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -62,6 +64,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -93,6 +96,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -124,6 +128,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -159,6 +164,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -194,6 +200,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -233,6 +240,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -272,6 +280,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -315,6 +324,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -358,6 +368,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -411,6 +422,7 @@ show strips/materials
 show range
 Use
 Print
+Share
 Edit
 Class: Barbarian
 Armor: 3pts

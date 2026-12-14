@@ -2,6 +2,8 @@ package com.swiftgard.app;
 
 import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Build;
 import android.os.VibrationEffect;
 import android.os.Vibrator;
@@ -12,18 +14,23 @@ import android.print.PrintManager;
 import android.view.WindowManager;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import androidx.activity.result.ActivityResult;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
+import com.getcapacitor.annotation.ActivityCallback;
 import com.getcapacitor.annotation.CapacitorPlugin;
+import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
 
 /**
  * What use mode needs from the phone (src/device.ts calls it): keep the screen
  * on, show over the lock screen so the power button brings use mode back
  * without unlocking, and a short vibration for Refresh, Respawn and New game.
  * It also prints print mode's cards, since Android WebView has no
- * window.print().
+ * window.print(), and moves lists: Android's share sheet for a list's share
+ * link, and saving every list to a file the player picks (src/shareLists.ts).
  */
 @CapacitorPlugin(name = "SwiftgardDevice")
 public class SwiftgardDevicePlugin extends Plugin {
@@ -69,6 +76,62 @@ public class SwiftgardDevicePlugin extends Plugin {
             view.loadDataWithBaseURL(null, html, "text/html", "UTF-8", null);
             printView = view;
         });
+    }
+
+    /** Android's share sheet for a piece of text, such as a list's share link. */
+    @PluginMethod
+    public void share(PluginCall call) {
+        String text = call.getString("text");
+        if (text == null) {
+            call.reject("Nothing to share");
+            return;
+        }
+        Intent send = new Intent(Intent.ACTION_SEND);
+        send.setType("text/plain");
+        send.putExtra(Intent.EXTRA_TEXT, text);
+        String subject = call.getString("subject");
+        if (subject != null) send.putExtra(Intent.EXTRA_SUBJECT, subject);
+        getActivity().startActivity(Intent.createChooser(send, call.getString("title", "Share")));
+        call.resolve();
+    }
+
+    /**
+     * Saves text to a file the player names and places with Android's file
+     * picker. Resolves with saved: false when the picker is closed.
+     */
+    @PluginMethod
+    public void saveFile(PluginCall call) {
+        if (call.getString("text") == null) {
+            call.reject("Nothing to save");
+            return;
+        }
+        Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+        intent.addCategory(Intent.CATEGORY_OPENABLE);
+        intent.setType("application/json");
+        intent.putExtra(Intent.EXTRA_TITLE, call.getString("name", "swiftgard-lists.json"));
+        startActivityForResult(call, intent, "fileChosen");
+    }
+
+    @ActivityCallback
+    private void fileChosen(PluginCall call, ActivityResult result) {
+        if (call == null) return;
+        JSObject answer = new JSObject();
+        Intent data = result.getData();
+        Uri uri = data == null ? null : data.getData();
+        if (result.getResultCode() != Activity.RESULT_OK || uri == null) {
+            answer.put("saved", false);
+            call.resolve(answer);
+            return;
+        }
+        try (OutputStream out = getContext().getContentResolver().openOutputStream(uri, "wt")) {
+            if (out == null) throw new java.io.IOException("No stream for " + uri);
+            out.write(call.getString("text", "").getBytes(StandardCharsets.UTF_8));
+        } catch (Exception e) {
+            call.reject("The file could not be written", e);
+            return;
+        }
+        answer.put("saved", true);
+        call.resolve(answer);
     }
 
     private static PrintAttributes.MediaSize mediaSize(String media) {
