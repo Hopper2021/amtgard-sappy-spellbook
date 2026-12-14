@@ -55,6 +55,31 @@ body::before {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
+/*
+ * A spell on the list view: "4x" hangs at the left and every wrapped line starts
+ * under the spell name. The count box sets the gap, so the space after it (kept
+ * for the page text) takes no width.
+ */
+.spell-line,
+.row > .spell-line {
+  padding-left: calc(var(--bs-gutter-x, 1.5rem) * 0.5 + 1.9em);
+  text-indent: -1.9em;
+}
+
+.spell-line .spell-count {
+  display: inline-block;
+  width: 1.9em;
+  text-indent: 0;
+}
+
+.spell-line .spell-gap {
+  font-size: 0;
+}
+
+.spell-line div {
+  text-indent: 0;
+}
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;

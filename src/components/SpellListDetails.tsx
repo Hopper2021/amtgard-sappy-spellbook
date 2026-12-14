@@ -1182,8 +1182,9 @@ const SpellListDetails = () => {
                 return (
                   <>
                   <Row key={index} className="m-0">
-                    <div >
-                      {!isMartialClass && <span>{spell.purchased}x </span>}
+                    {/* spell-line (src/index.css): the count hangs at the left and wrapped lines start under the name. */}
+                    <div className={isMartialClass ? undefined : 'spell-line'}>
+                      {!isMartialClass && <span className="spell-count">{spell.purchased}x</span>}
                       <span
                         style={{ textDecoration: 'underline', color: isPickTwoOfThree && spell.chosen ? 'green' : undefined}}
                         className={isPickOne || isOptional || isPickTwoOfThree ? 'ms-3' : ''}
@@ -1193,7 +1194,7 @@ const SpellListDetails = () => {
                             Spell chosen:
                           </span>
                         )}
-                        {' '}{spellName}
+                        <span className={isMartialClass ? undefined : 'spell-gap'}>{' '}</span>{spellName}
                       </span>
                       <span style={{ color: isPickTwoOfThree && spell.chosen ? 'green' : undefined }}>
                         {spellExperienced ? '(Exp)' : ''}

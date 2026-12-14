@@ -920,8 +920,9 @@ const LegacySpellListDetails = () => {
 
                 return (
                   <Row key={index} className="m-0">
-                    <div >
-                      {!isMartialClass && <span>{spell.purchased}x </span>}
+                    {/* spell-line (src/index.css): the count hangs at the left and wrapped lines start under the name. */}
+                    <div className={isMartialClass ? undefined : 'spell-line'}>
+                      {!isMartialClass && <><span className="spell-count">{spell.purchased}x</span><span className="spell-gap">{' '}</span></>}
                         <span
                           style={{
                             textDecoration: 'underline',
