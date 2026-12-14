@@ -7,17 +7,6 @@ import { IS_APK } from '../appConstants'
 
 const HeaderBar = () => {
   const navigate = useNavigate()
-  const currentSetting = localStorage.getItem('enableTips')
-
-  const changeTipsSettings = () => {
-    if (currentSetting === 'true') {
-      localStorage.setItem('enableTips', 'false')
-    } else {
-      localStorage.setItem('enableTips', 'true')
-    }
-
-    window.location.reload()
-  }
 
   return (
     <>
@@ -42,9 +31,7 @@ const HeaderBar = () => {
               </Dropdown.Toggle>
               <Dropdown.Menu>
                 <Dropdown.Item onClick={() => navigate('/patchNotes')}>{IS_APK ? 'Patch Notes' : 'Download App'}</Dropdown.Item>
-                <Dropdown.Item onClick={() => changeTipsSettings()}>
-                  {currentSetting === 'true' ? 'Disable' : 'Enable'} Tips
-                </Dropdown.Item>
+                <Dropdown.Item onClick={() => navigate('/options')}>Options</Dropdown.Item>
                 <Dropdown.Item onClick={() => navigate('/bugsAndFeatures')}>Bug reporting</Dropdown.Item>
               </Dropdown.Menu>
             </Dropdown>

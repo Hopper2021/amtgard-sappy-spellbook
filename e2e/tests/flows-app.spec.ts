@@ -23,19 +23,26 @@ test.describe('tips', () => {
     await expect(page.locator('.alert')).toHaveCount(0)
   })
 
-  test('the menu turns tips off and on, and the setting is remembered', async ({ page }) => {
+  test('Options turns tips off and on, and the setting is remembered', async ({ page }) => {
     await seedAndOpen(page, [], '/', { tips: true })
     await menu(page).click()
-    await page.getByRole('button', { name: 'Disable Tips' }).click()
+    await page.getByRole('button', { name: 'Options' }).click()
+    await expect(page).toHaveURL(/#\/options$/)
+    const showTips = page.getByLabel('Show tips')
+    await expect(showTips).toBeChecked()
+    await showTips.uncheck()
+    expect(await page.evaluate(() => localStorage.getItem('enableTips'))).toBe('false')
+    await page.getByRole('link', { name: 'Swiftgard' }).click()
     await expect(page.locator('nav.navbar')).toBeVisible()
     await expect(page.locator('.alert')).toHaveCount(0)
-    expect(await page.evaluate(() => localStorage.getItem('enableTips'))).toBe('false')
     await page.reload()
     await expect(page.locator('.alert')).toHaveCount(0)
-    await menu(page).click()
-    await page.getByRole('button', { name: 'Enable Tips' }).click()
-    await expect(page.locator('.alert')).toBeVisible()
+    await open(page, '/options')
+    await expect(page.getByLabel('Show tips')).not.toBeChecked()
+    await page.getByLabel('Show tips').check()
     expect(await page.evaluate(() => localStorage.getItem('enableTips'))).toBe('true')
+    await open(page, '/')
+    await expect(page.locator('.alert')).toBeVisible()
   })
 })
 
@@ -114,7 +121,7 @@ test.describe('navigation', () => {
     await expect(listRow(page, 'Songs')).toBeVisible()
   })
 
-  for (const route of ['/', '/createList', '/listDetails/1', '/editList/1', '/modifyList/1', '/listDetails/2', '/editMartialList/2', '/modifyList/2', '/patchNotes', '/bugsAndFeatures']) {
+  for (const route of ['/', '/createList', '/listDetails/1', '/editList/1', '/modifyList/1', '/listDetails/2', '/editMartialList/2', '/modifyList/2', '/patchNotes', '/bugsAndFeatures', '/options']) {
     test(`direct link to ${route} opens without errors`, async ({ page }) => {
       const errors = trackErrors(page)
       await seedAndOpen(page, [emptyCasterList(1, 'Healer', 3, false), newMartialList(2, 'Assassin', 6, true)], route)

@@ -12,6 +12,16 @@
       if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) {
         document.querySelector('meta[name=viewport]').setAttribute('content', 'width=device-width, initial-scale=1, viewport-fit=cover')
       }
+      // Light or dark before anything draws, so a dark phone sees no white
+      // flash. src/theme.ts makes the same choice and keeps it up to date.
+      try {
+        var savedOptions = JSON.parse(localStorage.getItem('swiftgardOptions') || 'null')
+        var themeChoice = savedOptions && savedOptions.general && savedOptions.general.theme
+        var dark = themeChoice === 'dark' || (themeChoice !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.setAttribute('data-bs-theme', dark ? 'dark' : 'light')
+      } catch (e) {
+        document.documentElement.setAttribute('data-bs-theme', 'light')
+      }
     </script>
     <meta name="theme-color" content="#000000" />
     <meta

@@ -8,8 +8,10 @@ import { HashRouter } from 'react-router-dom'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import { repairSavedLists } from './savedLists.ts'
 import { setUpNativeApp } from './nativeApp.ts'
+import { setUpTheme } from './theme.ts'
 
 repairSavedLists()
+setUpTheme()
 setUpNativeApp()
 
 const root = ReactDOM.createRoot(document.getElementById('root'))

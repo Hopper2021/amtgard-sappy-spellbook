@@ -34,13 +34,12 @@ Amtgard is a game that requires players to choose a class and build an ability o
 ### Extra features
 
 The three dot menu offers a few extra features:
-- The ability to turn off helpful tips if they no longer need them.
+- Options, to choose a light or dark theme (or follow the phone's) and to turn off helpful tips once they are no longer needed.
 - A patch notes page to reference to see the changes implimented or if a bug has been addressed.
 - A bug reporting and feature request page.
 
 ### Future additions
 
-- Dark mode
 - Ability to choose between new editions as they come out.
 - Local storage items for details page check boxes to remember a user's preference to see any item checked across multiple lists.
 - Export to text/way to share lists

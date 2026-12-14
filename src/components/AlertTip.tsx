@@ -17,7 +17,7 @@ const AlertTip = ({ message }) => {
 					dismissible
 					onClose={() => setShowAlert(false)}
 					>
-					<IoMdInformationCircle size={35} className="me-1" color="blue"/>
+					<IoMdInformationCircle size={35} className="me-1" color="var(--sg-tip-icon)"/>
 					<div className="d-flex flex-column">
 						<span>{message}</span>
 						<div

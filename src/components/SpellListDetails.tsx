@@ -420,7 +420,7 @@ const SpellListDetails = () => {
           ...equipmentByClass,
           shields: 'Small shield due to Artificer',
         }
-        shieldsColor = 'green'
+        shieldsColor = 'var(--sg-chosen)'
       }
     }
     // Assassin
@@ -478,7 +478,7 @@ const SpellListDetails = () => {
           weapons: 'May wield Great Weapons and Javelins due to Hunter',
         }
         shieldsColor = 'red'
-        weaponsColor = 'green'
+        weaponsColor = 'var(--sg-chosen)'
       }
     }
     // Warrior
@@ -846,7 +846,7 @@ const SpellListDetails = () => {
 
       return (
         <Row key={sub.id} className="ms-1">
-          <span style={{ color: 'green' }}>
+          <span style={{ color: 'var(--sg-chosen)' }}>
             <span style={{ textDecoration: 'underline' }}>{fetchSpellDetails('name', sub.id) || ''}</span>
             {' '}{spellFrequency}
             {' '}{showRange && spellRange ? `(${spellRange})` : ''}
@@ -877,7 +877,7 @@ const SpellListDetails = () => {
                       marginLeft: isIndented ? 15 : 0,
                       marginBottom: 1,
                       fontStyle: 'italic',
-                      color: 'green',
+                      color: 'var(--sg-chosen)',
                     }}
                   >
                     {cleanLine}
@@ -887,7 +887,7 @@ const SpellListDetails = () => {
           </div>
           <div className="m-0">
             {showStrips && spellMaterials && (
-              <span style={{ color: 'green' }}>( {spellMaterials} )</span>
+              <span style={{ color: 'var(--sg-chosen)' }}>( {spellMaterials} )</span>
             )}
           </div>
         </Row>
@@ -967,7 +967,7 @@ const SpellListDetails = () => {
                 <span
                   style={{
                     textDecoration: 'underline',
-                    color: 'green',
+                    color: 'var(--sg-chosen)',
                     fontWeight: 600,
                   }}
                 >
@@ -1066,7 +1066,7 @@ const SpellListDetails = () => {
                             <Row className="ms-2 mb-2">
                               {chosenSpell.pickOne.map((sub, i) => (
                                 <Row key={i} className="ms-1">
-                                  <span style={{ color: 'black', textDecoration: 'underline' }}>
+                                  <span style={{ color: 'var(--bs-emphasis-color)', textDecoration: 'underline' }}>
                                     {fetchSpellDetails('name', sub.id) || ''}
                                   </span>
                                 </Row>
@@ -1186,17 +1186,17 @@ const SpellListDetails = () => {
                     <div className={isMartialClass ? undefined : 'spell-line'}>
                       {!isMartialClass && <span className="spell-count">{spell.purchased}x</span>}
                       <span
-                        style={{ textDecoration: 'underline', color: isPickTwoOfThree && spell.chosen ? 'green' : undefined}}
+                        style={{ textDecoration: 'underline', color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined}}
                         className={isPickOne || isOptional || isPickTwoOfThree ? 'ms-3' : ''}
                       >
                         {isPickTwoOfThree && spell.chosen && (
-                          <span style={{ color: 'green', fontWeight: 600 }}>
+                          <span style={{ color: 'var(--sg-chosen)', fontWeight: 600 }}>
                             Spell chosen:
                           </span>
                         )}
                         <span className={isMartialClass ? undefined : 'spell-gap'}>{' '}</span>{spellName}
                       </span>
-                      <span style={{ color: isPickTwoOfThree && spell.chosen ? 'green' : undefined }}>
+                      <span style={{ color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined }}>
                         {spellExperienced ? '(Exp)' : ''}
                         {' '}{spellFrequency.frequency}
                         {' '}{spellExtraordinary ? '(ex)' : ''}
@@ -1207,12 +1207,12 @@ const SpellListDetails = () => {
                         {' '}{showRange && spellFrequency.range ? ` (${spellFrequency.range})` : ''}
                       </span>
                       {showTypeAndSchool && 
-                        <span style={{ color: isPickTwoOfThree && spell.chosen ? 'green' : undefined}}>
+                        <span style={{ color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined}}>
                           {' '}( {spellType} )
                         </span>
                       }
                       {spellSchool && showTypeAndSchool && (
-                        <span style={{color: isPickTwoOfThree && spell.chosen ? 'green' : undefined}}>
+                        <span style={{color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined}}>
                           ( {spellSchool} )
                         </span>
                       )}
@@ -1294,7 +1294,7 @@ const SpellListDetails = () => {
         {chosenSpell ? (
           <Row className="m-0">
             <div>
-              <span style={{ textDecoration: 'underline', color: 'green', fontWeight: 600 }}>
+              <span style={{ textDecoration: 'underline', color: 'var(--sg-chosen)', fontWeight: 600 }}>
                 Spell chosen: {fetchSpellDetails('name', chosenSpell.id) || 'Unknown Spell'}
               </span>
               <span>

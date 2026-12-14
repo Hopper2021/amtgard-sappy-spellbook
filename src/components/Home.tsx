@@ -24,7 +24,6 @@ const App = () => {
   const [longPressTimeout, setLongPressTimeout] = useState<NodeJS.Timeout | null>(null)
 
   let enableTips = localStorage.getItem('enableTips')
-  // let theme = localStorage.getItem('theme')
   if (enableTips === null) {
     localStorage.setItem('enableTips', 'true')
     enableTips = 'true'

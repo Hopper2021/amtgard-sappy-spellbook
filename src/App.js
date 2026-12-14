@@ -11,6 +11,7 @@ import PatchNotes from './components/PatchNotes.tsx'
 import EditMartialList from './components/EditMartialList.tsx'
 import LegacySpellListDetails from './components/LegacySpellListDetails.tsx'
 import BugsAndFeatures from './components/BugsAndFeatures.tsx'
+import Options from './components/Options.tsx'
 
 // A list screen opened for a list that is not saved (an old bookmark, or the
 // back button after a delete) goes to the home screen.
@@ -35,6 +36,7 @@ const App = () => {
           <Route path="/editMartialList/:id" element={<SavedList><EditMartialList /></SavedList>}/>
           <Route path="/patchNotes" element={<PatchNotes />}/>
           <Route path="/bugsAndFeatures" element={<BugsAndFeatures />}/>
+          <Route path="/options" element={<Options />}/>
         </Routes>
     </>
   )

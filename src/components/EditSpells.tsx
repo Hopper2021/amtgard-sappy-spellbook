@@ -768,7 +768,7 @@ const EditSpells = () => {
                           <Button
                             style={
                               spellsByLevel.restricted
-                                ? { backgroundColor: '#f1b0b7', color: '#fff', border: 'none' }
+                                ? { backgroundColor: 'var(--sg-restricted-bg)', color: 'var(--sg-restricted-text)', border: 'none' }
                                 : { padding: 7 }
                             }
                             variant={spellsByLevel.restricted ? "danger" : "unknown"}
@@ -813,8 +813,8 @@ const EditSpells = () => {
                                 {spellName} {amountPurchased}
                               </span>
                               <span
-                                className={spellsByLevel.restricted ? 'text-white small ms-1' : 'text-secondary small'}
-                                style={{ marginLeft: 3 }}
+                                className={spellsByLevel.restricted ? 'small ms-1' : 'text-secondary small'}
+                                style={{ marginLeft: 3, color: spellsByLevel.restricted ? 'var(--sg-restricted-text)' : undefined }}
                               >
                                 (cost: {spellCost})
                               </span>

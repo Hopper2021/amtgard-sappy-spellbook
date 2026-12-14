@@ -94,8 +94,8 @@ const CreateSpellList = () => {
 								style={{
 									borderColor: 'lightgrey',
 									borderWidth: 1,
-									color: 'black',
-									backgroundColor: 'white',
+									color: 'var(--bs-emphasis-color)',
+									backgroundColor: 'var(--bs-body-bg)',
 								}}
 							>
 								{newSpellList.class}
@@ -148,7 +148,7 @@ const CreateSpellList = () => {
 								style={{
 									borderColor: 'lightgrey',
 									borderWidth: 1,
-									color: 'black',
+									color: 'var(--bs-emphasis-color)',
 								}}
 							>
 								{newSpellList.maxLevel}
@@ -207,7 +207,7 @@ const CreateSpellList = () => {
 						<Dropdown>
 						<Dropdown.Toggle
 							variant="outline-secondary"
-							style={{ borderColor: 'lightgrey', borderWidth: 1, color: 'black' }}
+							style={{ borderColor: 'lightgrey', borderWidth: 1, color: 'var(--bs-emphasis-color)' }}
 						>
 							{CURRENT_AMTGARD_VERSION_NAME}
 						</Dropdown.Toggle>

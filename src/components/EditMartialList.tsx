@@ -321,7 +321,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                 variant={isHunter && spell.chosen ? "success" : "unknown"}
                 style={
                   isHunter && spell.chosen
-                    ? { backgroundColor: '#b8e0b8', color: '#222', border: '2px solid #198754', marginBottom: 2 }
+                    ? { backgroundColor: 'var(--sg-picked-bg)', color: 'var(--sg-picked-text)', border: '2px solid var(--sg-picked-border)', marginBottom: 2 }
                     : { marginBottom: 2 }
                 }
                 className="text-start d-block w-100"
@@ -652,7 +652,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                   <Button
                     style={
                       spell.chosen
-                        ? { backgroundColor: '#b8e0b8', color: '#222', border: '2px solid #198754', padding: 7 }
+                        ? { backgroundColor: 'var(--sg-picked-bg)', color: 'var(--sg-picked-text)', border: '2px solid var(--sg-picked-border)', padding: 7 }
                         : { padding: 7 }
                     }
                     variant={spell.chosen ? "primary" : "outline-secondary"}
@@ -719,7 +719,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                               <Button
                                 style={
                                   spell.restricted
-                                    ? { backgroundColor: '#f1b0b7', color: '#fff', border: 'none' }
+                                    ? { backgroundColor: 'var(--sg-restricted-bg)', color: 'var(--sg-restricted-text)', border: 'none' }
                                     : { padding: 7 }
                                 }
                                 variant={spell.restricted ? "danger" : "unknown"}
@@ -804,7 +804,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                                 <Button
                                   style={
                                     spell.chosen
-                                      ? { backgroundColor: '#b8e0b8', color: '#222', border: '2px solid #198754', padding: 7 }
+                                      ? { backgroundColor: 'var(--sg-picked-bg)', color: 'var(--sg-picked-text)', border: '2px solid var(--sg-picked-border)', padding: 7 }
                                       : { padding: 7 }
                                   }
                                   variant={spell.chosen ? "primary" : "outline-secondary"}
@@ -874,7 +874,7 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                                         <Button
                                           style={
                                             subSpell.chosen
-                                              ? { backgroundColor: '#b8e0b8', color: '#222', border: '2px solid #198754', padding: 7 }
+                                              ? { backgroundColor: 'var(--sg-picked-bg)', color: 'var(--sg-picked-text)', border: '2px solid var(--sg-picked-border)', padding: 7 }
                                               : { padding: 7 }
                                           }
                                           variant={subSpell.chosen ? "primary" : "outline-secondary"}
@@ -1005,9 +1005,9 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                               <Button
                                 style={
                                   spell.restricted
-                                    ? { backgroundColor: '#f1b0b7', color: '#fff', border: 'none', padding: 7 }
+                                    ? { backgroundColor: 'var(--sg-restricted-bg)', color: 'var(--sg-restricted-text)', border: 'none', padding: 7 }
                                     : spell.chosen
-                                      ? { backgroundColor: '#b8e0b8', color: '#222', border: '2px solid #198754', padding: 7 }
+                                      ? { backgroundColor: 'var(--sg-picked-bg)', color: 'var(--sg-picked-text)', border: '2px solid var(--sg-picked-border)', padding: 7 }
                                       : { padding: 7 }
                                 }
                                 variant={spell.chosen ? "primary" : "outline-secondary"}
@@ -1082,9 +1082,9 @@ const [selectedSpellFrequency, setSelectedSpellFrequency] = useState<
                                 <Button
                                   style={
                                     spell.restricted
-                                      ? { backgroundColor: '#f1b0b7', color: '#fff', border: 'none', padding: 7 }
+                                      ? { backgroundColor: 'var(--sg-restricted-bg)', color: 'var(--sg-restricted-text)', border: 'none', padding: 7 }
                                       : spell.chosen
-                                        ? { backgroundColor: '#b8e0b8', color: '#222', border: '2px solid #198754', padding: 7 }
+                                        ? { backgroundColor: 'var(--sg-picked-bg)', color: 'var(--sg-picked-text)', border: '2px solid var(--sg-picked-border)', padding: 7 }
                                         : { padding: 7 }
                                     }
                                   variant={spell.chosen ? "primary" : "outline-secondary"}

@@ -8,6 +8,53 @@ body {
 }
 
 /*
+ * Colours the components set themselves (src/theme.ts picks light or dark).
+ * Light keeps the colours the app always had. Dark changes only what would be
+ * hard to read on a dark page.
+ */
+:root {
+  --sg-chosen: green;
+  --sg-picked-bg: #b8e0b8;
+  --sg-picked-text: #222;
+  --sg-picked-border: #198754;
+  --sg-restricted-bg: #f1b0b7;
+  --sg-restricted-text: #58151c;
+  --sg-tip-icon: blue;
+}
+
+[data-bs-theme='dark'] {
+  --sg-chosen: #75b798;
+  --sg-picked-bg: #1c4532;
+  --sg-picked-text: #e8f3ec;
+  --sg-picked-border: #75b798;
+  --sg-restricted-bg: #58151c;
+  --sg-restricted-text: #f1aeb5;
+  --sg-tip-icon: #6ea8fe;
+}
+
+/* The round + button is dark grey on the light page and lighter grey on the dark one. */
+[data-bs-theme='dark'] .safe-fab.btn-dark {
+  --bs-btn-bg: #495057;
+  --bs-btn-border-color: #6c757d;
+  --bs-btn-hover-bg: #5c636a;
+  --bs-btn-hover-border-color: #6c757d;
+  --bs-btn-active-bg: #6c757d;
+  --bs-btn-active-border-color: #6c757d;
+}
+
+/* Outlined dark buttons (the migration notice's "Got it") turn light on the dark page. */
+[data-bs-theme='dark'] .btn-outline-dark {
+  --bs-btn-color: #dee2e6;
+  --bs-btn-border-color: #dee2e6;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #dee2e6;
+  --bs-btn-hover-border-color: #dee2e6;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: #dee2e6;
+  --bs-btn-active-border-color: #dee2e6;
+}
+
+/*
  * The Android app draws under the status and navigation bars: public/index.html
  * asks for viewport-fit=cover there, and Android 16 does it anyway for apps that
  * target API 36. env(safe-area-inset-*) is the size of the bars, so the rules

@@ -276,7 +276,7 @@ const LegacySpellListDetails = () => {
           weapons: 'No Javelins or Great Weapons due to Corruptor',
         }
         weaponsColor = 'red'
-        lookThePartColor = 'green'
+        lookThePartColor = 'var(--sg-chosen)'
       }
     }
     // Archer
@@ -286,7 +286,7 @@ const LegacySpellListDetails = () => {
           ...equipmentByClass,
           shields: 'Small shield due to Artificer',
         }
-        shieldsColor = 'green'
+        shieldsColor = 'var(--sg-chosen)'
       }
     }
     // Assassin
@@ -351,7 +351,7 @@ const LegacySpellListDetails = () => {
           weapons: 'May wield Great Weapons and Javalins due to Hunter',
         }
         shieldsColor = 'red'
-        weaponsColor = 'green'
+        weaponsColor = 'var(--sg-chosen)'
       }
     }
     // Warrior
@@ -672,7 +672,7 @@ const LegacySpellListDetails = () => {
 
     return (
       <Row key={sub.id} className="ms-1">
-        <span style={{ color: 'green' }}>
+        <span style={{ color: 'var(--sg-chosen)' }}>
           <span style={{ textDecoration: 'underline' }}>{fetchSpellDetails('name', sub.id) || ''}</span>
           {' '}{spellFrequency.frequency}
           {' '}{showRange && spellRange ? `(${spellRange})` : ''}
@@ -704,7 +704,7 @@ const LegacySpellListDetails = () => {
                     marginLeft: isIndented ? 15 : 0,
                     marginBottom: 1,
                     fontStyle: 'italic',
-                    color: 'green',
+                    color: 'var(--sg-chosen)',
                   }}
                 >
                   {cleanLine}
@@ -714,7 +714,7 @@ const LegacySpellListDetails = () => {
         </div>
         <div className="m-0">
           {showStrips && spellMaterials ? (
-            <span style={{ color: 'green' }}>( {spellMaterials} )</span>
+            <span style={{ color: 'var(--sg-chosen)' }}>( {spellMaterials} )</span>
           ) : null}
         </div>
       </Row>
@@ -751,7 +751,7 @@ const LegacySpellListDetails = () => {
                 <span
                   style={{
                     textDecoration: 'underline',
-                    color: 'green',
+                    color: 'var(--sg-chosen)',
                     fontWeight: 600,
                   }}
                 >
@@ -827,7 +827,7 @@ const LegacySpellListDetails = () => {
                             <Row className="ms-2 mb-2">
                               {chosenSpell.pickOne.map((sub, i) => (
                                 <Row key={i} className="ms-1">
-                                  <span style={{ color: 'black', textDecoration: 'underline' }}>
+                                  <span style={{ color: 'var(--bs-emphasis-color)', textDecoration: 'underline' }}>
                                     {fetchSpellDetails('name', sub.id) || ''}
                                   </span>
                                 </Row>
@@ -926,14 +926,14 @@ const LegacySpellListDetails = () => {
                         <span
                           style={{
                             textDecoration: 'underline',
-                            color: isPickTwoOfThree && spell.chosen ? 'green' : undefined
+                            color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined
                           }}
                           className={isPickOne || isOptional || isPickTwoOfThree ? 'ms-3' : ''}
                         >
                           {spellName}
                         </span>{' '}
                         <span style={{
-                          color: isPickTwoOfThree && spell.chosen ? 'green' : undefined
+                          color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined
                         }}>
                         {spellFrequency.frequency}
                         {' '}{spellExtraordinary ? '(ex)' : ''}
@@ -944,11 +944,11 @@ const LegacySpellListDetails = () => {
                         {' '}{showRange && spellFrequency.range ? ` (${spellFrequency.range})` : ''}
                       </span>{' '}
                       {showTypeAndSchool && <span style={{
-                          color: isPickTwoOfThree && spell.chosen ? 'green' : undefined
+                          color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined
                         }}>( {spellType} )</span>}
                       {spellSchool && showTypeAndSchool && (
                         <span style={{
-                          color: isPickTwoOfThree && spell.chosen ? 'green' : undefined
+                          color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined
                         }}>( {spellSchool} )</span>
                       )}
                       <div style={{ marginLeft: '15px' }}>

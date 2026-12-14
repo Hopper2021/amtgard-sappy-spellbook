@@ -192,7 +192,7 @@ const ModifySpellList = () => {
 								style={{
 									borderColor: 'grey',
 									borderWidth: 1,
-									color: 'black',
+									color: 'var(--bs-emphasis-color)',
 									backgroundColor: 'grey',
 								}}
 							>
@@ -223,8 +223,8 @@ const ModifySpellList = () => {
 								style={{
 									borderColor: 'lightgrey',
 									borderWidth: 1,
-									color: 'black',
-									backgroundColor: 'white', 
+									color: 'var(--bs-emphasis-color)',
+									backgroundColor: 'var(--bs-body-bg)', 
 								}}
 							>
 								{modifiedSpellList.maxLevel}
@@ -264,8 +264,8 @@ const ModifySpellList = () => {
 								style={{
 									borderColor: 'lightgrey',
 									borderWidth: 1,
-									color: 'black',
-									backgroundColor: 'white', 
+									color: 'var(--bs-emphasis-color)',
+									backgroundColor: 'var(--bs-body-bg)', 
 								}}
 							>
 								{CURRENT_AMTGARD_VERSION_NAME}
