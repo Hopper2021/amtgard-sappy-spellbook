@@ -8,9 +8,11 @@ import { PATCH_NOTES } from '../helpers/rules'
 const menu = (page: any) => page.locator('nav .dropdown-toggle, nav .custom-dropdown-toggle').first()
 
 test.describe('tips', () => {
-  test('tips show on home and edit screens when enabled', async ({ page }) => {
+  test('tips show on home, list and edit screens when enabled', async ({ page }) => {
     await seedAndOpen(page, [emptyCasterList(1, 'Bard', 1, false), newMartialList(2, 'Monk', 1, false)], '/', { tips: true })
     await expect(page.locator('.alert')).toContainText('Long press on a spell book to modify its base data or delete it.')
+    await open(page, '/listDetails/1')
+    await expect(page.locator('.alert')).toContainText('Tap any spell or ability to see its effects and limitations.')
     await open(page, '/editList/1')
     await expect(page.locator('.alert')).toContainText('Long press on any spell below to view its effects and limitations.')
     await open(page, '/editMartialList/2')

@@ -7,10 +7,11 @@ export type LowContrast = { text: string; ratio: number; color: string; backgrou
  * it is under minRatio (WCAG contrast, 4.5 for body text, 3 for large text and
  * controls). Text over a gradient or picture is skipped, since one background
  * colour can't be read from it. Used to catch colours a component hard-codes
- * that stop working on the dark theme.
+ * that stop working on the dark theme. root picks the part of the page to
+ * check (a dialog is drawn outside #root).
  */
-export async function lowContrastText(page: Page, minRatio = 3): Promise<LowContrast[]> {
-  return page.evaluate(minRatio => {
+export async function lowContrastText(page: Page, minRatio = 3, root = '#root'): Promise<LowContrast[]> {
+  return page.evaluate(({ minRatio, root }) => {
     type RGBA = { r: number; g: number; b: number; a: number }
     const parse = (value: string): RGBA | null => {
       const match = value.match(/rgba?\(([^)]+)\)/)
@@ -55,7 +56,7 @@ export async function lowContrastText(page: Page, minRatio = 3): Promise<LowCont
 
     const seen = new Set<Element>()
     const found: { text: string; ratio: number; color: string; background: string }[] = []
-    const walker = document.createTreeWalker(document.getElementById('root')!, NodeFilter.SHOW_TEXT)
+    const walker = document.createTreeWalker(document.querySelector(root)!, NodeFilter.SHOW_TEXT)
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
       const text = (node.textContent || '').trim()
       const element = node.parentElement
@@ -79,5 +80,5 @@ export async function lowContrastText(page: Page, minRatio = 3): Promise<LowCont
       }
     }
     return found
-  }, minRatio)
+  }, { minRatio, root })
 }

@@ -3,19 +3,7 @@ import { Alert, Container, Row, Button, Col, Form } from 'react-bootstrap'
 import { useNavigate, useParams } from 'react-router-dom'
 import {
   ALL_SPELLS,
-  BARD_SPELLS,
   SILVER_TONGUE_SWIFT,
-  HEALER_SPELLS,
-  DRUID_SPELLS,
-  WIZARD_SPELLS,
-  ANTIPALADIN_LIST,
-  ARCHER_LIST,
-  ASSASSIN_LIST,
-  BARBARIAN_LIST,
-  MONK_LIST,
-  PALADIN_LIST,
-  SCOUT_LIST,
-  WARRIOR_LIST,
   ANTIPALADIN_EQUIPMENT,
   INFERNAL_SPELLS,
   CORRUPTOR_SPELLS,
@@ -44,8 +32,10 @@ import {
   RAIDER_LOOKTHEPART_SPELL,
   ARTIFICER_LOOKTHEPART_SPELL,
 } from '../appConstants'
-import { isWarlockDoubled } from '../casterRules.ts'
+import { classSpells, isArchetypeChosen, spellFrequency, usesContext } from '../spellUses.ts'
 import { IoIosWarning } from 'react-icons/io'
+import { OpenSpell, SpellRulesModal, opensRules } from './SpellRules.tsx'
+import AlertTip from './AlertTip.tsx'
 
 interface SpellLevel {
   level: number
@@ -78,6 +68,9 @@ const SpellListDetails = () => {
   const [showStrips, setShowStrips] = useState(false)
   const [showRange, setShowRange] = useState(false)
   const [refreshKey, setRefreshKey] = useState(0)
+  // The spell whose rules are open, after a tap on it in the list.
+  const [openSpell, setOpenSpell] = useState<OpenSpell>(null)
+  const tapToOpen = (spell: NonNullable<OpenSpell>) => opensRules(setOpenSpell, spell)
 
   const allSpellLists = JSON.parse(localStorage.getItem('allSpellLists') || '[]')
   const spellList = allSpellLists.find((list: SpellList) => list.id === parseInt(id || '0'))
@@ -213,32 +206,8 @@ const SpellListDetails = () => {
     }
   }, [id])
 
-  const isSpellTaken = (spellList: SpellList, spellId: number): boolean =>
-    spellList.levels.some(level =>
-      level.spells.some(spell => spell.id === spellId)
-  )
-
-  const isArchetypeChosen = (spellList: SpellList, archetypeId: number): boolean => {
-    return spellList.levels.some(level =>
-      level.spells.some(baseObj =>
-        baseObj.optionalPickOne &&
-        baseObj.optionalPickOne.some(
-          spell => spell.id === archetypeId && spell.chosen === true
-        )
-      )
-    )
-  }
-
-  // Caster subclass checks
-  const isWarder = isSpellTaken(spellList, 171)
-  const isNecromancer = isSpellTaken(spellList, 104)
-  const isWarlock = isSpellTaken(spellList, 172)
-  const isSummoner = isSpellTaken(spellList, 155)
-  const isDervish = isSpellTaken(spellList, 40)
-  const isLegend = isSpellTaken(spellList, 91)
-  const hasExtension = isSpellTaken(spellList, 58)
-  const isPriest = isSpellTaken(spellList, 114)
-  // martial subclass Checks
+  // Martial archetype checks. The caster archetypes only change frequencies,
+  // which src/spellUses.ts works out.
   const isInfernal = isArchetypeChosen(spellList, 85)
   const isCorruptor = isArchetypeChosen(spellList, 36)
   const isArtificer = isArchetypeChosen(spellList, 10)
@@ -252,20 +221,7 @@ const SpellListDetails = () => {
   const isMarauder = isArchetypeChosen(spellList, 178)
   const isSniper = isArchetypeChosen(spellList, 139)
 
-  const spellsByClass =
-    (spellList?.class === 'Bard' && BARD_SPELLS) ||
-    (spellList?.class === 'Healer' && HEALER_SPELLS) ||
-    (spellList?.class === 'Wizard' && WIZARD_SPELLS) ||
-    (spellList?.class === 'Druid' && DRUID_SPELLS) ||
-    (spellList?.class === 'Anti-Paladin' && ANTIPALADIN_LIST) ||
-    (spellList?.class === 'Archer' && ARCHER_LIST) ||
-    (spellList?.class === 'Assassin' && ASSASSIN_LIST) ||
-    (spellList?.class === 'Barbarian' && BARBARIAN_LIST) ||
-    (spellList?.class === 'Monk' && MONK_LIST) ||
-    (spellList?.class === 'Paladin' && PALADIN_LIST) ||
-    (spellList?.class === 'Scout' && SCOUT_LIST) ||
-    (spellList?.class === 'Warrior' && WARRIOR_LIST) ||
-    []
+  const spellsByClass = classSpells(spellList?.class)
 
   const subclassSpellsMap = {
     "Infernal": INFERNAL_SPELLS,
@@ -502,325 +458,9 @@ const SpellListDetails = () => {
     }
   }
 
-  const fetchSpellFrequency = (spellId: number, subclassSpells?: any[]) => {
-    let spellDetails
-
-      // 1. Check subclassSpells first, if provided
-    if (Array.isArray(subclassSpells)) {
-      spellDetails = subclassSpells.find(s => s.id === spellId)
-    }
-
-    if (spellsByClass && 'lookThePartSpells' in spellsByClass && Array.isArray(spellsByClass.lookThePartSpells)) {
-    const lookThePartSpell = spellsByClass.lookThePartSpells.find(s => s.id === spellId)
-      if (lookThePartSpell) {
-        spellDetails = lookThePartSpell
-      }
-    }
-
-    if (spellsByClass && !Array.isArray(spellsByClass) && Array.isArray((spellsByClass as any).levels)) {
-      for (const level of spellsByClass.levels) {
-        // Martial class: level.spells is an array of objects with base/pickOne/etc
-        if (
-          Array.isArray(level.spells) &&
-          level.spells.length > 0 &&
-          typeof level.spells[0] === 'object' &&
-          (
-            level.spells[0].base ||
-            level.spells[0].optionalPickOne ||
-            level.spells[0].pickOneOfTwo ||
-            level.spells[0].pickTwoOfThree ||
-            level.spells[0].pickOne
-          )
-        ) {
-          for (const spellsByLevel of level.spells) {
-            const allArrays = [
-              ...(spellsByLevel.base ?? []),
-              ...(spellsByLevel.optionalPickOne ?? []),
-              ...(spellsByLevel.pickOneOfTwo ?? []),
-              ...(spellsByLevel.pickTwoOfThree ?? []),
-              ...(spellsByLevel.pickOne ?? []),
-            ]
-            const found = allArrays.find(s => s.id === spellId)
-            if (found) {
-              spellDetails = found
-              break
-            }
-          }
-        } else if (Array.isArray(level.spells)) {
-          // Caster class: level.spells is an array of spells
-          const found = level.spells.find((spell: any) => spell.id === spellId)
-          if (found) {
-            spellDetails = found
-            break
-          }
-        }
-        if (spellDetails) break
-      }
-    }
-
-    const allSpell = ALL_SPELLS.find(s => Number(s.id) === Number(spellId))
-    let range = allSpell?.range || ''
-    const isMetaMagic = ALL_SPELLS.some(spell =>
-      spell.id === spellId && spell.type === 'Meta-Magic'
-    )
-
-    let frequency = ''
-    const freq = spellDetails?.frequency
-    let baseAmount = freq?.amount ?? 1
-    let per = freq?.per || ''
-    let charge = freq?.charge ?? freq?.extra
-
-    // Archetype multipliers
-    let archetypeMultiplier = 1
-    if (
-      isInfernal &&
-      allSpell &&
-      freq && (freq.charge === null || freq.charge === undefined) &&
-      allSpell.name &&
-      allSpell.name === 'Flame Blade'
-    ) {
-      charge = 'Charge x5'
-    }
-    if (
-      isCorruptor &&
-      allSpell &&
-      freq && (freq.charge === null || freq.charge === undefined) &&
-      allSpell.name &&
-      allSpell.name === 'Terror'
-    ) {
-      charge = 'Charge x10'
-    }
-    if (
-      isCorruptor &&
-      allSpell &&
-      freq && (freq.charge === null || freq.charge === undefined) &&
-      allSpell.name &&
-      allSpell.name === 'Void Touched'
-    ) {
-      range = 'Self'
-    }
-    if (
-      isWarder &&
-      allSpell &&
-      allSpell.school &&
-      allSpell.school.trim().toLowerCase() === 'protection'
-    ) {
-      archetypeMultiplier *= 2
-    }
-    // Warlock (V8.08): Verbals and Magic Balls in the Death and Flame Schools give double the uses.
-    if (
-      isWarlock &&
-      allSpell &&
-      isWarlockDoubled(allSpell)
-    ) {
-      archetypeMultiplier *= 2
-    }
-    if (
-      isSummoner &&
-      allSpell &&
-      allSpell.type === 'Enchantment'
-    ) {
-      archetypeMultiplier *= 2
-    }
-    if (
-      isDervish &&
-      allSpell &&
-      allSpell.type &&
-      allSpell.type.trim().toLowerCase() === 'verbal'
-    ) {
-      archetypeMultiplier *= 2
-    }
-    if (
-      isArtificer &&
-      allSpell &&
-      allSpell.name === 'Pinning Arrow'
-    ) {
-      archetypeMultiplier *= 1
-    }
-
-    if (
-      isLegend &&
-      hasExtension &&
-      allSpell &&
-      allSpell.name === 'Extension'
-    ) {
-      archetypeMultiplier *= 2
-    }
-
-    // Get how many times this spell is purchased
-    let purchased = 1
-    for (const level of spellList.levels) {
-      const found = level.spells.find(s => s.id === spellId)
-      if (found && typeof found.purchased === 'number') {
-        purchased = found.purchased
-        break
-      }
-    }
-
-    // Calculate total amount
-    let amount = baseAmount * archetypeMultiplier * purchased || null
-
-    // Experienced logic
-    let experienced = false
-    for (const level of spellList.levels) {
-      const found = level.spells.find(s => s.id === spellId)
-      if (found && found.experienced) {
-        experienced = true
-        break
-      }
-    }
-
-    if (isPriest && isMetaMagic) {
-      per = 'Life'
-    }
-
-    if (
-      isMedium &&
-      allSpell &&
-      allSpell.school &&
-      allSpell.school === 'Spirit'
-    ) {
-      charge = 'Charge x3'
-    }
-
-    if (
-      isMarauder &&
-      allSpell &&
-      allSpell.name &&
-      allSpell.name === 'Insult'
-    ) {
-      charge = 'Charge x5'
-    }
-
-    if (
-      isMarauder &&
-      allSpell &&
-      allSpell.name &&
-      allSpell.name === 'Ancestral Armor'
-    ) {
-      charge = null
-    }
-
-    if (freq && typeof freq === 'object') {
-      if (experienced) {
-        if (per === 'Life') {
-          charge = 'Charge x5'
-        }
-        if (per === 'Refresh') {
-          charge = 'Charge x10'
-        }
-      }
-
-      if (isSniper) {
-        if (per === 'Arrow') {
-          charge = 'Charge x3'
-        }
-      }
-
-      if (
-      isArtificer &&
-      allSpell &&
-      allSpell.name &&
-      allSpell.name === 'Mend'
-      ) {
-        amount = 2
-        charge = 'Charge x3'
-      }
-
-      if (
-        isSniper &&
-        allSpell &&
-        per &&
-        per === 'Arrow'
-      ) {
-        amount = null
-        per = '1 Arrow/Life'
-        frequency += (frequency ? ' ' : '') + 'Charge x3'
-      }
-
-      if (amount != null && per) {
-        frequency = `${amount}/${per}`
-      } else if (per) {
-        frequency = per
-      }
-      if (charge) {
-        frequency += ` ${charge}`
-      }
-    } else if (typeof freq === 'string') {
-      frequency = freq
-    }
-
-    // Priest + Meta-Magic
-    if (isPriest && isMetaMagic) {
-      frequency += (frequency ? ' ' : '') + 'Charge x3'
-    }
-
-    // Necromancer changes
-    if (
-      isNecromancer &&
-      allSpell &&
-      allSpell.school &&
-      allSpell.school.trim().toLowerCase() === 'death'
-    ) {
-      frequency += (frequency ? ' ' : '') + 'Charge x3'
-    }
-
-    // Assasin Spy changes
-    if (
-      isSpy &&
-      allSpell &&
-      allSpell.name &&
-      (allSpell.name === 'Shadow Step' ||
-      allSpell.name === 'Blink')
-    ) {
-      frequency += (frequency ? ' ' : '') + 'Charge x3'
-    }
-
-    // Battlemage changes
-    const isBattleMage = spellList.levels.some(level =>
-      level.spells.some(spell => spell.id === 18)
-    )
-    const ambulantId = ALL_SPELLS.find(spell => spell.name === 'Ambulant')?.id
-    if (isBattleMage && spellId === ambulantId) {
-      frequency = 'Unlimited'
-    }
-    // Evoker Changes
-    const isEvoker = spellList.levels.some(level =>
-      level.spells.some(spell => spell.id === 54)
-    )
-    const elementalBarageId = ALL_SPELLS.find(spell => spell.name === 'Elemental Barrage')?.id
-    if (isEvoker && spellId === elementalBarageId) {
-      frequency += (frequency ? ' ' : '') + 'Charge x10'
-    }
-
-    // Avatar of Nature changes
-    const isAvatarOfNature = spellList.levels.some(level =>
-      level.spells.some(spell => spell.id === 19)
-    )
-    let isLevelFourOrBelow = false
-    for (const levelObj of DRUID_SPELLS.levels) {
-      if (levelObj.level <= 4) {
-        if (levelObj.spells.some(spell => spell.id === spellId)) {
-          isLevelFourOrBelow = true
-          break
-        }
-      }
-    }
-    const golemId = ALL_SPELLS.find(spell => spell.name === 'Golem')?.id
-    const isGolemSpell = spellId === golemId
-    if (
-      isAvatarOfNature &&
-      isLevelFourOrBelow &&
-      !isGolemSpell &&
-      allSpell &&
-      allSpell.type &&
-      allSpell.type.trim().toLowerCase() === 'enchantment'
-    ) {
-      range = 'Self'
-    }
-
-    return { frequency, range, per }
-  }
+  // The frequency text and range for a spell, with this list's archetypes applied (src/spellUses.ts).
+  const usesFor = usesContext(spellList)
+  const fetchSpellFrequency = (spellId: number, subclassSpells?: any[]) => spellFrequency(usesFor, spellId, subclassSpells)
 
   const renderCasterArchetypeSpells = (chosenName: string) => {
     const spells = subclassSpellsMap[chosenName] || []
@@ -844,10 +484,11 @@ const SpellListDetails = () => {
       const spellSwift = fetchSubclassSpellDetails('swift', sub.id, chosenName)
       const spellRange = fetchSubclassSpellDetails('range', sub.id, chosenName)
 
+      const opens = tapToOpen({ id: sub.id, frequency: spellFrequency, range: spellRange })
       return (
-        <Row key={sub.id} className="ms-1">
+        <Row key={sub.id} className="ms-1" {...opens.block}>
           <span style={{ color: 'var(--sg-chosen)' }}>
-            <span style={{ textDecoration: 'underline' }}>{fetchSpellDetails('name', sub.id) || ''}</span>
+            <span style={{ textDecoration: 'underline' }} {...opens.name}>{fetchSpellDetails('name', sub.id) || ''}</span>
             {' '}{spellFrequency}
             {' '}{showRange && spellRange ? `(${spellRange})` : ''}
             {' '}{spellTrait ? '( T )' : ''}
@@ -960,16 +601,18 @@ const SpellListDetails = () => {
           )
         }
 
+        const opensChosen = tapToOpen({ id: chosenSpell.id, frequency: spellFrequency.frequency, range: spellRange })
         return (
           <>
             <Row className="m-0">
-              <div>
+              <div {...opensChosen.block}>
                 <span
                   style={{
                     textDecoration: 'underline',
                     color: 'var(--sg-chosen)',
                     fontWeight: 600,
                   }}
+                  {...opensChosen.name}
                 >
                   {isOptional ? 'Archetype ' : 'Spell '} chosen: {chosenName}
                 </span>{' '}
@@ -1065,8 +708,8 @@ const SpellListDetails = () => {
                             </Row>
                             <Row className="ms-2 mb-2">
                               {chosenSpell.pickOne.map((sub, i) => (
-                                <Row key={i} className="ms-1">
-                                  <span style={{ color: 'var(--bs-emphasis-color)', textDecoration: 'underline' }}>
+                                <Row key={i} className="ms-1" {...tapToOpen({ id: sub.id }).block}>
+                                  <span style={{ color: 'var(--bs-emphasis-color)', textDecoration: 'underline' }} {...tapToOpen({ id: sub.id }).name}>
                                     {fetchSpellDetails('name', sub.id) || ''}
                                   </span>
                                 </Row>
@@ -1105,8 +748,8 @@ const SpellListDetails = () => {
                   {' - '}
                 </Row>
               ) : (
-                <Row key={idx} className="m-0">
-                  <span className="ms-3">{fetchSpellDetails('name', spell.id) || ''}</span>
+                <Row key={idx} className="m-0" {...tapToOpen({ id: spell.id }).block}>
+                  <span className="ms-3" {...tapToOpen({ id: spell.id }).name}>{fetchSpellDetails('name', spell.id) || ''}</span>
                 </Row>
               )
             ))}
@@ -1179,15 +822,17 @@ const SpellListDetails = () => {
                   )
                 }
 
+                const opensSpell = tapToOpen({ id: spell.id, frequency: spellFrequency.frequency, range: spellFrequency.range })
                 return (
                   <>
                   <Row key={index} className="m-0">
                     {/* spell-line (src/index.css): the count hangs at the left and wrapped lines start under the name. */}
-                    <div className={isMartialClass ? undefined : 'spell-line'}>
+                    <div className={isMartialClass ? undefined : 'spell-line'} {...opensSpell.block}>
                       {!isMartialClass && <span className="spell-count">{spell.purchased}x</span>}
                       <span
                         style={{ textDecoration: 'underline', color: isPickTwoOfThree && spell.chosen ? 'var(--sg-chosen)' : undefined}}
                         className={isPickOne || isOptional || isPickTwoOfThree ? 'ms-3' : ''}
+                        {...opensSpell.name}
                       >
                         {isPickTwoOfThree && spell.chosen && (
                           <span style={{ color: 'var(--sg-chosen)', fontWeight: 600 }}>
@@ -1287,14 +932,16 @@ const SpellListDetails = () => {
 
     const chosenSpell = lookThePartArr.find(spell => spell.chosen)
     const onlyOneLookThePartOption = lookThePartArr.length === 1
+    const opensLookThePart = (spellId: number) =>
+      tapToOpen({ id: spellId, frequency: fetchSpellFrequency(spellId).frequency, range: fetchSpellFrequency(spellId).range })
 
     return (
       <>
         <Form.Text className="fw-bold mb-0">Look the part:</Form.Text>
         {chosenSpell ? (
           <Row className="m-0">
-            <div>
-              <span style={{ textDecoration: 'underline', color: 'var(--sg-chosen)', fontWeight: 600 }}>
+            <div {...opensLookThePart(chosenSpell.id).block}>
+              <span style={{ textDecoration: 'underline', color: 'var(--sg-chosen)', fontWeight: 600 }} {...opensLookThePart(chosenSpell.id).name}>
                 Spell chosen: {fetchSpellDetails('name', chosenSpell.id) || 'Unknown Spell'}
               </span>
               <span>
@@ -1351,11 +998,12 @@ const SpellListDetails = () => {
             {lookThePartArr.map((spell, idx) => {
               return (
                 <Row key={idx} className="m-0">
-                  <div>
+                  <div {...opensLookThePart(spell.id).block}>
                     <span style={{
                       textDecoration: onlyOneLookThePartOption ? 'underline' : 'none',
                       color: 'inherit',
-                      marginLeft: onlyOneLookThePartOption ? '0' : '15px'}}>
+                      marginLeft: onlyOneLookThePartOption ? '0' : '15px'}}
+                      {...opensLookThePart(spell.id).name}>
                       {fetchSpellDetails('name', spell.id) || 'Unknown Spell'}
                     </span>
                     <span>
@@ -1421,6 +1069,8 @@ const SpellListDetails = () => {
 
   return (
     <Container key={refreshKey} className="p-3 pb-5">
+      <SpellRulesModal open={openSpell} onClose={() => setOpenSpell(null)} />
+      <AlertTip message={'Tap any spell or ability to see its effects and limitations.'} />
       {migrationWarnings.length > 0 && (
         <Alert variant="warning" className="mb-3" data-testid="migration-warnings">
           <p>This list was updated to the V8.08 rulebook. Some spells no longer fit, so they were removed and their points refunded.</p>
