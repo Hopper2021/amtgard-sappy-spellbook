@@ -29,6 +29,9 @@ export default defineConfig({
     channel: process.env.E2E_CHANNEL || 'chrome',
     viewport: { width: 412, height: 915 },
     trace: 'retain-on-failure',
+    // The website's offline copy (src/offlineSite.ts) would serve every test
+    // from a cache. Only e2e/tests/offline-site.spec.ts turns it on.
+    serviceWorkers: 'block',
   },
   webServer: externalUrl
     ? undefined

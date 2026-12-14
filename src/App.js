@@ -16,6 +16,7 @@ import UseMode from './components/UseMode.tsx'
 import PrintList from './components/PrintList.tsx'
 import ShareList from './components/ShareList.tsx'
 import OpenSharedList from './components/OpenSharedList.tsx'
+import SiteNotices from './components/SiteNotices.tsx'
 
 // A list screen opened for a list that is not saved (an old bookmark, or the
 // back button after a delete) goes to the home screen.
@@ -32,6 +33,7 @@ const App = () => {
   return (
     <>
       {!inUseMode && <HeaderBar />}
+      <SiteNotices />
         <Routes>
           <Route path="/*" element={<Home />}/>
           <Route path="/listDetails/:id" element={<SavedList><SpellListDetails /></SavedList>}/>
