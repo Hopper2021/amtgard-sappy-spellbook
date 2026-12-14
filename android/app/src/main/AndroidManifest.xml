@@ -38,4 +38,6 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- A short buzz on Refresh, Respawn and New game in use mode. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 </manifest>

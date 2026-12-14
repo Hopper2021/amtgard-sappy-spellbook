@@ -2,6 +2,7 @@ import { Capacitor, SystemBars, SystemBarsStyle, SystemBarType } from '@capacito
 import { App } from '@capacitor/app'
 import { onThemeChange, Theme } from './theme.ts'
 import { handleBackButton } from './backButton.ts'
+import { keepScreenOn, showOverLockScreen } from './device.ts'
 
 // Use mode hides the blue header, so the status bar sits on the page there.
 let statusBarOnPage = false
@@ -16,6 +17,11 @@ export function setStatusBarOnPage(onPage: boolean) {
 // Set-up that only the Android app needs. The website never runs it.
 export function setUpNativeApp() {
   if (!Capacitor.isNativePlatform()) return
+
+  // The window keeps these flags when the page reloads, so start without them.
+  // Use mode turns them on again when it opens.
+  keepScreenOn(false)
+  showOverLockScreen(false)
 
   // The system back button goes back one screen. On the first screen there is
   // nothing to go back to, so the app goes to the background, as most Android
