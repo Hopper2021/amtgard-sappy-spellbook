@@ -9,6 +9,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -35,6 +36,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -61,6 +63,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -91,6 +94,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -121,6 +125,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -155,6 +160,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -189,6 +195,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -227,6 +234,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -265,6 +273,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -307,6 +316,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -349,6 +359,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt
@@ -401,6 +412,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: 1pt

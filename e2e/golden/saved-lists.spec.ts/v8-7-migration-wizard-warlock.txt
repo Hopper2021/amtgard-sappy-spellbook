@@ -10,6 +10,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Wizard
 Points Remaining...

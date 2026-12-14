@@ -28,6 +28,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Monk
 Armor: None due to Medium

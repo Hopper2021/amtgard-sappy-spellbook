@@ -32,6 +32,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Assassin
 Armor: No armor due to Spy

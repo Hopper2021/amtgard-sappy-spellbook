@@ -9,6 +9,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -35,6 +36,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -61,6 +63,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -93,6 +96,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -125,6 +129,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -163,6 +168,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -201,6 +207,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -247,6 +254,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -293,6 +301,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -345,6 +354,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -397,6 +407,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
@@ -459,6 +470,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts

@@ -17,6 +17,7 @@ import PrintList from './components/PrintList.tsx'
 import ShareList from './components/ShareList.tsx'
 import OpenSharedList from './components/OpenSharedList.tsx'
 import SiteNotices from './components/SiteNotices.tsx'
+import PracticeList from './components/PracticeList.tsx'
 
 // A list screen opened for a list that is not saved (an old bookmark, or the
 // back button after a delete) goes to the home screen.
@@ -49,6 +50,7 @@ const App = () => {
           <Route path="/print/:id" element={<SavedList><PrintList /></SavedList>}/>
           <Route path="/shareList/:id" element={<SavedList><ShareList /></SavedList>}/>
           <Route path="/share/:data" element={<OpenSharedList />}/>
+          <Route path="/practice/:id" element={<SavedList><PracticeList /></SavedList>}/>
         </Routes>
     </>
   )

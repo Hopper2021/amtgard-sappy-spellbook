@@ -984,7 +984,7 @@ const SpellListDetails = () => {
             />
           ))}
         </Col>
-        <Col xs="auto" className="d-flex gap-2 align-items-start">
+        <Col xs="auto" className="d-flex flex-wrap gap-1 gap-sm-2 align-items-start">
           <Button variant="outline-primary" onClick={() => navigate(`/use/${spellList.id}`, { state: { fromList: true } })}>
             Use
           </Button>
@@ -993,6 +993,9 @@ const SpellListDetails = () => {
           </Button>
           <Button variant="outline-primary" onClick={() => navigate(`/shareList/${spellList.id}`)}>
             Share
+          </Button>
+          <Button variant="outline-primary" onClick={() => navigate(`/practice/${spellList.id}`, { state: { fromList: true } })}>
+            Practice
           </Button>
           <Button
             onClick={() =>

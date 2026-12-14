@@ -9,6 +9,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -35,6 +36,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -61,6 +63,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -91,6 +94,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -121,6 +125,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -155,6 +160,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -189,6 +195,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -227,6 +234,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -265,6 +273,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -307,6 +316,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -349,6 +359,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts
@@ -401,6 +412,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Paladin
 Armor: 4pts

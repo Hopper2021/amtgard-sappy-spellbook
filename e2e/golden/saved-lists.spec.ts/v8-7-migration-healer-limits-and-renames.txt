@@ -11,6 +11,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Healer
 Points Remaining...

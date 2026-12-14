@@ -9,6 +9,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -37,6 +38,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -65,6 +67,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -97,6 +100,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -129,6 +133,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -165,6 +170,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -201,6 +207,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -241,6 +248,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -281,6 +289,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -325,6 +334,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -369,6 +379,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts
@@ -423,6 +434,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Barbarian
 Armor: 3pts

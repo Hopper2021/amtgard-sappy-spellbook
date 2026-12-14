@@ -33,6 +33,7 @@ show range
 Use
 Print
 Share
+Practice
 Edit
 Class: Scout
 Armor: 3pts
