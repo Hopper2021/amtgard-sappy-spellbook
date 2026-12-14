@@ -182,6 +182,30 @@ test.describe('modify and delete a list', () => {
     const ids = (await savedLists(page)).map(l => l.id)
     expect(new Set(ids).size).toBe(ids.length)
   })
+
+  test('a deleted list takes its use mode counts and options with it, and its id is not used again', async ({ page }) => {
+    await seedAndOpen(page, twoLists())
+    const beta = (await savedLists(page)).find(l => l.name === 'Beta')!
+    await page.evaluate(id => {
+      localStorage.setItem('swiftgardUse', JSON.stringify({ version: 1, open: id, lists: { [id]: { used: {}, life: 3, changedAt: Date.now() } } }))
+      const options = JSON.parse(localStorage.getItem('swiftgardOptions') || '{}')
+      localStorage.setItem('swiftgardOptions', JSON.stringify({ ...options, lists: { [id]: { use: { incantation: 'off' } } } }))
+    }, beta.id)
+    await longPress(page, listRow(page, 'Beta'))
+    await page.locator('.modal.show').getByRole('button', { name: 'Delete' }).click()
+    await page.locator('.modal.show').getByRole('button', { name: 'Delete' }).click()
+    await expect(listRow(page, 'Beta')).toHaveCount(0)
+    const left = await page.evaluate(() => ({
+      use: JSON.parse(localStorage.getItem('swiftgardUse') || '{}'),
+      options: JSON.parse(localStorage.getItem('swiftgardOptions') || '{}'),
+    }))
+    expect(left.use.open).toBe(null)
+    expect(left.use.lists).toEqual({})
+    expect(left.options.lists[String(beta.id)]).toBeUndefined()
+    await createListViaUi(page, { name: 'Gamma', className: 'Druid', level: 1 })
+    const gamma = (await savedLists(page)).find(l => l.name === 'Gamma')!
+    expect(gamma.id).toBe(beta.id + 1)
+  })
 })
 
 test.describe('persistence', () => {

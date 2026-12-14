@@ -11,6 +11,7 @@ import {
 	MARTIAL_CLASS_SPELL_LISTS,
 	MARTIAL_CLASSES,
 } from '../appConstants'
+import { newListId } from '../listIds.ts'
 
 type SpellFrequency = {
   amount: number | null
@@ -48,10 +49,8 @@ const CreateSpellList = () => {
 	}
 	const allSpellLists = JSON.parse(localStorage.getItem('allSpellLists') || '[]')
 
-	const generateNewId = () => {
-		const maxId = allSpellLists.reduce((max, spellList) => Math.max(max, spellList.id), 0)
-		return maxId + 1
-	}
+	// One more than the highest id ever used (src/listIds.ts).
+	const generateNewId = () => newListId(allSpellLists)
 	
 	const [newSpellList, setNewSpellList] = useState<SpellList>({
 		id: generateNewId(),

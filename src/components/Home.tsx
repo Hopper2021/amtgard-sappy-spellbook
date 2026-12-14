@@ -6,6 +6,7 @@ import { IoIosWarning } from "react-icons/io"
 import { LuCirclePlus } from "react-icons/lu"
 import { CURRENT_AMTGARD_VERSION } from '../appConstants.js'
 import AlertTip from './AlertTip.tsx'
+import { deleteList } from '../listIds.ts'
 
 const App = () => {
   const navigate = useNavigate()
@@ -99,8 +100,7 @@ const App = () => {
               Cancel
             </Button>
             <Button variant="danger" onClick={() => {
-              const updatedSpellLists = allSpellLists.filter((spellList) => spellList.id !== selectedSpellList.id)
-              localStorage.setItem('allSpellLists', JSON.stringify(updatedSpellLists))
+              deleteList(selectedSpellList.id)
               handleClose()
             }}>
               Delete
