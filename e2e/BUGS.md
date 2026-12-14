@@ -4,7 +4,7 @@ Each bug has tests that fail because of it. Those tests call `knownBug('BUG-nnn'
 
 All of these were found on commit `46f4789` (V8.7, the build on swiftgard.com and Play release 17). `reports/baseline` holds the result of every test on that commit.
 
-Status: BUG-001 and BUG-004 to BUG-010 were fixed in phase 1 (website 3.0.0), BUG-012 in phase 2, and BUG-003 and BUG-011 in phase 4 (the Android work, not yet released on Play).
+Status: BUG-001 and BUG-004 to BUG-010 were fixed in phase 1 (website 3.0.0), BUG-012 in phase 2, and BUG-003 and BUG-011 in phase 4 (the Android work, released on Play as 3.0.1 on December 11, 2026).
 
 ## BUG-001: removing a spell can refund its points to the wrong level or drop them
 
