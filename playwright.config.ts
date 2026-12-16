@@ -28,6 +28,9 @@ export default defineConfig({
     baseURL,
     channel: process.env.E2E_CHANNEL || 'chrome',
     viewport: { width: 412, height: 915 },
+    // E2E_COLOR_SCHEME=dark runs everything with the browser in dark mode, so
+    // the app's default theme (same as the phone) is dark.
+    colorScheme: process.env.E2E_COLOR_SCHEME === 'dark' ? 'dark' : 'light',
     trace: 'retain-on-failure',
     // The website's offline copy (src/offlineSite.ts) would serve every test
     // from a cache. Only e2e/tests/offline-site.spec.ts turns it on.
