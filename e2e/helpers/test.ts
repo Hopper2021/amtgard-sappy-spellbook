@@ -22,8 +22,12 @@ export const test = base.extend<{ page: Page }, { androidDevice: AndroidDevice |
   androidDevice: [
     async ({}, use) => {
       if (!androidPackage) return use(null)
-      const [device] = await android.devices()
-      if (!device) throw new Error('No Android device found. Is it plugged in, with USB debugging allowed for this computer?')
+      // E2E_ANDROID_SERIAL picks one device when several are connected (adb devices lists them).
+      const serial = process.env.E2E_ANDROID_SERIAL
+      const devices = await android.devices()
+      const device = serial ? devices.find(d => d.serial() === serial) : devices[0]
+      if (!device) throw new Error(serial ? `No Android device ${serial} found.` : 'No Android device found. Is it plugged in, with USB debugging allowed for this computer?')
+      for (const other of devices) if (other !== device) await other.close()
       device.setDefaultTimeout(30_000)
       await use(device)
       await device.close()
