@@ -3554,6 +3554,23 @@ export const MARTIAL_CLASSES = [
 
 export const PATCH_NOTES = [
   {
+    version: "3.1.0",
+    title: "Use mode for games, dark mode, printing and sharing",
+    details: [
+      "Use mode: tap Use on a list for one screen to play from. It counts what you have left per Life and per Refresh. Tap a spell, then tap it again to mark one used. Respawn and Refresh put uses back, and Undo takes back the last change.",
+      "In use mode the screen stays on. In the Android app the power button turns it off, and pressing it again shows use mode without unlocking the phone. The phone buzzes on Respawn, Refresh and New game.",
+      "Options, in the menu, sets what use mode shows for every list: the incantation's first words or all of it, the order, and whether range, strips and rules show. A list can change these for itself with the gear button in use mode, for a class you are still learning.",
+      "Dark mode. The theme follows your phone, or pick Light or Dark in Options.",
+      "Tap a spell or ability on a list to see its effect and limitations.",
+      "Print a list as a small reference card in black ink: wallet card, 3 x 5 or 4 x 6 index card, half page or full page. It prints at real size to cut from a sheet, or straight onto card paper.",
+      "Share a list with a link or a QR code. It opens in the app, or on swiftgard.com without the app, and asks before adding the list.",
+      "Save all your lists to a file and load them on another phone or browser, in Options.",
+      "Practice a list's incantations with flash cards.",
+      "The website moved to https://swiftgard.com and works offline once you have opened it, so an iPhone can keep it on the home screen. Lists saved on the old address come along the first time you open it.",
+      "Fix: When a line in a spell list wraps, the next line now starts under the spell name instead of under the count.",
+    ]
+  },
+  {
     version: "3.0.1",
     title: "Fix the Android back button and status bar",
     details: [

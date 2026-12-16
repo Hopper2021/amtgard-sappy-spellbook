@@ -24,7 +24,7 @@ const AlertTip = ({ message }) => {
 							className="end-0 bottom-0 text-muted small mt-1"
 							style={{ pointerEvents: 'none' }}
 						>
-							<span>Disable tips in settings <IoEllipsisVertical /></span>
+							<span>Turn tips off in Options <IoEllipsisVertical /></span>
 						</div>
 					</div>
 				</Alert>

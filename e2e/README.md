@@ -18,6 +18,7 @@ Environment variables:
 - `E2E_STRICT=1`: run the tests for logged bugs as ordinary tests, to see their failures.
 - `E2E_REPORT_DIR`: where to write the report.
 - `E2E_RANDOM_STEPS`: steps per random sequence (60 by default).
+- `E2E_COLOR_SCHEME=dark`: run with the browser in dark mode, so the app's default theme (same as the phone) is dark.
 
 The whole suite takes about 20 minutes on two CPU cores. The random sequences are most of that.
 
@@ -57,6 +58,11 @@ The summary of the phone run on the phase 1 fixes is kept in `e2e/reports/pixel-
 - `src/points.test.js` (Jest): the point calculation on its own.
 - `e2e/device/device.spec.ts` (phone only): cold start, lists surviving an app restart, the system back button (including on the home screen, where it puts the app in the background), the layout under the status and navigation bars (with real screen taps), and screenshots of the main screens.
 - `e2e/device/upgrade.spec.ts` (phone only, with `--upgrade`): an update from the V8.7 app keeps every saved list.
+- `e2e/device/update-from-release.spec.ts` (phone only): an update from 3.0.1 (Play release 18) keeps every saved list and setting, and use mode and Options work on them. It runs when `E2E_UPDATE_FROM_APK` names a test build of release 18 (`git archive 4291887`, built with `-Pe2eSuffix=.e2e`) and `E2E_UPDATE_TO_APK` names the new test build.
+- `e2e/device/theme.spec.ts` (phone only): the default theme follows the phone inside the app. Playwright makes the WebView report a light phone while it is attached, so this test starts the app without it and reads the colour off the screen.
+- `e2e/device/backup.spec.ts` (only with `E2E_BACKUP_TEST=1`): Android's backup and restore bring the saved lists and options back. It needs a device whose backup goes to Android's local transport, such as an emulator set up with `bmgr enable true` and `bmgr transport com.android.localtransport/.LocalTransport`. With a phone and an emulator connected, `E2E_ANDROID_SERIAL` picks the device.
+- `e2e/device/use-mode.spec.ts`, `e2e/device/share.spec.ts` (phone only): use mode keeps the screen on and shows over the lock screen, the back button, share links opening the app, and the QR codes read back by Android.
+- `use-mode.spec.ts`, `print.spec.ts`, `share.spec.ts`, `practice.spec.ts`, `move-to-https.spec.ts`, `offline-site.spec.ts`: the 3.1.0 features on the website. The 3.1.0 desktop runs are kept in `e2e/reports/release-3.1.0` and `e2e/reports/release-3.1.0-dark`.
 
 ## Logged bugs
 

@@ -49,7 +49,7 @@ const Options = () => {
         setFileMessage({ ok: true, text: printsNatively ? `Saved ${name}.` : `Saved to your downloads as ${name}.` })
       }
     } catch {
-      setFileMessage({ ok: false, text: 'The file could not be saved. Try again, or pick another place for it.' })
+      setFileMessage({ ok: false, text: 'The file could not be saved. Try again, or pick another place.' })
     }
   }
 

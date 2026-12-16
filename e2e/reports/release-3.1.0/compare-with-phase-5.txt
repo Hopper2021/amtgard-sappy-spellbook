@@ -1,0 +1,85 @@
+Fixed: failed with a logged bug before, passes now (0)
+
+Broke (0)
+
+Changed in another way (0)
+
+Added tests (72)
+  flows-app.spec.ts > navigation > direct link to /options opens without errors
+  flows-app.spec.ts > tips > Options turns tips off and on, and the setting is remembered
+  flows-app.spec.ts > tips > tips show on home, list and edit screens when enabled
+  flows-lists.spec.ts > modify and delete a list > a deleted list takes its use mode counts and options with it, and its id is not used again
+  layout.spec.ts > Spell lines on a narrow screen > a wrapped spell line starts under the spell name, not under the count
+  move-to-https.spec.ts > moving the website to https > a new visitor on the http address just goes to https
+  move-to-https.spec.ts > moving the website to https > lists already on https are kept, and only new ones are added
+  move-to-https.spec.ts > moving the website to https > the first visit to the http address takes every list and setting to https
+  offline-site.spec.ts > offline website > a new build is fetched in the background and the site offers a reload
+  offline-site.spec.ts > offline website > after one visit the website opens with no signal
+  options-theme.spec.ts > Options and the theme > Dark and Light change the page at once and are remembered
+  options-theme.spec.ts > Options and the theme > Same as phone follows the device, also while the app is open
+  options-theme.spec.ts > Options and the theme > a chosen theme overrides the device
+  options-theme.spec.ts > Options and the theme > a saved dark theme is set before the app runs, so the page never flashes white
+  options-theme.spec.ts > Options and the theme > the menu opens Options, which starts on Same as phone
+  options-theme.spec.ts > Options and the theme > unreadable saved options fall back to Same as phone
+  options-theme.spec.ts > contrast on both themes > bug reporting is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > bug reporting is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > caster edit screen, every level open is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > caster edit screen, every level open is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > caster list with everything shown is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > caster list with everything shown is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > create a list is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > create a list is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > home with tips is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > home with tips is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > list with the V8.08 notice is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > list with the V8.08 notice is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > martial edit screen is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > martial edit screen is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > martial list with everything shown is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > martial list with everything shown is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > modify a list is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > modify a list is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > options is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > options is readable on the light theme
+  options-theme.spec.ts > contrast on both themes > patch notes is readable on the dark theme
+  options-theme.spec.ts > contrast on both themes > patch notes is readable on the light theme
+  practice.spec.ts > incantation practice > a list with nothing to practice says so
+  practice.spec.ts > incantation practice > a round goes through every card, and missed cards come back
+  print.spec.ts > print mode > a list that does not fit says so
+  print.spec.ts > print mode > a martial card has its equipment and the wallet card fits
+  print.spec.ts > print mode > every size and paper prints at its real size
+  print.spec.ts > print mode > more choices: rules text, the Charge line, text size and copies
+  print.spec.ts > print mode > opens with a 3 x 5 card cut from a Letter sheet, in black ink
+  print.spec.ts > print mode > the Print button opens the browser print dialog for the card
+  print.spec.ts > print mode > the choices are kept for next time
+  share.spec.ts > list files > a file with no lists in it says so
+  share.spec.ts > list files > saving every list to a file and loading it on another phone
+  share.spec.ts > share a list > a broken link, or one from a newer version, says so and adds nothing
+  share.spec.ts > share a list > a list made for an older rulebook is brought up to date when added
+  share.spec.ts > share a list > opening the link on another phone shows the list and adds it with a new id
+  share.spec.ts > share a list > the Share screen shows a QR code and a link that holds the list
+  share.spec.ts > share a list > the link page on swiftgard.com sends the browser to the import screen
+  spell-rules.spec.ts > tap a spell for its rules > a caster spell opens with its frequency, incantation and rules, and closes again
+  spell-rules.spec.ts > tap a spell for its rules > a martial archetype and its abilities open their rules
+  spell-rules.spec.ts > tap a spell for its rules > a tap anywhere on the spell line opens it, not only on the name
+  spell-rules.spec.ts > tap a spell for its rules > the frequency in the rules is the one the list shows, archetype included
+  spell-rules.spec.ts > tap a spell for its rules > the name can be opened from the keyboard
+  spell-rules.spec.ts > tap a spell for its rules > the rules are readable on the dark theme
+  use-mode.spec.ts > use mode > Escape closes an opened spell first, then leaves use mode
+  use-mode.spec.ts > use mode > Respawn and Refresh take two taps and reset only their own column
+  use-mode.spec.ts > use mode > a long list still fits, and the dark theme is readable
+  use-mode.spec.ts > use mode > a martial list merges an ability taken twice and shows chips and equipment
+  use-mode.spec.ts > use mode > a tap opens a spell, a tap on its bar marks one used, and Undo puts it back
+  use-mode.spec.ts > use mode > an armed reset button goes back after 3 seconds
+  use-mode.spec.ts > use mode > counts are kept, the app opens in use mode again, and leaving returns to the list
+  use-mode.spec.ts > use mode > counts from more than 6 hours ago ask about a new game
+  use-mode.spec.ts > use mode > holding a row gives one back
+  use-mode.spec.ts > use mode > options for one list change only that list
+  use-mode.spec.ts > use mode > shows per Life on the left and per Refresh on the right, with no header
+  use-mode.spec.ts > use mode > the defaults on the Options screen reach every list that has not changed them
+
+Removed tests (2)
+  flows-app.spec.ts > tips > the menu turns tips off and on, and the setting is remembered
+  flows-app.spec.ts > tips > tips show on home and edit screens when enabled
+
+Same result in both runs: 457 of 459
