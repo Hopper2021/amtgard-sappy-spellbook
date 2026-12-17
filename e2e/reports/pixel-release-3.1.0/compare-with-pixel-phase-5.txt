@@ -1,0 +1,28 @@
+Fixed: failed with a logged bug before, passes now (0)
+
+Broke (1)
+  device/device.spec.ts > installed app > screenshots of the main screens: pass -> unexpected failure
+
+Changed in another way (0)
+
+Added tests (14)
+  device/backup.spec.ts > a backup and restore brings the saved lists and options back
+  device/share.spec.ts > share links in the app > a share link opened while the app is running is a new screen, and back returns
+  device/share.spec.ts > share links in the app > a share link opens the closed app on the import screen
+  device/share.spec.ts > share links in the app > the phone's barcode reader reads every share QR code
+  device/theme.spec.ts > with the default theme, the app is dark on a dark phone and light on a light one
+  device/update-from-release.spec.ts > an update over the 3.0.1 app keeps every saved list, and the new screens work on them
+  device/use-mode.spec.ts > use mode in the app > back closes an opened spell first, then leaves use mode
+  device/use-mode.spec.ts > use mode in the app > closed in use mode, the app opens there again with the counts
+  device/use-mode.spec.ts > use mode in the app > keeps the screen on and shows over the lock screen until it is left
+  device/use-mode.spec.ts > use mode in the app > the lock screen option can be turned off
+  tests/flows-app.spec.ts > navigation > direct link to /options opens without errors
+  tests/flows-app.spec.ts > tips > Options turns tips off and on, and the setting is remembered
+  tests/flows-app.spec.ts > tips > tips show on home, list and edit screens when enabled
+  tests/flows-lists.spec.ts > modify and delete a list > a deleted list takes its use mode counts and options with it, and its id is not used again
+
+Removed tests (2)
+  tests/flows-app.spec.ts > tips > the menu turns tips off and on, and the setting is remembered
+  tests/flows-app.spec.ts > tips > tips show on home and edit screens when enabled
+
+Same result in both runs: 100 of 103

@@ -34,12 +34,18 @@ const systemBar = async (device: AndroidDevice, type: 'statusBars' | 'navigation
   if (!m) throw new Error(`dumpsys window shows no ${type} frame`)
   return { top: Number(m[2]), bottom: Number(m[4]) }
 }
+// The first dump after the phone starts can come back without the app in it
+// (seen once, right after a system update restart), so it tries three times.
 const webViewOnScreen = async (device: AndroidDevice) => {
   const file = '/data/local/tmp/e2e-ui.xml'
-  const xml = await shell(device, `uiautomator dump ${file} && cat ${file} && rm ${file}`)
-  const m = xml.match(/class="android\.webkit\.WebView"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)
-  if (!m) throw new Error('the screen dump shows no WebView')
-  return { left: Number(m[1]), top: Number(m[2]) }
+  let xml = ''
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    xml = await shell(device, `uiautomator dump ${file} && cat ${file} && rm ${file}`)
+    const m = xml.match(/class="android\.webkit\.WebView"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)
+    if (m) return { left: Number(m[1]), top: Number(m[2]) }
+    await new Promise(resolve => setTimeout(resolve, 1000))
+  }
+  throw new Error(`the screen dump shows no WebView:\n${xml.slice(0, 500)}`)
 }
 const onScreen = async (locator: Locator, webView: { left: number; top: number }): Promise<ScreenBox> => {
   const r = await locator.evaluate(el => {
