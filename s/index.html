@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Swiftgard: a shared list</title>
+<!-- A share link for one list (src/shareLists.ts) opens here when the app is
+     not installed. The list is in the part after #, which never reaches a
+     server; this page hands it to the website's import screen. -->
+<script>location.replace('/#/share/' + location.hash.slice(1))</script>
+</head>
+<body>
+<p>Opening the shared list. If nothing happens, <a href="/">open swiftgard.com</a>.</p>
+</body>
+</html>

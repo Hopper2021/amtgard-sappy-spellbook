@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.swiftgard.app",
+      "sha256_cert_fingerprints": ["4A:E4:09:A1:5A:F5:F5:62:61:CF:C8:2A:E1:3F:E7:68:99:24:CB:BE:60:2D:FF:47:F3:70:F4:82:A3:30:44:22"]
+    }
+  }
+]
