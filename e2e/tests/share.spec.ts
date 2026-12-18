@@ -139,3 +139,19 @@ test.describe('list files', () => {
     expect(await savedLists(page)).toEqual([])
   })
 })
+
+test.describe('app links', () => {
+  // public/.well-known/assetlinks.json lets the Play app open share links
+  // without asking. The fingerprint is the app signing key's, from Play
+  // Console (App integrity, App signing), not the upload key's.
+  test('the website names the Play app as the one that opens share links', async ({ request }) => {
+    const response = await request.get('/.well-known/assetlinks.json')
+    expect(response.status()).toBe(200)
+    const statements = await response.json()
+    expect(statements).toHaveLength(1)
+    expect(statements[0].relation).toEqual(['delegate_permission/common.handle_all_urls'])
+    expect(statements[0].target.namespace).toBe('android_app')
+    expect(statements[0].target.package_name).toBe('com.swiftgard.app')
+    expect(statements[0].target.sha256_cert_fingerprints).toEqual([expect.stringMatching(/^([0-9A-F]{2}:){31}[0-9A-F]{2}$/)])
+  })
+})
